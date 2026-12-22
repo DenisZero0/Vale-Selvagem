@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8">
-<title>Vale Selvagem v4.6.0</title>
+<title>Vale Selvagem v4.8.0</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Pirata+One&family=Cinzel+Decorative:wght@400;700&display=swap" rel="stylesheet">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <style>
@@ -893,13 +893,13 @@ body.station-mode .tabs{display:none}
  <div class="classes" id="classes"></div>
  <div class="opt"><span>Balanço da câmera</span><input type="range" id="fish" min="0" max="100" value="50"><span id="fishTx">50%</span></div>
  <div class="opt"><span>Brilho</span><input type="range" id="brilho" min="0" max="100" value="50"><span id="brilhoTx">50%</span></div>
- <p class="sub" id="howTx" style="display:none;text-align:left"><b>Celular:</b> joystick esquerdo anda (empurre até o fim pra correr), arraste o dedo na direita pra olhar, BATER bate/coleta, USAR usa/fala/dorme/abre baú — e come a comida que estiver na mão (o botão vira COMER), MENU abre a gaveta com mochila, receitas, construir e pausa. Toque fora de qualquer menu pra fechar na hora.<br><b>Progressão:</b> a bancada de trabalho se crafta direto no inventário, em qualquer lugar (4 tábuas, ou 2 gravetos e 2 tábuas na diagonal; 1 madeira rende 4 tábuas); o resto pede clicar na bancada, fogueira ou forja. Árvore simples vai na mão; faça tábuas e gravetos, depois ferramentas de madeira, pedra e ferro. Pedra e minério só com picareta; árvore grande pede machado de pedra e a antiga, de ferro. A pá cava um bloco por vez (terra, areia, lama, cascalho e argila saem rápido com ela). Dormir numa cama define seu ponto de renascimento ali. Baús guardam itens: arraste pra mover a pilha inteira, toque pra mover 1, ou use Guardar tudo/Pegar tudo.<br><b>PC:</b> WASD anda, mouse olha, clique esquerdo bate, clique direito ou E usa/interage — com comida na mão e nada pra interagir na mira, E come direto, Espaço pula, Shift corre, scroll troca a hotbar. <b>I</b> mochila, <b>C</b> construir, <b>R</b> receitas, <b>P</b> ou <b>Esc</b> pausa — abrir qualquer painel solta o mouse sozinho e fechar volta a olhar com o mouse, sem apertar Esc. <b>Construindo:</b> clique esquerdo põe a peça (segure pra pôr várias), clique direito ou R gira, scroll troca de peça, <b>Shift</b> sobe o nível e <b>Ctrl</b> desce, X tira, Esc sai do modo construção.<br>Todo item da hotbar aparece na sua mão. Fome ou sede zerada derruba sua vida até 1 e te deixa fraco (anda devagar, não pula, ataca devagar; sede zerada ainda faz a tela ondular) — mas uma só não mata. As duas zeradas juntas ligam uma contagem de 1 minuto real: coma ou beba algo, senão você morre. À noite, durma numa cama. Acordado no escuro, os mobs vêm.<br><b>Onda 1:</b> sede e cantil (enche no lago, bebe com E/USAR), tocha e lanterna espantam lobo e javali (animal normal e inimigo não ligam; luz posta impede monstro de nascer perto), arco e flecha (segure BATER pra carregar, botão direito ou MIRAR pra mirar), lança arremessável recuperável, armadura de couro e ferro (couro cai dos animais), bloqueio e parry com escudo (botão direito segurado no PC, botão ESCUDO no celular; Q joga 1 item da mão no chão), bússola e mapa de pergaminho com marcadores (M), mochila maior e organizar mochila. Configurações completas na pausa; o jogo salva sozinho.<br><b>Onda 3 — craft avançado:</b> forja estilo fornalha e aço, bancada nível 2, mesa de alquimia com ervas e poções, runas, armadilhas, estacas, cerca/portão/escada/janela e modos pacífico/criativo (escolhidos ao criar o mundo, fixos naquele mundo). Baú: arraste pilhas, Shift+clique move tudo, botões Pegar tudo/Guardar tudo.<br><b>Onda 4 — os grandes:</b> biomas por região (floresta densa, campo, colinas pedregosas, mata escura e margem — o mapa tinge as regiões e avisa ao trocar), rio saindo do lago, <b>nadável</b> (Espaço/PULAR sobe, mire pra baixo e avance ou segure V pra mergulhar; fôlego zerado para a vida em 1, não mata), <b>barco</b> craftável (5 tábuas e 1 pá de madeira: coloque na água com E/USAR, reme com WASD/joystick), <b>cavalo</b> domável com cenoura/trigo na mão (E/USAR alimenta; sela craftável galopa mais rápido) e <b>construção bloco a bloco</b> de 1m (bloco de madeira/tábua/pedra de 4 do material em quadrado = 1 bloco; clique/BATER põe e empilha, botão direito/X tira e devolve, scroll troca o bloco).<br><b>v3.7 — mundos e craft em grade:</b> crie <b>novos mundos</b> com nome e semente no menu (cada um com save próprio), <b>jogue itens no chão</b> arrastando pra fora da mochila ou com Q (ande por cima pra pegar), construa <b>canteiros de plantação</b> onde quiser (regue com o cantil pra acelerar) e crafte na <b>grade estilo Minecraft</b> — 3×3 na bancada, 2×2 no inventário, com desenho da receita no livro e botão Preencher grade.<br><b>v4.6.0 — interagir só com a mira em cima:</b> bancada, cama, porta, baú, estação, morador, canteiro, poço e os outros interagíveis só abrem/usam com a <b>mira (centro da tela) em cima deles</b> — estar perto não abre mais nada e não rouba o botão de colocar bloco. A <b>cama</b> pede estar praticamente encostado e apontando pra ela; a <b>bancada</b> (e as estações) aceita um pouco mais de distância, mas também só mirando nela. Perto da bancada com bloco na mão, COLOCAR põe o bloco; pra abrir a bancada, mire nela.<br><b>v4.5.9 — tocha espanta lobo e javali:</b> correção do Denis — a tocha (e a lanterna) espanta <b>só lobo e javali</b>, os animais perigosos: com a luz na mão/equipada (tocha 9 m, lanterna 13 m) ou perto de tocha colocada acesa (9 m), eles fogem da luz em vez de atacar. Animal normal (porco, ovelha, coelho) <b>não</b> foge da tocha, continua normal — e monstro/inimigo também não foge: pra eles vale só a luz posta impedindo o nascimento perto.<br><b>v4.5.8 — luz, arbusto raro e cantil:</b> a tocha (e a lanterna) deixou de espantar monstro/inimigo (quem ela espanta é lobo e javali — ver v4.5.9). Em compensação, onde tem luz posta — tocha colocada acesa (12 m ao redor), fogueira ou forja colocada e a fogueira da vila (14 m) — monstro não nasce naquela área; quem já nasceu continua vindo. O arbusto perseguidor ficou bem raro: no máximo 1 por vez, com chance baixa a cada minuto e meio. E o cantil enche de verdade na margem do lago/rio: com ele na mão e perto da água (ou mirando nela), E/USAR enche — antes só contava praticamente dentro do lago e o aviso do terreno roubava o botão. Crafts novos do Denis na bancada: 1 bloco de tábua vira 4 tábuas e 1 bloco de madeira vira 4 madeiras (desfazer o bloco).<br><b>v4.5.7 — couro comum nos crafts:</b> a pedido do Denis, todos os crafts que ele mandou com couro reforçado agora pedem couro comum, no mesmo desenho: cantil (inventário e bancada), mapa (9 couros), mochila de couro e mochila grande (8 couros em volta da mochila de couro). O couro reforçado continua no jogo e continua saindo no tear (2 couros viram 1), mas nenhuma receita ativa pede ele por enquanto.<br><b>v4.5.6 — bancada e tear novos:</b> a bancada também crafta com 2 gravetos e 2 tábuas na diagonal (no inventário 2×2 e na bancada 3×3, do desenho do Denis) — as receitas antigas continuam valendo: 4 tábuas no inventário e 8 tábuas na bancada. E o tear de couro agora pede couro comum no desenho novo (2 fios, 2 couros e 2 tábuas), sem precisar de couro reforçado, que só saía no próprio tear; o tear antigo de fio e tábua continua valendo também.<br><b>v4.5.5 — crafts do Denis:</b> as receitas editadas no Editor de Craft entraram no jogo — escudos no mesmo desenho mudando o miolo (madeira/pedra/ferro/aço), lanterna de 8 lingotes com tocha no meio, flecha também no inventário, lança com lingote, blocos novos craftáveis (arenito, argila e cascalho) e bloco de madeira/pedra/tábua de 4 em quadrado rendendo 1, parede/janela/telhado de tábua, barco com pá de madeira, bússola de pedra com lingote no meio, cantil/mapa/mochilas de couro reforçado, bancada nível 2 com a bancada no meio de 8 lingotes. A primeira bancada continua 4 tábuas no inventário (na bancada, 8 tábuas fazem outra e o quadrado de 4 vira bloco de tábua) e o tear antigo continua valendo, porque o novo pede couro reforçado, que só sai no tear.<br><b>v4.5.4 — cama 1×2 blocos:</b> a cama agora ocupa <b>duas células em fila</b> na grade, igual Minecraft — o pé fica na célula que você mira e a cabeceira vai pra célula da frente, na direção que você está olhando (girar no modo construção muda a direção). A prévia mostra as duas células e só fica verde se as duas estiverem livres; dá pra subir e ficar em pé nela, dormir de qualquer lado e quebrar batendo em qualquer metade (dropa 1 cama). Cama de mundo antigo vira 1×2 sozinha ao carregar, encaixando na célula vizinha livre; se não couber de nenhum lado, ela volta pra mochila.<br><b>v4.5.3 — construção na grade de 1 bloco:</b> parede, janela, porta, cerca, portão, chão/teto, telhado, escada e as demais peças agora encaixam na mesma grade dos blocos sólidos de 1m, igual Minecraft: cada peça ocupa uma célula (a escada, duas em fila, subindo um andar de 2m), a parede e a porta têm 1m de largura por 2m de altura — a porta cabe no vão de 1 bloco por 2 numa parede de blocos, e o chão dentro da casinha preenche as células exatas, sem sobra nem falta. A peça colocada usa o mesmo modelo e a mesma textura que você vê na mão e no ícone. Peças de mundos antigos, da grade de 2m, encaixam sozinhas na célula de 1m mais próxima ao carregar; se duas caírem no mesmo lugar, uma fica e a outra volta pra sua mochila — casa antiga pode precisar completar algum vão com peça nova. Na bancada, os desenhos foram arrumados: 1 madeira rende 4 tábuas, graveto é 2 tábuas uma em cima da outra, bloco de madeira/tábua/pedra é 2 do material na diagonal rendendo 4 blocos, e tocha segue carvão em cima do graveto. Botão direito ou Ctrl+clique divide a pilha (pega metade), arrastar e soltar numa casa só põe a pilha inteira, arrastar passando pelas casas solta 1 em cada uma, e Ctrl+clique no resultado crafta tudo que der com o material da grade e da mochila.<br><b>v4.5.2 — fome e sede pesando:</b> sede zerada agora também derruba a vida até 1, igual à fome. Com <b>fome ou sede zerada</b> você fica fraco: anda mais devagar, <b>não consegue pular</b> e ataca mais devagar; com sede zerada a <b>tela ondula</b>. E se as <b>duas zerarem juntas</b>, aparece uma <b>contagem regressiva de 1 minuto real</b> na tela — coma ou beba qualquer coisa pra cancelar, senão você morre de verdade (itens caem onde você caiu). Avisos só na tela, sem som. <b>Tochas:</b> de dia elas se apagam (na mão, equipada e colocadas no chão/parede) e reacendem à noite — na caverna continuam acesas; e a tocha colocada agora <b>afasta as criaturas</b> igual à equipada, mesmo com você longe dela.<br><b>v4.5.1 — moldes e carvão vegetal:</b> armas e ferramentas agora são geradas dos moldes branco/vermelho/azul do Denis (branco vira a cor do material, vermelho o cabo, azul o detalhe fixo) — mesma forma e posição na mão. E nasceu o <b>carvão vegetal</b>: ponha o <b>tronco de árvore (madeira)</b> na <b>fogueira</b> e ele seca e vira carvão vegetal (12s por tronco, só na fogueira — na forja não). É item diferente do carvão mineral das pedras, mas tem a mesma função: combustível da forja e ingrediente de tocha, lanterna, fogueira e mapa.<br><b>v4.5.0 — receitas estilo Minecraft:</b> os itens que existem nos dois jogos agora craftam igual ao Minecraft — 1 madeira rende 4 tábuas, bancada é 4 tábuas, tocha rende 4, forja é anel de 8 pedras, baú anel de 8 tábuas, armadura nos desenhos do Minecraft (capacete 5, peitoral 8, calça 7), arco com fio de teia, bússola em cruz de ferro, cama de couro e tábua, porta/cerca/portão/escada/chão/barco/fogueira nos desenhos de lá. Itens só do Vale (lança, cantil, mochila, runas, poções, poço...) ficaram como estavam.<br><b>v4.4.6 — arbusto quebrável:</b> os arbustos da natureza agora quebram batendo neles (na mão ou com machado) e dropam gravetos no chão, com chance de erva da vida; o arbusto quebrado fica salvo no mundo e não volta. O arbusto perseguidor continua igual — cuidado pra não confundir.<br><b>v4.4.5 — fome e sede sem som:</b> fome ou sede zeradas mostram só o aviso na tela, sem o som de alerta. Os outros sons continuam iguais.<br><b>v4.4.4 — a montanha assentou:</b> correção visual, sem mecânica nova. A montanha da caverna, a vila e as ruínas só aparecem junto com o terreno delas (antes, ao nascer longe ou trocar a qualidade, as rochas e construções surgiam flutuando no céu enquanto o chão ainda estava sendo gerado), o interior da caverna não aparece mais como um bloco gigante no céu visto de fora, a tocha posta lá dentro também some vista de fora, e o caminho até a boca da caverna ficou livre — nenhuma árvore, pedra ou arbusto nasce tapando a entrada.<br><b>v4.4.3 — arrasto estilo Minecraft:</b> na grade de craft, pegue a pilha (ex.: 10 madeiras) e arraste o dedo ou o mouse por cima das casas — vai soltando <b>1 item em cada casa</b> que passar, igual Minecraft; o resto continua na mochila. Na <b>forja</b> e na <b>fogueira</b>, arrastar a pilha e soltar no quadrado põe <b>tudo de uma vez</b> (15 minérios, todas as carnes, o carvão todo) — no <b>baú</b> já era assim e continua. Toque simples segue movendo 1 e Shift+clique segue movendo a pilha.<br><b>v4.4.2 — desenhos de craft sem conflito:</b> parede, chão e cerca tinham o mesmo desenho na bancada; agora chão é 2 madeiras lado a lado, parede é 2 madeiras uma em cima da outra e cerca é 2 madeiras com um espaço no meio. Cama e bancada também se separaram (cama: 3 madeiras em cima e 1 embaixo) e o bloco de madeira virou diagonal (2 madeiras rendem 4 blocos, mesma proporção).<br><b>v4.4.1 — altura e horário:</b> construindo, <b>Shift sobe</b> o nível da peça e <b>Ctrl desce</b> (no celular, botões − nível/+ nível; no controle, D-pad cima sobe e baixo desce). Morrer <b>não pula pra manhã</b>: renasce no mesmo horário em que morreu, noite ou dia. E o <b>horário fica salvo no mundo</b>: saiu à noite, volta à noite onde saiu; saiu de dia, volta de dia.<br><b>v4.4.0 — o arbusto que te segue:</b> o Guardião deixou de ser chefe e virou mob comum da noite (um pouco mais de vida que o zumbi). Nasceu o <b>arbusto perseguidor</b>: parece um arbusto da natureza, só anda quando você não está olhando, é bem lento, segue pra sempre depois que você entra no campo de visão dele e mata na hora se encostar pelas costas — é o único mob hostil por iniciativa própria de dia (e aparece à noite também). <b>Lobo e javali aparecem de dia neutros</b>: só atacam se você bater neles ou ficar tempo demais perto (eles se irritam), com ataque mais fraco de dia; à noite, agressivos como sempre. O mundo ganhou <b>grama baixa viva balançando</b> e <b>arbustos da natureza</b> espalhados. A <b>caverna da montanha</b> agora se entra de verdade (chegue perto e aperte E/USAR): interior grande com minérios, baús valiosos e mobs mesmo de dia. <b>Tocha colocável</b> no chão e na parede (COLOCAR/botão direito com ela na mão; BATER recolhe). Mundo novo nasce <b>longe da vila</b>, em lugar aleatório. <b>Ferramentas, armas e cantil não empilham</b>: cada um ocupa um slot (comida, flecha e materiais empilham como antes). <b>Bússola e mapa</b>: criar desbloqueia a função pra sempre naquele mundo e o item some da mochila. <b>Construção quebra batendo</b>: parede, chão, teto e peças racham com as batidas e dropam o item, sem janela de remover.<br><b>v4.3.1 — ferramentas e armas com os modelos novos do Denis, e todos os modelos do jogo em arquivos JSON na pasta modelos/ ao lado do HTML (editou o JSON, o jogo usa o modelo novo quando aberto servido; abrindo direto do arquivo, usa os modelos embutidos). v4.3.0 — tudo dropa no chão e você volta onde saiu:</b> sair e voltar pro jogo te põe <b>exatamente onde você estava</b> (posição e direção da câmera, inclusive dentro da mina ou em cima do teto) — a cama continua valendo pra morte e dormir. E matar animal ou mob, derrubar árvore, quebrar pedra, minério, bloco, peça ou estação e colher canteiro/erva/armadilha faz os itens <b>caírem no chão</b> onde aconteceu, igual Minecraft — ande por cima pra pegar (hotbar primeiro, depois mochila; se estiver tudo cheio, fica no chão). Craft, compra/venda e recompensa de pedido continuam indo direto pra mochila.<br><b>Detalhe dos drops:</b> matar animal ou mob, derrubar árvore, quebrar pedra, minério, bloco, peça ou estação e colher canteiro/erva/armadilha faz os itens <b>caírem no chão</b> onde aconteceu, igual Minecraft — ande por cima pra pegar (hotbar primeiro, depois mochila; se estiver tudo cheio, fica no chão). Craft, compra/venda e recompensa de pedido continuam indo direto pra mochila.<br><b>v4.2.9 — pá quebra um bloco por vez:</b> a pá não aplaina mais em área — o quadrado amarelo grande saiu. Mire num bloco (contorno dourado de 1 bloco) e segure BATER: ela cava só o bloco mirado, rápido em terra, areia, lama, cascalho e argila, igual às outras ferramentas. Terreno já aplainado em mundo antigo continua como está. O tesouro enterrado continua: com a pá perto do X, BATER desenterra o baú.<br><b>v4.2.8 — fome e sede mais lentas:</b> as duas barras demoram 60% a mais pra cair (parado, andando, correndo, nadando ou lutando, e também ao dormir). Comida e bebida restauram o mesmo de antes.<br><b>v4.2.7 — bancada e estações colocáveis de novo: o fantasma só fica vermelho quando realmente não cabe, e o aviso diz o motivo.<br><b>v4.2.6 — quina de parede fechada e Chão / teto.<br><b>v4.2.5 — arrastar da mochila pra hotbar no celular:</b> ao tocar num item, o detalhe expandia e empurrava a fileira da hotbar 118px pra cima, então o dedo soltava onde ela estava e o item voltava. Agora a área de detalhe tem altura fixa e nada se mexe durante o arrasto; dá pra arrastar mochila ↔ hotbar, trocar de lugar dentro da mochila, equipar arrastando, pôr e tirar ingrediente da grade de craft e mover pilhas no baú, com o item seguindo o dedo e o slot alvo aceso. E a parede do buraco ficou limpa igual Minecraft: grama com franja só no bloco da superfície, 3 camadas de terra, pedra e veias só abaixo — sem faixa de pedra com musgo no meio da terra.<br><b>v4.2.4 — analógico sem travar na hotbar:</b> tocar na hotbar no celular não captura mais o analógico virtual nem a câmera — cada dedo controla só o que começou tocando, dá pra andar e trocar de item ao mesmo tempo, e soltar o dedo em qualquer lugar (ou abrir a mochila) zera o analógico, sem o personagem andar pra trás sozinho.<br><b>v4.2.3 — cor escura de volta, sem distorção:</b> ao tirar o efeito GoPro o jogo ficou lavado e claro demais, doendo os olhos; a cor voltou ao tom escuro e profundo de antes (grama verde de verdade, terra escura, céu e névoa sem o véu claro), com uma vinheta suave nas bordas e imagem reta, sem arredondar. Nova opção <b>Brilho</b> nas configurações, padrão no tom escuro.<br><b>v4.2.2 — copa ligada, sem grade e sem GoPro:</b> o tronco de todas as árvores agora sobe até dentro da copa (nada de copa flutuando), mirar num bloco comum do terreno não mostra mais o nome dele na tela (só o contorno dourado; avisos de ferramenta fraca e interagíveis continuam), a divisão entre um bloco e outro ficou bem suave, sem cara de grade, e o efeito GoPro arredondado saiu — imagem limpa e reta, mantendo só o balanço da câmera ao andar e o atraso ao virar (a opção virou <b>Balanço da câmera</b>).<br><b>v4.2.1 — caverna sem raio-x + controle Xbox:</b> cavar um buraco, tampar o teto e encostar na parede não deixa mais ver através da terra nem teleporta pra cima — a parede só para você, igual Minecraft, e pular bate a cabeça no teto. Contorno e prévia de colocação têm exatamente 1 bloco, a textura repete bloco a bloco com emenda visível e pá/escudo voltaram a mostrar o ícone na hotbar. <b>Controle (Xbox, Bluetooth ou cabo, PC e celular):</b> analógico esquerdo anda (empurre até o fim ou segure <b>B</b> pra correr), analógico direito olha, <b>RT</b> bate/quebra (segure pra quebrar contínuo), <b>LT</b> coloca/usa o item da mão (segure pra repetir), <b>A</b> pula e confirma nos menus, <b>B</b> volta/fecha painel, <b>X</b> interage, <b>Y</b> abre a mochila, <b>LB/RB</b> trocam o slot da hotbar, <b>Start</b> pausa, <b>Back</b> abre o mapa, <b>D-pad</b> troca slot (esquerda/direita), abre o mapa (cima) e joga 1 item da mão (baixo); nos menus, D-pad ou analógico esquerdo movem a seleção dourada e <b>A</b> confirma. Conectar/desconectar avisa na tela e os prompts trocam pros botões do controle.<br><b>v4.2 — dois botões igual Minecraft:</b> um botão <b>bate e quebra</b> (clique esquerdo no PC, BATER no celular) e o outro <b>coloca o que está na sua mão</b> (clique direito no PC, botão COLOCAR no celular) — bloco de terra/areia/pedra, bancada, forja, peça, o que estiver selecionado na hotbar, sem precisar entrar no menu de construção. Mire no chão ou na parede: a prévia verde mostra onde vai assentar, encostado na face mirada. Mirando numa bancada, baú, porta ou morador, o botão de colocar interage com ele primeiro. Comida na mão continua comendo no mesmo botão. Bloco recolocado no buraco de onde saiu volta a fazer parte do terreno, e nenhum bloco nasce dentro de você, de mob ou de morador — era isso que travava o personagem ao recolocar terra/areia no lugar. O menu de construção continua existindo pras peças grandes e níveis.<br><b>v4.1 — camadas e mineração:</b> o chão virou camadas igual Minecraft, com os blocos de natureza do Denis: <b>grama</b> por cima (lama no pântano, areia na margem, pedra com musgo nas ruínas), <b>terra</b> logo abaixo, depois <b>pedra</b> até a rocha matriz, com bolsões de cascalho e argila e <b>veias de minério</b> dentro da pedra — carvão raso e comum, ferro em profundidade média, ouro raro e fundo, diamante raríssimo bem fundo. Cave reto pra baixo ou abra túnel na parede do buraco; cada bloco dropa o item certo e a mina fica salva no mundo. Minério de ouro funde na forja virando lingote de ouro, e diamante a Marta compra bem. Obsidiana e lava aparecem perto da rocha matriz — cuidado com a lava! Tronco e folhas das árvores e a terra arada dos canteiros também são os blocos dele.<br><b>v4.0 — o mundo virou blocos:</b> terreno voxel de 1m no mundo inteiro (grama, terra, areia, pedra e água em blocos, com textura pixel sutil), árvores voxel variadas por bioma (carvalho de copa redonda, pinheiro alto em camadas nas colinas, árvore sombria no pântano, frutífera que derruba maçã/laranja e antiga gigante), casas da vila em leitura de blocos e andar subindo <b>de degrau em degrau</b> igual Minecraft. Dá pra <b>quebrar os blocos do terreno</b>: mire no bloco (contorno dourado) e segure BATER — grama/terra/areia saem rápido com a <b>pá</b> e dropam bloco de terra/areia, pedra pede <b>picareta</b> e dropa pedra; o buraco fica salvo no mundo. Árvores não nascem mais dentro do lago/rio, e na água você <b>nada</b> de verdade. Seus mundos e saves antigos abrem no mundo em blocos sem perder nada.<br><b>v3.11:</b> botão <b>MOCHILA</b> ao lado da hotbar abre só a mochila, com o <b>craft do jogador 2×2</b> (quatro quadrados). Bancada, bancada nível 2, mesa de alquimia, tear, fogueira e forja só funcionam <b>clicando na estação</b> (mirar + E/USAR) — estar perto não libera mais. A <b>fogueira</b> ganhou interface própria: põe a carne, a barrinha enche e a carne assada aparece do outro lado, sem carvão — e ela <b>só assa carne</b> (10s por peça). A <b>forja</b> virou fornalha estilo Minecraft: entrada em cima, <b>carvão embaixo</b> como combustível, barrinha de progresso e saída do outro lado; funde minério, faz aço, frasco e pão e assa carne <b>mais rápido</b> que a fogueira (carne em 5s). Fechar a janela não para o processo. A forja crafta em anel de 8 pedras, igual à fornalha do Minecraft.<br><b>v3.10:</b> pegar item do chão vai <b>primeiro pra hotbar</b> (empilha ou ocupa slot livre) e só depois pra mochila; <b>inventário limpo estilo Minecraft</b> (só ícone e quantidade, detalhe ao tocar/passar o mouse, hotbar embaixo); <b>slots de equipamento</b> — mochila, escudo e tocha/lanterna equipados ali funcionam sem ocupar a hotbar (junto de capacete, peitoral e calça); <b>poço</b> craftável na bancada nível 2 (7 pedra + 1 madeira + 1 fio de teia, em desenho 3×3) pra encher o cantil ou beber direto; árvores derrubadas podem soltar <b>maçã (12%) ou laranja (8%)</b>, que matam fome e sede; e o objeto na mira ganha <b>contorno dourado</b>.<br><b>v3.9.1:</b> modelos voxel reposicionados na mão — cabo na pegada, tamanho proporcional e centro da tela livre.<br><b>v3.9:</b> todos os itens ganharam os <b>modelos voxel feitos pelo Denis</b> na Forja de blocos — na mão, nos ícones da mochila/hotbar/craft/baú e jogados no chão. A flor do mundo e o trigo plantado também são dele.<br><b>v3.8:</b> ao morrer, <b>seus itens caem onde você caiu</b> (mochila, hotbar e armadura) e ficam lá sem sumir, com marcador no mapa e na bússola pra voltar e recuperar — no criativo você não perde itens. O <b>modo</b> (Sobrevivência, Pacífico ou Criativo) é escolhido só ao <b>criar o mundo</b> e fica fixo nele. O <b>dia dura 10 minutos</b> e a <b>noite, 6 minutos</b>.<br><b>Onda 2 — mundo vivo:</b> clima dinâmico (neblina, chuva e tempestade com trovão; chuva apaga a tocha mais rápido e enche o cantil na mão devagar), novos mobs (lobo em dupla, aranha que pula, esqueleto que atira flecha, javali que investe), <b>Guardião</b> (mob da noite), eventos (<b>Lua de Sangue</b>, invasão e eclipse — sobreviva e ganhe moedas), mapa do tesouro com X no pergaminho (cave com a pá), ruínas com baú e guardião, <b>pedidos dos moradores</b> com reputação e <b>comércio com moedas</b> na Marta. Os NPCs trabalham de dia e vão pra casa à noite.</p>
+ <p class="sub" id="howTx" style="display:none;text-align:left"><b>Celular:</b> joystick esquerdo anda (empurre até o fim pra correr), arraste o dedo na direita pra olhar, BATER bate/coleta, USAR usa/fala/dorme/abre baú — e come a comida que estiver na mão (o botão vira COMER), MENU abre a gaveta com mochila, receitas, construir e pausa. Toque fora de qualquer menu pra fechar na hora.<br><b>Progressão:</b> a bancada de trabalho se crafta direto no inventário, em qualquer lugar (4 tábuas, ou 2 gravetos e 2 tábuas na diagonal; 1 madeira rende 4 tábuas); o resto pede clicar na bancada, fogueira ou forja. Árvore simples vai na mão; faça tábuas e gravetos, depois ferramentas de madeira, pedra e ferro. Pedra e minério só com picareta; árvore grande pede machado de pedra e a antiga, de ferro. A pá cava um bloco por vez (terra, areia, lama, cascalho e argila saem rápido com ela). Dormir numa cama define seu ponto de renascimento ali. Baús guardam itens: arraste pra mover a pilha inteira, toque pra mover 1, ou use Guardar tudo/Pegar tudo.<br><b>PC:</b> WASD anda, mouse olha, clique esquerdo bate, clique direito ou E usa/interage — com comida na mão e nada pra interagir na mira, E come direto, Espaço pula, Shift corre, scroll troca a hotbar. <b>I</b> mochila, <b>C</b> construir, <b>R</b> receitas, <b>P</b> ou <b>Esc</b> pausa — abrir qualquer painel solta o mouse sozinho e fechar volta a olhar com o mouse, sem apertar Esc. <b>Construindo:</b> clique esquerdo põe a peça (segure pra pôr várias), clique direito ou R gira, scroll troca de peça, <b>Shift</b> sobe o nível e <b>Ctrl</b> desce, X tira, Esc sai do modo construção.<br>Todo item da hotbar aparece na sua mão. Fome ou sede zerada derruba sua vida até 1 e te deixa fraco (anda devagar, não pula, ataca devagar; sede zerada ainda faz a tela ondular) — mas uma só não mata. As duas zeradas juntas ligam uma contagem de 1 minuto real: coma ou beba algo, senão você morre. À noite, durma numa cama. Acordado no escuro, os mobs vêm.<br><b>Onda 1:</b> sede e cantil (enche no lago, bebe com E/USAR), tocha e lanterna espantam lobo e javali (animal normal e inimigo não ligam; luz posta impede monstro de nascer perto), arco e flecha (segure BATER pra carregar, botão direito ou MIRAR pra mirar), lança arremessável recuperável, armadura de couro e ferro (couro cai dos animais), bloqueio e parry com escudo (botão direito segurado no PC, botão ESCUDO no celular; Q joga 1 item da mão no chão), bússola e mapa de pergaminho com marcadores (M), mochila maior e organizar mochila. Configurações completas na pausa; o jogo salva sozinho.<br><b>Onda 3 — craft avançado:</b> forja estilo fornalha e aço, bancada nível 2, mesa de alquimia com ervas e poções, runas, armadilhas, estacas, cerca/portão/escada/janela e modos pacífico/criativo (escolhidos ao criar o mundo, fixos naquele mundo). Baú: arraste pilhas, Shift+clique move tudo, botões Pegar tudo/Guardar tudo.<br><b>Onda 4 — os grandes:</b> biomas por região (floresta densa, campo, colinas pedregosas, mata escura e margem — o mapa tinge as regiões e avisa ao trocar), rio saindo do lago, <b>nadável</b> (Espaço/PULAR sobe, mire pra baixo e avance ou segure V pra mergulhar; fôlego zerado para a vida em 1, não mata), <b>barco</b> craftável (5 tábuas e 1 pá de madeira: coloque na água com E/USAR, reme com WASD/joystick), <b>cavalo</b> domável com cenoura/trigo na mão (E/USAR alimenta; sela craftável galopa mais rápido) e <b>construção bloco a bloco</b> de 1m (bloco de madeira/tábua/pedra de 4 do material em quadrado = 1 bloco; clique/BATER põe e empilha, botão direito/X tira e devolve, scroll troca o bloco).<br><b>v3.7 — mundos e craft em grade:</b> crie <b>novos mundos</b> com nome e semente no menu (cada um com save próprio), <b>jogue itens no chão</b> arrastando pra fora da mochila ou com Q (ande por cima pra pegar), construa <b>canteiros de plantação</b> onde quiser (regue com o cantil pra acelerar) e crafte na <b>grade estilo Minecraft</b> — 3×3 na bancada, 2×2 no inventário, com desenho da receita no livro e botão Preencher grade.<br><b>v4.8.0 — galinhas, vacas, balde e bolo:</b> <b>galinhas</b> pelo campo botam <b>ovos</b> no chão de tempos em tempos e, ao morrer, dropam <b>pena</b> e frango cru (assa na fogueira/forja). <b>Ovo frito</b> sai do ovo na fogueira ou na forja. <b>Vacas</b> novas dão <b>leite</b>: crafte um <b>balde</b> (4 lingotes de ferro em cruz na bancada), mire na vaca com ele na mão e aperte E/USAR — o balde de leite bebe (+fome e sede) e volta vazio. O mesmo balde pega <b>água</b> no lago/rio/poço e <b>lava</b> nos <b>poços de lava das cavernas</b> (2 por caverna, com luz própria — encostar queima igual à lava do fundo); balde de lava despeja um poço onde você mirar. <b>Bolo</b> na bancada: 3 baldes de leite em cima, ovo no meio e 3 trigos embaixo — os baldes voltam vazios pra mochila. E agora dá pra <b>matar o cavalo</b> batendo nele (dropa couro e carne; se tinha sela, a sela cai também).<br><b>v4.7.0 — várias cavernas, vidro e bloco de madeira duro:</b> o mundo agora tem <b>8 cavernas</b> espalhadas (a da montanha perto da vila e mais 7 longe, marcadas no mapa), cada uma com entrada própria, minérios de ferro/carvão, baús e mobs lá dentro mesmo de dia — luz posta dentro continua impedindo monstro de nascer perto dela. <b>Bloco de vidro</b> igual Minecraft: esquente <b>bloco de areia na forja</b> (com carvão) e ele vira bloco de vidro transparente, colocável bloco a bloco. E o <b>bloco de madeira colocado</b> ficou duro: não quebra com um golpe só — são vários golpes, e o machado (a ferramenta certa) quebra bem mais rápido.<br><b>v4.6.0 — interagir só com a mira em cima:</b> bancada, cama, porta, baú, estação, morador, canteiro, poço e os outros interagíveis só abrem/usam com a <b>mira (centro da tela) em cima deles</b> — estar perto não abre mais nada e não rouba o botão de colocar bloco. A <b>cama</b> pede estar praticamente encostado e apontando pra ela; a <b>bancada</b> (e as estações) aceita um pouco mais de distância, mas também só mirando nela. Perto da bancada com bloco na mão, COLOCAR põe o bloco; pra abrir a bancada, mire nela.<br><b>v4.5.9 — tocha espanta lobo e javali:</b> correção do Denis — a tocha (e a lanterna) espanta <b>só lobo e javali</b>, os animais perigosos: com a luz na mão/equipada (tocha 9 m, lanterna 13 m) ou perto de tocha colocada acesa (9 m), eles fogem da luz em vez de atacar. Animal normal (porco, ovelha, coelho) <b>não</b> foge da tocha, continua normal — e monstro/inimigo também não foge: pra eles vale só a luz posta impedindo o nascimento perto.<br><b>v4.5.8 — luz, arbusto raro e cantil:</b> a tocha (e a lanterna) deixou de espantar monstro/inimigo (quem ela espanta é lobo e javali — ver v4.5.9). Em compensação, onde tem luz posta — tocha colocada acesa (12 m ao redor), fogueira ou forja colocada e a fogueira da vila (14 m) — monstro não nasce naquela área; quem já nasceu continua vindo. O arbusto perseguidor ficou bem raro: no máximo 1 por vez, com chance baixa a cada minuto e meio. E o cantil enche de verdade na margem do lago/rio: com ele na mão e perto da água (ou mirando nela), E/USAR enche — antes só contava praticamente dentro do lago e o aviso do terreno roubava o botão. Crafts novos do Denis na bancada: 1 bloco de tábua vira 4 tábuas e 1 bloco de madeira vira 4 madeiras (desfazer o bloco).<br><b>v4.5.7 — couro comum nos crafts:</b> a pedido do Denis, todos os crafts que ele mandou com couro reforçado agora pedem couro comum, no mesmo desenho: cantil (inventário e bancada), mapa (9 couros), mochila de couro e mochila grande (8 couros em volta da mochila de couro). O couro reforçado continua no jogo e continua saindo no tear (2 couros viram 1), mas nenhuma receita ativa pede ele por enquanto.<br><b>v4.5.6 — bancada e tear novos:</b> a bancada também crafta com 2 gravetos e 2 tábuas na diagonal (no inventário 2×2 e na bancada 3×3, do desenho do Denis) — as receitas antigas continuam valendo: 4 tábuas no inventário e 8 tábuas na bancada. E o tear de couro agora pede couro comum no desenho novo (2 fios, 2 couros e 2 tábuas), sem precisar de couro reforçado, que só saía no próprio tear; o tear antigo de fio e tábua continua valendo também.<br><b>v4.5.5 — crafts do Denis:</b> as receitas editadas no Editor de Craft entraram no jogo — escudos no mesmo desenho mudando o miolo (madeira/pedra/ferro/aço), lanterna de 8 lingotes com tocha no meio, flecha também no inventário, lança com lingote, blocos novos craftáveis (arenito, argila e cascalho) e bloco de madeira/pedra/tábua de 4 em quadrado rendendo 1, parede/janela/telhado de tábua, barco com pá de madeira, bússola de pedra com lingote no meio, cantil/mapa/mochilas de couro reforçado, bancada nível 2 com a bancada no meio de 8 lingotes. A primeira bancada continua 4 tábuas no inventário (na bancada, 8 tábuas fazem outra e o quadrado de 4 vira bloco de tábua) e o tear antigo continua valendo, porque o novo pede couro reforçado, que só sai no tear.<br><b>v4.5.4 — cama 1×2 blocos:</b> a cama agora ocupa <b>duas células em fila</b> na grade, igual Minecraft — o pé fica na célula que você mira e a cabeceira vai pra célula da frente, na direção que você está olhando (girar no modo construção muda a direção). A prévia mostra as duas células e só fica verde se as duas estiverem livres; dá pra subir e ficar em pé nela, dormir de qualquer lado e quebrar batendo em qualquer metade (dropa 1 cama). Cama de mundo antigo vira 1×2 sozinha ao carregar, encaixando na célula vizinha livre; se não couber de nenhum lado, ela volta pra mochila.<br><b>v4.5.3 — construção na grade de 1 bloco:</b> parede, janela, porta, cerca, portão, chão/teto, telhado, escada e as demais peças agora encaixam na mesma grade dos blocos sólidos de 1m, igual Minecraft: cada peça ocupa uma célula (a escada, duas em fila, subindo um andar de 2m), a parede e a porta têm 1m de largura por 2m de altura — a porta cabe no vão de 1 bloco por 2 numa parede de blocos, e o chão dentro da casinha preenche as células exatas, sem sobra nem falta. A peça colocada usa o mesmo modelo e a mesma textura que você vê na mão e no ícone. Peças de mundos antigos, da grade de 2m, encaixam sozinhas na célula de 1m mais próxima ao carregar; se duas caírem no mesmo lugar, uma fica e a outra volta pra sua mochila — casa antiga pode precisar completar algum vão com peça nova. Na bancada, os desenhos foram arrumados: 1 madeira rende 4 tábuas, graveto é 2 tábuas uma em cima da outra, bloco de madeira/tábua/pedra é 2 do material na diagonal rendendo 4 blocos, e tocha segue carvão em cima do graveto. Botão direito ou Ctrl+clique divide a pilha (pega metade), arrastar e soltar numa casa só põe a pilha inteira, arrastar passando pelas casas solta 1 em cada uma, e Ctrl+clique no resultado crafta tudo que der com o material da grade e da mochila.<br><b>v4.5.2 — fome e sede pesando:</b> sede zerada agora também derruba a vida até 1, igual à fome. Com <b>fome ou sede zerada</b> você fica fraco: anda mais devagar, <b>não consegue pular</b> e ataca mais devagar; com sede zerada a <b>tela ondula</b>. E se as <b>duas zerarem juntas</b>, aparece uma <b>contagem regressiva de 1 minuto real</b> na tela — coma ou beba qualquer coisa pra cancelar, senão você morre de verdade (itens caem onde você caiu). Avisos só na tela, sem som. <b>Tochas:</b> de dia elas se apagam (na mão, equipada e colocadas no chão/parede) e reacendem à noite — na caverna continuam acesas; e a tocha colocada agora <b>afasta as criaturas</b> igual à equipada, mesmo com você longe dela.<br><b>v4.5.1 — moldes e carvão vegetal:</b> armas e ferramentas agora são geradas dos moldes branco/vermelho/azul do Denis (branco vira a cor do material, vermelho o cabo, azul o detalhe fixo) — mesma forma e posição na mão. E nasceu o <b>carvão vegetal</b>: ponha o <b>tronco de árvore (madeira)</b> na <b>fogueira</b> e ele seca e vira carvão vegetal (12s por tronco, só na fogueira — na forja não). É item diferente do carvão mineral das pedras, mas tem a mesma função: combustível da forja e ingrediente de tocha, lanterna, fogueira e mapa.<br><b>v4.5.0 — receitas estilo Minecraft:</b> os itens que existem nos dois jogos agora craftam igual ao Minecraft — 1 madeira rende 4 tábuas, bancada é 4 tábuas, tocha rende 4, forja é anel de 8 pedras, baú anel de 8 tábuas, armadura nos desenhos do Minecraft (capacete 5, peitoral 8, calça 7), arco com fio de teia, bússola em cruz de ferro, cama de couro e tábua, porta/cerca/portão/escada/chão/barco/fogueira nos desenhos de lá. Itens só do Vale (lança, cantil, mochila, runas, poções, poço...) ficaram como estavam.<br><b>v4.4.6 — arbusto quebrável:</b> os arbustos da natureza agora quebram batendo neles (na mão ou com machado) e dropam gravetos no chão, com chance de erva da vida; o arbusto quebrado fica salvo no mundo e não volta. O arbusto perseguidor continua igual — cuidado pra não confundir.<br><b>v4.4.5 — fome e sede sem som:</b> fome ou sede zeradas mostram só o aviso na tela, sem o som de alerta. Os outros sons continuam iguais.<br><b>v4.4.4 — a montanha assentou:</b> correção visual, sem mecânica nova. A montanha da caverna, a vila e as ruínas só aparecem junto com o terreno delas (antes, ao nascer longe ou trocar a qualidade, as rochas e construções surgiam flutuando no céu enquanto o chão ainda estava sendo gerado), o interior da caverna não aparece mais como um bloco gigante no céu visto de fora, a tocha posta lá dentro também some vista de fora, e o caminho até a boca da caverna ficou livre — nenhuma árvore, pedra ou arbusto nasce tapando a entrada.<br><b>v4.4.3 — arrasto estilo Minecraft:</b> na grade de craft, pegue a pilha (ex.: 10 madeiras) e arraste o dedo ou o mouse por cima das casas — vai soltando <b>1 item em cada casa</b> que passar, igual Minecraft; o resto continua na mochila. Na <b>forja</b> e na <b>fogueira</b>, arrastar a pilha e soltar no quadrado põe <b>tudo de uma vez</b> (15 minérios, todas as carnes, o carvão todo) — no <b>baú</b> já era assim e continua. Toque simples segue movendo 1 e Shift+clique segue movendo a pilha.<br><b>v4.4.2 — desenhos de craft sem conflito:</b> parede, chão e cerca tinham o mesmo desenho na bancada; agora chão é 2 madeiras lado a lado, parede é 2 madeiras uma em cima da outra e cerca é 2 madeiras com um espaço no meio. Cama e bancada também se separaram (cama: 3 madeiras em cima e 1 embaixo) e o bloco de madeira virou diagonal (2 madeiras rendem 4 blocos, mesma proporção).<br><b>v4.4.1 — altura e horário:</b> construindo, <b>Shift sobe</b> o nível da peça e <b>Ctrl desce</b> (no celular, botões − nível/+ nível; no controle, D-pad cima sobe e baixo desce). Morrer <b>não pula pra manhã</b>: renasce no mesmo horário em que morreu, noite ou dia. E o <b>horário fica salvo no mundo</b>: saiu à noite, volta à noite onde saiu; saiu de dia, volta de dia.<br><b>v4.4.0 — o arbusto que te segue:</b> o Guardião deixou de ser chefe e virou mob comum da noite (um pouco mais de vida que o zumbi). Nasceu o <b>arbusto perseguidor</b>: parece um arbusto da natureza, só anda quando você não está olhando, é bem lento, segue pra sempre depois que você entra no campo de visão dele e mata na hora se encostar pelas costas — é o único mob hostil por iniciativa própria de dia (e aparece à noite também). <b>Lobo e javali aparecem de dia neutros</b>: só atacam se você bater neles ou ficar tempo demais perto (eles se irritam), com ataque mais fraco de dia; à noite, agressivos como sempre. O mundo ganhou <b>grama baixa viva balançando</b> e <b>arbustos da natureza</b> espalhados. A <b>caverna da montanha</b> agora se entra de verdade (chegue perto e aperte E/USAR): interior grande com minérios, baús valiosos e mobs mesmo de dia. <b>Tocha colocável</b> no chão e na parede (COLOCAR/botão direito com ela na mão; BATER recolhe). Mundo novo nasce <b>longe da vila</b>, em lugar aleatório. <b>Ferramentas, armas e cantil não empilham</b>: cada um ocupa um slot (comida, flecha e materiais empilham como antes). <b>Bússola e mapa</b>: criar desbloqueia a função pra sempre naquele mundo e o item some da mochila. <b>Construção quebra batendo</b>: parede, chão, teto e peças racham com as batidas e dropam o item, sem janela de remover.<br><b>v4.3.1 — ferramentas e armas com os modelos novos do Denis, e todos os modelos do jogo em arquivos JSON na pasta modelos/ ao lado do HTML (editou o JSON, o jogo usa o modelo novo quando aberto servido; abrindo direto do arquivo, usa os modelos embutidos). v4.3.0 — tudo dropa no chão e você volta onde saiu:</b> sair e voltar pro jogo te põe <b>exatamente onde você estava</b> (posição e direção da câmera, inclusive dentro da mina ou em cima do teto) — a cama continua valendo pra morte e dormir. E matar animal ou mob, derrubar árvore, quebrar pedra, minério, bloco, peça ou estação e colher canteiro/erva/armadilha faz os itens <b>caírem no chão</b> onde aconteceu, igual Minecraft — ande por cima pra pegar (hotbar primeiro, depois mochila; se estiver tudo cheio, fica no chão). Craft, compra/venda e recompensa de pedido continuam indo direto pra mochila.<br><b>Detalhe dos drops:</b> matar animal ou mob, derrubar árvore, quebrar pedra, minério, bloco, peça ou estação e colher canteiro/erva/armadilha faz os itens <b>caírem no chão</b> onde aconteceu, igual Minecraft — ande por cima pra pegar (hotbar primeiro, depois mochila; se estiver tudo cheio, fica no chão). Craft, compra/venda e recompensa de pedido continuam indo direto pra mochila.<br><b>v4.2.9 — pá quebra um bloco por vez:</b> a pá não aplaina mais em área — o quadrado amarelo grande saiu. Mire num bloco (contorno dourado de 1 bloco) e segure BATER: ela cava só o bloco mirado, rápido em terra, areia, lama, cascalho e argila, igual às outras ferramentas. Terreno já aplainado em mundo antigo continua como está. O tesouro enterrado continua: com a pá perto do X, BATER desenterra o baú.<br><b>v4.2.8 — fome e sede mais lentas:</b> as duas barras demoram 60% a mais pra cair (parado, andando, correndo, nadando ou lutando, e também ao dormir). Comida e bebida restauram o mesmo de antes.<br><b>v4.2.7 — bancada e estações colocáveis de novo: o fantasma só fica vermelho quando realmente não cabe, e o aviso diz o motivo.<br><b>v4.2.6 — quina de parede fechada e Chão / teto.<br><b>v4.2.5 — arrastar da mochila pra hotbar no celular:</b> ao tocar num item, o detalhe expandia e empurrava a fileira da hotbar 118px pra cima, então o dedo soltava onde ela estava e o item voltava. Agora a área de detalhe tem altura fixa e nada se mexe durante o arrasto; dá pra arrastar mochila ↔ hotbar, trocar de lugar dentro da mochila, equipar arrastando, pôr e tirar ingrediente da grade de craft e mover pilhas no baú, com o item seguindo o dedo e o slot alvo aceso. E a parede do buraco ficou limpa igual Minecraft: grama com franja só no bloco da superfície, 3 camadas de terra, pedra e veias só abaixo — sem faixa de pedra com musgo no meio da terra.<br><b>v4.2.4 — analógico sem travar na hotbar:</b> tocar na hotbar no celular não captura mais o analógico virtual nem a câmera — cada dedo controla só o que começou tocando, dá pra andar e trocar de item ao mesmo tempo, e soltar o dedo em qualquer lugar (ou abrir a mochila) zera o analógico, sem o personagem andar pra trás sozinho.<br><b>v4.2.3 — cor escura de volta, sem distorção:</b> ao tirar o efeito GoPro o jogo ficou lavado e claro demais, doendo os olhos; a cor voltou ao tom escuro e profundo de antes (grama verde de verdade, terra escura, céu e névoa sem o véu claro), com uma vinheta suave nas bordas e imagem reta, sem arredondar. Nova opção <b>Brilho</b> nas configurações, padrão no tom escuro.<br><b>v4.2.2 — copa ligada, sem grade e sem GoPro:</b> o tronco de todas as árvores agora sobe até dentro da copa (nada de copa flutuando), mirar num bloco comum do terreno não mostra mais o nome dele na tela (só o contorno dourado; avisos de ferramenta fraca e interagíveis continuam), a divisão entre um bloco e outro ficou bem suave, sem cara de grade, e o efeito GoPro arredondado saiu — imagem limpa e reta, mantendo só o balanço da câmera ao andar e o atraso ao virar (a opção virou <b>Balanço da câmera</b>).<br><b>v4.2.1 — caverna sem raio-x + controle Xbox:</b> cavar um buraco, tampar o teto e encostar na parede não deixa mais ver através da terra nem teleporta pra cima — a parede só para você, igual Minecraft, e pular bate a cabeça no teto. Contorno e prévia de colocação têm exatamente 1 bloco, a textura repete bloco a bloco com emenda visível e pá/escudo voltaram a mostrar o ícone na hotbar. <b>Controle (Xbox, Bluetooth ou cabo, PC e celular):</b> analógico esquerdo anda (empurre até o fim ou segure <b>B</b> pra correr), analógico direito olha, <b>RT</b> bate/quebra (segure pra quebrar contínuo), <b>LT</b> coloca/usa o item da mão (segure pra repetir), <b>A</b> pula e confirma nos menus, <b>B</b> volta/fecha painel, <b>X</b> interage, <b>Y</b> abre a mochila, <b>LB/RB</b> trocam o slot da hotbar, <b>Start</b> pausa, <b>Back</b> abre o mapa, <b>D-pad</b> troca slot (esquerda/direita), abre o mapa (cima) e joga 1 item da mão (baixo); nos menus, D-pad ou analógico esquerdo movem a seleção dourada e <b>A</b> confirma. Conectar/desconectar avisa na tela e os prompts trocam pros botões do controle.<br><b>v4.2 — dois botões igual Minecraft:</b> um botão <b>bate e quebra</b> (clique esquerdo no PC, BATER no celular) e o outro <b>coloca o que está na sua mão</b> (clique direito no PC, botão COLOCAR no celular) — bloco de terra/areia/pedra, bancada, forja, peça, o que estiver selecionado na hotbar, sem precisar entrar no menu de construção. Mire no chão ou na parede: a prévia verde mostra onde vai assentar, encostado na face mirada. Mirando numa bancada, baú, porta ou morador, o botão de colocar interage com ele primeiro. Comida na mão continua comendo no mesmo botão. Bloco recolocado no buraco de onde saiu volta a fazer parte do terreno, e nenhum bloco nasce dentro de você, de mob ou de morador — era isso que travava o personagem ao recolocar terra/areia no lugar. O menu de construção continua existindo pras peças grandes e níveis.<br><b>v4.1 — camadas e mineração:</b> o chão virou camadas igual Minecraft, com os blocos de natureza do Denis: <b>grama</b> por cima (lama no pântano, areia na margem, pedra com musgo nas ruínas), <b>terra</b> logo abaixo, depois <b>pedra</b> até a rocha matriz, com bolsões de cascalho e argila e <b>veias de minério</b> dentro da pedra — carvão raso e comum, ferro em profundidade média, ouro raro e fundo, diamante raríssimo bem fundo. Cave reto pra baixo ou abra túnel na parede do buraco; cada bloco dropa o item certo e a mina fica salva no mundo. Minério de ouro funde na forja virando lingote de ouro, e diamante a Marta compra bem. Obsidiana e lava aparecem perto da rocha matriz — cuidado com a lava! Tronco e folhas das árvores e a terra arada dos canteiros também são os blocos dele.<br><b>v4.0 — o mundo virou blocos:</b> terreno voxel de 1m no mundo inteiro (grama, terra, areia, pedra e água em blocos, com textura pixel sutil), árvores voxel variadas por bioma (carvalho de copa redonda, pinheiro alto em camadas nas colinas, árvore sombria no pântano, frutífera que derruba maçã/laranja e antiga gigante), casas da vila em leitura de blocos e andar subindo <b>de degrau em degrau</b> igual Minecraft. Dá pra <b>quebrar os blocos do terreno</b>: mire no bloco (contorno dourado) e segure BATER — grama/terra/areia saem rápido com a <b>pá</b> e dropam bloco de terra/areia, pedra pede <b>picareta</b> e dropa pedra; o buraco fica salvo no mundo. Árvores não nascem mais dentro do lago/rio, e na água você <b>nada</b> de verdade. Seus mundos e saves antigos abrem no mundo em blocos sem perder nada.<br><b>v3.11:</b> botão <b>MOCHILA</b> ao lado da hotbar abre só a mochila, com o <b>craft do jogador 2×2</b> (quatro quadrados). Bancada, bancada nível 2, mesa de alquimia, tear, fogueira e forja só funcionam <b>clicando na estação</b> (mirar + E/USAR) — estar perto não libera mais. A <b>fogueira</b> ganhou interface própria: põe a carne, a barrinha enche e a carne assada aparece do outro lado, sem carvão — e ela <b>só assa carne</b> (10s por peça). A <b>forja</b> virou fornalha estilo Minecraft: entrada em cima, <b>carvão embaixo</b> como combustível, barrinha de progresso e saída do outro lado; funde minério, faz aço, frasco e pão e assa carne <b>mais rápido</b> que a fogueira (carne em 5s). Fechar a janela não para o processo. A forja crafta em anel de 8 pedras, igual à fornalha do Minecraft.<br><b>v3.10:</b> pegar item do chão vai <b>primeiro pra hotbar</b> (empilha ou ocupa slot livre) e só depois pra mochila; <b>inventário limpo estilo Minecraft</b> (só ícone e quantidade, detalhe ao tocar/passar o mouse, hotbar embaixo); <b>slots de equipamento</b> — mochila, escudo e tocha/lanterna equipados ali funcionam sem ocupar a hotbar (junto de capacete, peitoral e calça); <b>poço</b> craftável na bancada nível 2 (7 pedra + 1 madeira + 1 fio de teia, em desenho 3×3) pra encher o cantil ou beber direto; árvores derrubadas podem soltar <b>maçã (12%) ou laranja (8%)</b>, que matam fome e sede; e o objeto na mira ganha <b>contorno dourado</b>.<br><b>v3.9.1:</b> modelos voxel reposicionados na mão — cabo na pegada, tamanho proporcional e centro da tela livre.<br><b>v3.9:</b> todos os itens ganharam os <b>modelos voxel feitos pelo Denis</b> na Forja de blocos — na mão, nos ícones da mochila/hotbar/craft/baú e jogados no chão. A flor do mundo e o trigo plantado também são dele.<br><b>v3.8:</b> ao morrer, <b>seus itens caem onde você caiu</b> (mochila, hotbar e armadura) e ficam lá sem sumir, com marcador no mapa e na bússola pra voltar e recuperar — no criativo você não perde itens. O <b>modo</b> (Sobrevivência, Pacífico ou Criativo) é escolhido só ao <b>criar o mundo</b> e fica fixo nele. O <b>dia dura 10 minutos</b> e a <b>noite, 6 minutos</b>.<br><b>Onda 2 — mundo vivo:</b> clima dinâmico (neblina, chuva e tempestade com trovão; chuva apaga a tocha mais rápido e enche o cantil na mão devagar), novos mobs (lobo em dupla, aranha que pula, esqueleto que atira flecha, javali que investe), <b>Guardião</b> (mob da noite), eventos (<b>Lua de Sangue</b>, invasão e eclipse — sobreviva e ganhe moedas), mapa do tesouro com X no pergaminho (cave com a pá), ruínas com baú e guardião, <b>pedidos dos moradores</b> com reputação e <b>comércio com moedas</b> na Marta. Os NPCs trabalham de dia e vão pra casa à noite.</p>
  </div>
  <div class="menuFoot">
   <button class="big" id="startBtn">Começar a explorar</button>
   <div class="menuFootRow">
    <button class="ghost" id="howBtn">Como jogar</button>
-   <p class="cred">Vale Selvagem v4.6.0 · Um jogo de Denis_Zero · nome provisório</p>
+   <p class="cred">Vale Selvagem v4.8.0 · Um jogo de Denis_Zero · nome provisório</p>
   </div>
  </div>
 </div></div>
@@ -942,7 +942,7 @@ body.station-mode .tabs{display:none}
  <button class="ghost" id="menuWorldsBtn">Mundos / menu inicial</button>
  <button class="big" id="resumeBtn">Voltar ao jogo</button>
  <p class="hintLine" style="text-align:left;margin-top:10px"><b>PC:</b> WASD anda · mouse olha · clique esquerdo bate/põe peça · clique direito usa/gira peça · scroll troca hotbar/peça · <b>Shift</b> sobe o nível da construção · <b>Ctrl</b> desce · <b>E</b> usar · <b>I</b> mochila · <b>C</b> construir · <b>R</b> receitas · <b>P</b>/<b>Esc</b> pausa · <b>F</b> pôr peça · <b>X</b> tirar peça · <b>Q</b> jogar item da mão no chão. Abrir painel solta o mouse; fechar volta a olhar.</p>
- <p class="cred">Vale Selvagem v4.6.0 · Denis_Zero</p>
+ <p class="cred">Vale Selvagem v4.8.0 · Denis_Zero</p>
 </div></div>
 
 <div class="ov" id="mapOv" style="display:none"><div class="card">
@@ -1065,12 +1065,22 @@ const ITEMS={
  blocoGrama:{n:"Bloco de grama",ic:"stone",bloco:1},blocoCascalho:{n:"Bloco de cascalho",ic:"stone",bloco:1},
  blocoArgila:{n:"Bloco de argila",ic:"stone",bloco:1},blocoLama:{n:"Bloco de lama",ic:"stone",bloco:1},
  blocoArenito:{n:"Bloco de arenito",ic:"stone",bloco:1},blocoObsidiana:{n:"Bloco de obsidiana",ic:"stone",bloco:1},
- blocoMusgo:{n:"Pedra com musgo",ic:"stone",bloco:1}};
+ blocoMusgo:{n:"Pedra com musgo",ic:"stone",bloco:1},
+ blocoVidro:{n:"Bloco de vidro",ic:"glass",bloco:1},
+ ovo:{n:"Ovo",ic:"egg"},pena:{n:"Pena",ic:"feather"},
+ frangoCru:{n:"Frango cru",ic:"drumstick",food:14},
+ frangoAssado:{n:"Frango assado",ic:"drumstick",food:38},
+ ovoFrito:{n:"Ovo frito",ic:"friedegg",food:26},
+ bolo:{n:"Bolo",ic:"cake",food:62,sede:8},
+ balde:{n:"Balde",ic:"bucket"},baldeAgua:{n:"Balde de água",ic:"bucketWater"},
+ baldeLeite:{n:"Balde de leite",ic:"bucketMilk"},
+ baldeLava:{n:"Balde de lava",ic:"bucketLava"}};
 const RECIPES=[
  {id:"tabua",custo:{madeira:1},onde:"inventario",qtd:4},
  {id:"graveto",custo:{tabua:2},onde:"inventario",qtd:4},
  {id:"lingote",custo:{ferro:1},onde:"forja"},
  {id:"lingoteOuro",custo:{minerioOuro:1},onde:"forja"},
+ {id:"blocoVidro",custo:{blocoAreia:1},onde:"forja"},
  {id:"machadoMadeira",custo:{tabua:3,graveto:2},onde:"bancada"},
  {id:"machadoPedra",custo:{pedra:3,graveto:2},onde:"bancada"},
  {id:"machadoFerro",custo:{lingote:3,graveto:2},onde:"bancada"},
@@ -1090,6 +1100,12 @@ const RECIPES=[
  {id:"escudoPedra",custo:{tabua:6,pedra:1},onde:"bancada",desenho:[["tabua","pedra","tabua"],["tabua","tabua","tabua"],[null,"tabua",null]]},
  {id:"escudoFerro",custo:{tabua:6,lingote:1},onde:"bancada",desenho:[["tabua","lingote","tabua"],["tabua","tabua","tabua"],[null,"tabua",null]]},
  {id:"carneAssada",custo:{carneCrua:1},onde:"fogueira"},
+ {id:"ovoFrito",custo:{ovo:1},onde:"fogueira"},
+ {id:"ovoFrito",custo:{ovo:1},onde:"forja"},
+ {id:"frangoAssado",custo:{frangoCru:1},onde:"fogueira"},
+ {id:"frangoAssado",custo:{frangoCru:1},onde:"forja"},
+ {id:"balde",custo:{lingote:4},onde:"bancada",desenho:[[null,"lingote",null],["lingote",null,"lingote"],[null,"lingote",null]]},
+ {id:"bolo",custo:{baldeLeite:3,ovo:1,trigo:3},onde:"bancada",devolve:{balde:3},desenho:[["baldeLeite","baldeLeite","baldeLeite"],[null,"ovo",null],["trigo","trigo","trigo"]]},
  {id:"carvaoVegetal",custo:{madeira:1},onde:"fogueira"},
  {id:"pao",custo:{trigo:3},onde:"bancada"},
  {id:"parede",custo:{tabua:3},onde:"bancada",qtd:3,desenho:[["tabua",null,null],["tabua",null,null],["tabua",null,null]]},
@@ -1179,6 +1195,7 @@ const ICONS={
  log:'<rect x="2.5" y="9" width="15" height="6.5" rx="3" fill="#8a6238"/><ellipse cx="17.5" cy="12.2" rx="3.4" ry="3.2" fill="#d9b078" stroke="#8a6238"/><ellipse cx="17.5" cy="12.2" rx="1.6" ry="1.4" fill="none" stroke="#a97c46"/>',
  plank:'<rect x="3" y="6" width="18" height="4.6" fill="#c99a5b" stroke="#8a6238"/><rect x="3" y="12.5" width="18" height="4.6" fill="#b98a4e" stroke="#8a6238"/><circle cx="6" cy="8.3" r=".9" fill="#6b4a26"/><circle cx="18" cy="14.8" r=".9" fill="#6b4a26"/>',
  stick:'<path d="M5 20 L17 4" stroke="#8a6238" stroke-width="3" stroke-linecap="round"/><path d="M12 11 L17 10" stroke="#8a6238" stroke-width="2.2" stroke-linecap="round"/>',
+ glass:'<rect x="4.5" y="4.5" width="15" height="15" fill="#bfe3ea" fill-opacity=".45" stroke="#7fb6c4" stroke-width="1.6"/><path d="M7 16 L13 7 M11 17.5 L17 9" stroke="#e8f6fa" stroke-width="1.8"/>',
  stone:'<path d="M4 17 L7 8 L13 5 L20 9 L19 17 Z" fill="#8a8d90" stroke="#565a5e"/><path d="M7 8 L12 12 L19 17 M12 12 L13 5" stroke="#6d7074" fill="none"/>',
  ore:'<path d="M4 17 L7 8 L13 5 L20 9 L19 17 Z" fill="#6d7074" stroke="#45484c"/><circle cx="10" cy="11" r="1.7" fill="#e8a06a"/><circle cx="15.5" cy="14" r="1.4" fill="#e8a06a"/><circle cx="14" cy="8.5" r="1.1" fill="#f2c49a"/>',
  coal:'<path d="M4 17 L7 8 L13 5 L20 9 L19 17 Z" fill="#2e2e34" stroke="#15151a"/><path d="M8 10 L12 8 M10 15 L15 12" stroke="#5a5a66" stroke-width="1.4"/>',
@@ -1255,6 +1272,14 @@ const ICONS={
  well:'<path d="M5 21 V13 h14 v8 Z" fill="#8a8d90" stroke="#565a5e"/><path d="M5 16.5 h14 M9.5 13 v8 M14.5 13 v8" stroke="#565a5e"/><path d="M7 13 V5 M17 13 V5" stroke="#6b4a26" stroke-width="2.2"/><path d="M4 6 L12 2.5 L20 6 Z" fill="#9c4a32" stroke="#5c2816"/><path d="M12 6.5 V10" stroke="#cdb98a" stroke-width="1.6"/><path d="M10 10 h4 l-.7 3 h-2.6 Z" fill="#8a6238"/>',
  apple:'<path d="M12 8 C9 5.5 4.5 7 4.5 12 a7.5 7 0 0 0 15 0 C19.5 7 15 5.5 12 8Z" fill="#c1272d" stroke="#5c0a12"/><path d="M12 8 C12 5.5 13 4 15 3" stroke="#6b4a26" stroke-width="2" fill="none"/><path d="M13 5 C15.5 3.5 18 4 19 4 C18.5 6.5 16 7.5 13.5 6.5Z" fill="#4e9a3a"/>',
  orange:'<circle cx="12" cy="13.5" r="7.5" fill="#e87c2a" stroke="#9c4a10"/><path d="M12 6.5 C12 4.5 13 3.5 14.5 3" stroke="#6b4a26" stroke-width="2" fill="none"/><path d="M13 5 C15.5 3.8 17.8 4.2 18.8 4.2 C18.4 6.4 16 7.4 13.6 6.4Z" fill="#4e9a3a"/><circle cx="9" cy="11" r=".8" fill="#c95f16"/><circle cx="14.5" cy="15" r=".8" fill="#c95f16"/>',
+ egg:'<path d="M12 3.5 C15.5 3.5 18 9 18 13.5 a6 6.5 0 0 1 -12 0 C6 9 8.5 3.5 12 3.5Z" fill="#f2ead8" stroke="#b89a6e"/>',
+ feather:'<path d="M18.5 3.5 C11 4.5 6 10 5 18.5 L3.5 20.5 L5.5 19 C13 18 18 12.5 18.5 3.5Z" fill="#e8e2d2" stroke="#a89a72"/><path d="M5.5 18.5 C8 12.5 12 8 17 5" stroke="#a89a72" fill="none"/>',
+ friedegg:'<path d="M12 4 a7.5 7 0 1 1 -5 12.5 A6 6 0 0 1 5 9.5 A7.5 7 0 0 1 12 4Z" fill="#f6f0dd" stroke="#cbb98e"/><circle cx="12.5" cy="12" r="3.6" fill="#f2a81c" stroke="#c47c0a"/>',
+ cake:'<rect x="4" y="11" width="16" height="7" fill="#8a4a26" stroke="#54300f"/><path d="M4 11 q2.5 3 5 0 q2.5 3 5 0 q2.5 3 6 0 V8.5 H4Z" fill="#f6ead2" stroke="#cbb98e"/><circle cx="8" cy="7" r="1.7" fill="#c1272d"/><circle cx="12" cy="6.2" r="1.7" fill="#c1272d"/><circle cx="16" cy="7" r="1.7" fill="#c1272d"/>',
+ bucket:'<path d="M6 8 h12 l-1.6 11 a2 2 0 0 1 -2 1.8 H9.6 a2 2 0 0 1 -2 -1.8Z" fill="#9aa0a6" stroke="#555a60"/><path d="M6.5 8 a5.5 4.5 0 0 1 11 0" fill="none" stroke="#555a60" stroke-width="1.7"/><rect x="5.4" y="7" width="13.2" height="2" fill="#c3c9cf" stroke="#555a60"/>',
+ bucketWater:'<path d="M6 8 h12 l-1.6 11 a2 2 0 0 1 -2 1.8 H9.6 a2 2 0 0 1 -2 -1.8Z" fill="#9aa0a6" stroke="#555a60"/><ellipse cx="12" cy="8" rx="6" ry="1.7" fill="#2a86c4"/><path d="M6.5 8 a5.5 4.5 0 0 1 11 0" fill="none" stroke="#555a60" stroke-width="1.7"/>',
+ bucketMilk:'<path d="M6 8 h12 l-1.6 11 a2 2 0 0 1 -2 1.8 H9.6 a2 2 0 0 1 -2 -1.8Z" fill="#9aa0a6" stroke="#555a60"/><ellipse cx="12" cy="8" rx="6" ry="1.7" fill="#f6f0dd"/><path d="M6.5 8 a5.5 4.5 0 0 1 11 0" fill="none" stroke="#555a60" stroke-width="1.7"/>',
+ bucketLava:'<path d="M6 8 h12 l-1.6 11 a2 2 0 0 1 -2 1.8 H9.6 a2 2 0 0 1 -2 -1.8Z" fill="#6e625a" stroke="#3a322c"/><ellipse cx="12" cy="8" rx="6" ry="1.7" fill="#ff7a1a"/><circle cx="10" cy="7.8" r="1" fill="#ffc93c"/><path d="M6.5 8 a5.5 4.5 0 0 1 11 0" fill="none" stroke="#3a322c" stroke-width="1.7"/>',
  question:'<circle cx="12" cy="12" r="8.5" fill="none" stroke="#c9a24b" stroke-width="1.8"/><path d="M9.5 9.5 A2.7 2.7 0 1 1 12 13 v1.6" fill="none" stroke="#e8c877" stroke-width="2"/><circle cx="12" cy="17.6" r="1.3" fill="#e8c877"/>'
 };
 function iconKey(key,tier){const body=(ICONS[key]||ICONS.question).split("%C%").join(TIER_COR[tier||2]);
@@ -1350,7 +1375,7 @@ function voxIcon(id){
 
 /* v4.3.1: modelos da pasta modelos/ ao lado do HTML (editavel pelo Denis).
    Se a pasta nao puder ser lida (file://), usa os embutidos. */
-const MODELOS_MANIFEST={"_arvore": "modelos/outros/arvore.json", "_flor": "modelos/outros/flor.json", "_trigoPlanta": "modelos/outros/trigo-plantado.json", "aco": "modelos/materiais/lingote-de-aco.json", "alquimiaP": "modelos/estacoes-e-pecas/mesa-de-alquimia.json", "amolarP": "modelos/estacoes-e-pecas/pedra-de-amolar.json", "arco": "modelos/armas/arco.json", "armadilhaCaca": "modelos/estacoes-e-pecas/armadilha-de-caca.json", "armadilhaUrso": "modelos/estacoes-e-pecas/armadilha-de-urso.json", "bancada2P": "modelos/estacoes-e-pecas/bancada-nivel-2.json", "bancadaP": "modelos/estacoes-e-pecas/bancada.json", "barco": "modelos/outros/barco.json", "bauP": "modelos/estacoes-e-pecas/bau.json", "blocoAreia": "modelos/blocos/bloco-de-areia.json", "blocoArenito": "modelos/blocos/bloco-de-arenito.json", "blocoArgila": "modelos/blocos/bloco-de-argila.json", "blocoCascalho": "modelos/blocos/bloco-de-cascalho.json", "blocoGrama": "modelos/blocos/bloco-de-grama.json", "blocoLama": "modelos/blocos/bloco-de-lama.json", "blocoMadeira": "modelos/blocos/bloco-de-madeira.json", "blocoMusgo": "modelos/blocos/pedra-com-musgo.json", "blocoObsidiana": "modelos/blocos/bloco-de-obsidiana.json", "blocoPedra": "modelos/blocos/bloco-de-pedra.json", "blocoTabua": "modelos/blocos/bloco-de-tabua.json", "blocoTerra": "modelos/blocos/bloco-de-terra.json", "bussola": "modelos/outros/bussola.json", "calcaAco": "modelos/armaduras/calca-de-aco.json", "calcaCouro": "modelos/armaduras/calca-de-couro.json", "calcaFerro": "modelos/armaduras/calca-de-ferro.json", "cama": "modelos/estacoes-e-pecas/cama.json", "canteiroP": "modelos/estacoes-e-pecas/canteiro-de-plantacao.json", "cantil": "modelos/outros/cantil.json", "capaceteAco": "modelos/armaduras/capacete-de-aco.json", "capaceteCouro": "modelos/armaduras/capacete-de-couro.json", "capaceteFerro": "modelos/armaduras/capacete-de-ferro.json", "carneAssada": "modelos/comidas/carne-assada.json", "carneCrua": "modelos/comidas/carne-crua.json", "carvao": "modelos/materiais/carvao.json", "carvaoVegetal": "modelos/materiais/carvao-vegetal.json", "cenoura": "modelos/comidas/cenoura.json", "cerca": "modelos/estacoes-e-pecas/cerca.json", "chao": "modelos/estacoes-e-pecas/chao-teto.json", "couro": "modelos/materiais/couro.json", "couroReforcado": "modelos/materiais/couro-reforcado.json", "diamante": "modelos/materiais/diamante.json", "enxadaAco": "modelos/ferramentas/enxada-de-aco.json", "enxadaFerro": "modelos/ferramentas/enxada-de-ferro.json", "enxadaMadeira": "modelos/ferramentas/enxada-de-madeira.json", "enxadaPedra": "modelos/ferramentas/enxada-de-pedra.json", "ervaForca": "modelos/pocoes-e-runas/erva-da-forca.json", "ervaNoite": "modelos/pocoes-e-runas/erva-da-noite.json", "ervaVida": "modelos/pocoes-e-runas/erva-da-vida.json", "escada": "modelos/estacoes-e-pecas/escada.json", "escudoAco": "modelos/armas/escudo-de-aco.json", "escudoFerro": "modelos/armas/escudo-de-ferro.json", "escudoMadeira": "modelos/armas/escudo-de-madeira.json", "escudoPedra": "modelos/armas/escudo-de-pedra.json", "espadaAco": "modelos/armas/espada-de-aco.json", "espadaFerro": "modelos/armas/espada-de-ferro.json", "espadaMadeira": "modelos/armas/espada-de-madeira.json", "espadaPedra": "modelos/armas/espada-de-pedra.json", "estaca": "modelos/estacoes-e-pecas/estacas-defensivas.json", "ferro": "modelos/materiais/minerio-de-ferro.json", "fio": "modelos/materiais/fio-de-teia.json", "flecha": "modelos/armas/flecha.json", "fogueiraP": "modelos/estacoes-e-pecas/fogueira.json", "forjaP": "modelos/estacoes-e-pecas/forja.json", "frasco": "modelos/pocoes-e-runas/frasco.json", "gema": "modelos/materiais/gema-do-vale.json", "graveto": "modelos/materiais/graveto.json", "janela": "modelos/estacoes-e-pecas/parede-com-janela.json", "lanca": "modelos/armas/lanca-de-pedra.json", "lanterna": "modelos/outros/lanterna.json", "laranja": "modelos/comidas/laranja.json", "lingote": "modelos/materiais/lingote-de-ferro.json", "lingoteOuro": "modelos/materiais/lingote-de-ouro.json", "maca": "modelos/comidas/maca.json", "machadoAco": "modelos/ferramentas/machado-de-aco.json", "machadoFerro": "modelos/ferramentas/machado-de-ferro.json", "machadoMadeira": "modelos/ferramentas/machado-de-madeira.json", "machadoPedra": "modelos/ferramentas/machado-de-pedra.json", "madeira": "modelos/materiais/madeira.json", "mapa": "modelos/outros/mapa-de-pergaminho.json", "mapaTesouro": "modelos/outros/mapa-do-tesouro.json", "minerioOuro": "modelos/materiais/minerio-de-ouro.json", "mochilaCouro": "modelos/armaduras/mochila-de-couro.json", "mochilaGrande": "modelos/armaduras/mochila-grande.json", "moeda": "modelos/materiais/moeda.json", "osso": "modelos/materiais/osso.json", "paAco": "modelos/ferramentas/pa-de-aco.json", "paFerro": "modelos/ferramentas/pa-de-ferro.json", "paMadeira": "modelos/ferramentas/pa-de-madeira.json", "paPedra": "modelos/ferramentas/pa-de-pedra.json", "pao": "modelos/comidas/pao.json", "parede": "modelos/estacoes-e-pecas/parede.json", "pedra": "modelos/materiais/pedra.json", "peitoralAco": "modelos/armaduras/peitoral-de-aco.json", "peitoralCouro": "modelos/armaduras/peitoral-de-couro.json", "peitoralFerro": "modelos/armaduras/peitoral-de-ferro.json", "picaretaAco": "modelos/ferramentas/picareta-de-aco.json", "picaretaFerro": "modelos/ferramentas/picareta-de-ferro.json", "picaretaMadeira": "modelos/ferramentas/picareta-de-madeira.json", "picaretaPedra": "modelos/ferramentas/picareta-de-pedra.json", "pocaoFome": "modelos/pocoes-e-runas/pocao-nutritiva.json", "pocaoForca": "modelos/pocoes-e-runas/pocao-de-forca.json", "pocaoVelocidade": "modelos/pocoes-e-runas/pocao-de-velocidade.json", "pocaoVida": "modelos/pocoes-e-runas/pocao-de-vida.json", "pocaoVisao": "modelos/pocoes-e-runas/pocao-de-visao-noturna.json", "pocoP": "modelos/estacoes-e-pecas/poco.json", "porta": "modelos/estacoes-e-pecas/porta.json", "portao": "modelos/estacoes-e-pecas/portao.json", "runaColeta": "modelos/pocoes-e-runas/runa-da-coleta.json", "runaDano": "modelos/pocoes-e-runas/runa-do-dano.json", "runaDur": "modelos/pocoes-e-runas/runa-da-durabilidade.json", "runaProt": "modelos/pocoes-e-runas/runa-da-protecao.json", "sela": "modelos/outros/sela.json", "semCenoura": "modelos/comidas/semente-cenoura.json", "semTrigo": "modelos/comidas/semente-trigo.json", "tabua": "modelos/materiais/tabua.json", "tearP": "modelos/estacoes-e-pecas/tear-de-couro.json", "telhado": "modelos/estacoes-e-pecas/telhado.json", "tocha": "modelos/outros/tocha.json", "trigo": "modelos/comidas/trigo.json"};
+const MODELOS_MANIFEST={"_arvore": "modelos/outros/arvore.json", "_flor": "modelos/outros/flor.json", "_trigoPlanta": "modelos/outros/trigo-plantado.json", "aco": "modelos/materiais/lingote-de-aco.json", "alquimiaP": "modelos/estacoes-e-pecas/mesa-de-alquimia.json", "amolarP": "modelos/estacoes-e-pecas/pedra-de-amolar.json", "arco": "modelos/armas/arco.json", "armadilhaCaca": "modelos/estacoes-e-pecas/armadilha-de-caca.json", "armadilhaUrso": "modelos/estacoes-e-pecas/armadilha-de-urso.json", "bancada2P": "modelos/estacoes-e-pecas/bancada-nivel-2.json", "bancadaP": "modelos/estacoes-e-pecas/bancada.json", "barco": "modelos/outros/barco.json", "bauP": "modelos/estacoes-e-pecas/bau.json", "blocoAreia": "modelos/blocos/bloco-de-areia.json", "blocoArenito": "modelos/blocos/bloco-de-arenito.json", "blocoArgila": "modelos/blocos/bloco-de-argila.json", "blocoCascalho": "modelos/blocos/bloco-de-cascalho.json", "blocoGrama": "modelos/blocos/bloco-de-grama.json", "blocoLama": "modelos/blocos/bloco-de-lama.json", "blocoMadeira": "modelos/blocos/bloco-de-madeira.json", "blocoMusgo": "modelos/blocos/pedra-com-musgo.json", "blocoObsidiana": "modelos/blocos/bloco-de-obsidiana.json", "blocoPedra": "modelos/blocos/bloco-de-pedra.json", "blocoTabua": "modelos/blocos/bloco-de-tabua.json", "blocoTerra": "modelos/blocos/bloco-de-terra.json", "blocoVidro": "modelos/blocos/bloco-de-vidro.json", "bussola": "modelos/outros/bussola.json", "calcaAco": "modelos/armaduras/calca-de-aco.json", "calcaCouro": "modelos/armaduras/calca-de-couro.json", "calcaFerro": "modelos/armaduras/calca-de-ferro.json", "cama": "modelos/estacoes-e-pecas/cama.json", "canteiroP": "modelos/estacoes-e-pecas/canteiro-de-plantacao.json", "cantil": "modelos/outros/cantil.json", "capaceteAco": "modelos/armaduras/capacete-de-aco.json", "capaceteCouro": "modelos/armaduras/capacete-de-couro.json", "capaceteFerro": "modelos/armaduras/capacete-de-ferro.json", "carneAssada": "modelos/comidas/carne-assada.json", "carneCrua": "modelos/comidas/carne-crua.json", "carvao": "modelos/materiais/carvao.json", "carvaoVegetal": "modelos/materiais/carvao-vegetal.json", "cenoura": "modelos/comidas/cenoura.json", "cerca": "modelos/estacoes-e-pecas/cerca.json", "chao": "modelos/estacoes-e-pecas/chao-teto.json", "couro": "modelos/materiais/couro.json", "couroReforcado": "modelos/materiais/couro-reforcado.json", "diamante": "modelos/materiais/diamante.json", "enxadaAco": "modelos/ferramentas/enxada-de-aco.json", "enxadaFerro": "modelos/ferramentas/enxada-de-ferro.json", "enxadaMadeira": "modelos/ferramentas/enxada-de-madeira.json", "enxadaPedra": "modelos/ferramentas/enxada-de-pedra.json", "ervaForca": "modelos/pocoes-e-runas/erva-da-forca.json", "ervaNoite": "modelos/pocoes-e-runas/erva-da-noite.json", "ervaVida": "modelos/pocoes-e-runas/erva-da-vida.json", "escada": "modelos/estacoes-e-pecas/escada.json", "escudoAco": "modelos/armas/escudo-de-aco.json", "escudoFerro": "modelos/armas/escudo-de-ferro.json", "escudoMadeira": "modelos/armas/escudo-de-madeira.json", "escudoPedra": "modelos/armas/escudo-de-pedra.json", "espadaAco": "modelos/armas/espada-de-aco.json", "espadaFerro": "modelos/armas/espada-de-ferro.json", "espadaMadeira": "modelos/armas/espada-de-madeira.json", "espadaPedra": "modelos/armas/espada-de-pedra.json", "estaca": "modelos/estacoes-e-pecas/estacas-defensivas.json", "ferro": "modelos/materiais/minerio-de-ferro.json", "fio": "modelos/materiais/fio-de-teia.json", "flecha": "modelos/armas/flecha.json", "fogueiraP": "modelos/estacoes-e-pecas/fogueira.json", "forjaP": "modelos/estacoes-e-pecas/forja.json", "frasco": "modelos/pocoes-e-runas/frasco.json", "gema": "modelos/materiais/gema-do-vale.json", "graveto": "modelos/materiais/graveto.json", "janela": "modelos/estacoes-e-pecas/parede-com-janela.json", "lanca": "modelos/armas/lanca-de-pedra.json", "lanterna": "modelos/outros/lanterna.json", "laranja": "modelos/comidas/laranja.json", "lingote": "modelos/materiais/lingote-de-ferro.json", "lingoteOuro": "modelos/materiais/lingote-de-ouro.json", "maca": "modelos/comidas/maca.json", "machadoAco": "modelos/ferramentas/machado-de-aco.json", "machadoFerro": "modelos/ferramentas/machado-de-ferro.json", "machadoMadeira": "modelos/ferramentas/machado-de-madeira.json", "machadoPedra": "modelos/ferramentas/machado-de-pedra.json", "madeira": "modelos/materiais/madeira.json", "mapa": "modelos/outros/mapa-de-pergaminho.json", "mapaTesouro": "modelos/outros/mapa-do-tesouro.json", "minerioOuro": "modelos/materiais/minerio-de-ouro.json", "mochilaCouro": "modelos/armaduras/mochila-de-couro.json", "mochilaGrande": "modelos/armaduras/mochila-grande.json", "moeda": "modelos/materiais/moeda.json", "osso": "modelos/materiais/osso.json", "paAco": "modelos/ferramentas/pa-de-aco.json", "paFerro": "modelos/ferramentas/pa-de-ferro.json", "paMadeira": "modelos/ferramentas/pa-de-madeira.json", "paPedra": "modelos/ferramentas/pa-de-pedra.json", "pao": "modelos/comidas/pao.json", "parede": "modelos/estacoes-e-pecas/parede.json", "pedra": "modelos/materiais/pedra.json", "peitoralAco": "modelos/armaduras/peitoral-de-aco.json", "peitoralCouro": "modelos/armaduras/peitoral-de-couro.json", "peitoralFerro": "modelos/armaduras/peitoral-de-ferro.json", "picaretaAco": "modelos/ferramentas/picareta-de-aco.json", "picaretaFerro": "modelos/ferramentas/picareta-de-ferro.json", "picaretaMadeira": "modelos/ferramentas/picareta-de-madeira.json", "picaretaPedra": "modelos/ferramentas/picareta-de-pedra.json", "pocaoFome": "modelos/pocoes-e-runas/pocao-nutritiva.json", "pocaoForca": "modelos/pocoes-e-runas/pocao-de-forca.json", "pocaoVelocidade": "modelos/pocoes-e-runas/pocao-de-velocidade.json", "pocaoVida": "modelos/pocoes-e-runas/pocao-de-vida.json", "pocaoVisao": "modelos/pocoes-e-runas/pocao-de-visao-noturna.json", "pocoP": "modelos/estacoes-e-pecas/poco.json", "porta": "modelos/estacoes-e-pecas/porta.json", "portao": "modelos/estacoes-e-pecas/portao.json", "runaColeta": "modelos/pocoes-e-runas/runa-da-coleta.json", "runaDano": "modelos/pocoes-e-runas/runa-do-dano.json", "runaDur": "modelos/pocoes-e-runas/runa-da-durabilidade.json", "runaProt": "modelos/pocoes-e-runas/runa-da-protecao.json", "sela": "modelos/outros/sela.json", "semCenoura": "modelos/comidas/semente-cenoura.json", "semTrigo": "modelos/comidas/semente-trigo.json", "tabua": "modelos/materiais/tabua.json", "tearP": "modelos/estacoes-e-pecas/tear-de-couro.json", "telhado": "modelos/estacoes-e-pecas/telhado.json", "tocha": "modelos/outros/tocha.json", "trigo": "modelos/comidas/trigo.json", "ovo": "modelos/comidas/ovo.json", "pena": "modelos/outros/pena.json", "frangoCru": "modelos/comidas/frango-cru.json", "frangoAssado": "modelos/comidas/frango-assado.json", "ovoFrito": "modelos/comidas/ovo-frito.json", "bolo": "modelos/comidas/bolo.json", "balde": "modelos/outros/balde.json", "baldeAgua": "modelos/outros/balde-de-agua.json", "baldeLeite": "modelos/outros/balde-de-leite.json", "baldeLava": "modelos/outros/balde-de-lava.json"};
 window.__modelosFonte="embutidos";window.__modelosCarregados=0;
 function _corIdx(hex){hex=String(hex||"#b9c2cc").toLowerCase();
  let i=VOX_PAL.indexOf(hex);if(i<0){VOX_PAL.push(hex);i=VOX_PAL.length-1;}return i;}
@@ -1395,6 +1420,18 @@ function _rectsDeJson(d){
     rects.push([di,+p,a,b,w,h,_corIdx(c)]);}}}
  const tam=(Number.isInteger(d.tamanho)&&d.tamanho>=4&&d.tamanho<=64)?d.tamanho:16;
  return {tam,r:rects};}
+/* v4.8.0: modelos novos embutidos (mesmos JSON da pasta modelos/) */
+VOX_PAL.push("#f2ead8","#e8e2d2","#f4efe2","#d8cfb8","#e8a0a8","#d97c88","#f6f0dd","#f2a81c","#8a4a26","#f6ead2","#c1272d","#c3c9cf","#555a60","#2a86c4","#6e625a","#8a7a6e","#ff7a1a");
+VOX_HALF.ovo={tam:16,r:[[0,10,6,6,2,4,104],[0,10,14,6,4,4,104],[0,11,8,5,6,6,104],[0,9,18,7,2,2,104],[1,6,6,6,2,4,104],[1,6,14,6,4,4,104],[1,5,8,5,6,6,104],[1,7,18,7,2,2,104],[2,14,5,5,6,1,104],[2,14,5,6,1,5,104],[2,14,10,6,1,5,104],[2,14,6,10,4,1,104],[2,18,6,6,4,1,104],[2,18,6,7,1,3,104],[2,18,9,7,1,3,104],[2,18,7,9,2,1,104],[2,20,7,7,2,2,104],[3,6,6,6,4,4,104],[3,8,5,5,6,1,104],[3,8,5,6,1,5,104],[3,8,10,6,1,5,104],[3,8,6,10,4,1,104],[4,10,6,6,4,2,104],[4,10,6,14,4,4,104],[4,11,5,8,6,6,104],[4,9,7,18,2,2,104],[5,6,6,6,4,2,104],[5,6,6,14,4,4,104],[5,5,5,8,6,6,104],[5,7,7,18,2,2,104]]};
+VOX_HALF.pena={tam:16,r:[[0,4,6,7,2,1,105],[0,5,8,7,2,1,105],[0,6,10,7,2,1,105],[0,6,10,6,2,1,106],[0,6,10,8,2,1,107],[0,7,12,7,2,1,105],[0,7,12,6,2,1,106],[0,7,12,8,2,1,107],[0,8,14,7,2,1,105],[0,8,14,6,2,1,106],[0,8,14,8,2,1,107],[0,9,16,7,2,1,105],[0,9,16,6,2,1,106],[0,9,16,8,2,1,107],[0,10,18,7,2,1,105],[0,10,18,6,2,1,106],[0,10,18,8,2,1,107],[0,11,20,7,2,1,105],[0,11,20,6,2,1,106],[0,11,20,8,2,1,107],[0,12,22,7,2,1,105],[0,13,24,7,2,1,105],[1,3,6,7,2,1,105],[1,4,8,7,2,1,105],[1,5,10,7,2,1,105],[1,5,10,6,2,1,106],[1,5,10,8,2,1,107],[1,6,12,7,2,1,105],[1,6,12,6,2,1,106],[1,6,12,8,2,1,107],[1,7,14,7,2,1,105],[1,7,14,6,2,1,106],[1,7,14,8,2,1,107],[1,8,16,7,2,1,105],[1,8,16,6,2,1,106],[1,8,16,8,2,1,107],[1,9,18,7,2,1,105],[1,9,18,6,2,1,106],[1,9,18,8,2,1,107],[1,10,20,7,2,1,105],[1,10,20,6,2,1,106],[1,10,20,8,2,1,107],[1,11,22,7,2,1,105],[1,12,24,7,2,1,105],[2,8,7,3,1,1,105],[2,10,7,4,1,1,105],[2,12,7,5,1,1,105],[2,12,6,5,1,1,106],[2,12,8,5,1,1,107],[2,14,7,6,1,1,105],[2,14,6,6,1,1,106],[2,14,8,6,1,1,107],[2,16,7,7,1,1,105],[2,16,6,7,1,1,106],[2,16,8,7,1,1,107],[2,18,7,8,1,1,105],[2,18,6,8,1,1,106],[2,18,8,8,1,1,107],[2,20,7,9,1,1,105],[2,20,6,9,1,1,106],[2,20,8,9,1,1,107],[2,22,7,10,1,1,105],[2,22,6,10,1,1,106],[2,22,8,10,1,1,107],[2,24,7,11,1,1,105],[2,26,7,12,1,1,105],[3,6,7,3,1,1,105],[3,8,7,4,1,1,105],[3,10,7,5,1,1,105],[3,10,6,5,1,1,106],[3,10,8,5,1,1,107],[3,12,7,6,1,1,105],[3,12,6,6,1,1,106],[3,12,8,6,1,1,107],[3,14,7,7,1,1,105],[3,14,6,7,1,1,106],[3,14,8,7,1,1,107],[3,16,7,8,1,1,105],[3,16,6,8,1,1,106],[3,16,8,8,1,1,107],[3,18,7,9,1,1,105],[3,18,6,9,1,1,106],[3,18,8,9,1,1,107],[3,20,7,10,1,1,105],[3,20,6,10,1,1,106],[3,20,8,10,1,1,107],[3,22,7,11,1,1,105],[3,24,7,12,1,1,105],[4,8,3,6,1,2,105],[4,8,4,8,1,2,105],[4,8,11,22,1,2,105],[4,8,12,24,1,2,105],[4,9,5,10,1,2,107],[4,9,6,12,1,2,107],[4,9,7,14,1,2,107],[4,9,8,16,1,2,107],[4,9,9,18,1,2,107],[4,9,10,20,1,2,107],[5,7,3,6,1,2,105],[5,7,4,8,1,2,105],[5,7,11,22,1,2,105],[5,7,12,24,1,2,105],[5,6,5,10,1,2,106],[5,6,6,12,1,2,106],[5,6,7,14,1,2,106],[5,6,8,16,1,2,106],[5,6,9,18,1,2,106],[5,6,10,20,1,2,106]]};
+VOX_HALF.frangoCru={tam:16,r:[[0,10,10,5,8,2,108],[0,10,10,7,2,4,108],[0,10,16,7,2,4,108],[0,10,12,9,4,2,108],[0,9,18,6,4,4,109],[0,13,12,7,2,2,19],[0,14,14,7,4,2,19],[1,3,10,5,8,6,108],[1,4,18,6,4,4,109],[1,13,16,7,2,2,19],[2,18,5,3,6,1,108],[2,18,5,4,1,6,108],[2,18,10,4,1,6,108],[2,18,6,9,4,1,108],[2,22,6,4,4,5,109],[2,16,7,10,2,3,19],[2,18,7,13,2,1,19],[3,10,5,3,6,7,108],[3,12,7,10,2,3,19],[3,14,7,13,2,1,19],[4,11,3,10,7,8,108],[4,10,4,18,5,4,109],[4,9,10,12,3,4,19],[4,9,13,14,1,4,19],[5,5,3,10,7,8,108],[5,6,4,18,5,4,109],[5,7,10,12,3,4,19],[5,7,13,14,1,4,19]]};
+VOX_HALF.frangoAssado={tam:16,r:[[0,10,10,5,8,2,20],[0,10,10,7,2,4,20],[0,10,16,7,2,4,20],[0,10,12,9,4,2,20],[0,9,18,6,4,4,18],[0,13,12,7,2,2,19],[0,14,14,7,4,2,19],[1,3,10,5,8,6,20],[1,4,18,6,4,4,18],[1,13,16,7,2,2,19],[2,18,5,3,6,1,20],[2,18,5,4,1,6,20],[2,18,10,4,1,6,20],[2,18,6,9,4,1,20],[2,22,6,4,4,5,18],[2,16,7,10,2,3,19],[2,18,7,13,2,1,19],[3,10,5,3,6,7,20],[3,12,7,10,2,3,19],[3,14,7,13,2,1,19],[4,11,3,10,7,8,20],[4,10,4,18,5,4,18],[4,9,10,12,3,4,19],[4,9,13,14,1,4,19],[5,5,3,10,7,8,20],[5,6,4,18,5,4,18],[5,7,10,12,3,4,19],[5,7,13,14,1,4,19]]};
+VOX_HALF.ovoFrito={tam:16,r:[[0,14,8,3,4,10,110],[0,10,12,6,4,4,111],[1,2,8,3,4,10,110],[1,6,12,6,4,4,111],[2,12,3,2,10,4,110],[2,12,3,6,3,8,110],[2,12,10,6,3,8,110],[2,12,6,10,4,4,110],[2,16,6,6,4,4,111],[3,8,3,2,10,12,110],[4,13,2,8,12,4,110],[4,10,6,12,4,4,111],[5,3,2,8,12,4,110],[5,6,6,12,4,4,111]]};
+VOX_HALF.bolo={tam:16,r:[[0,14,6,2,10,12,112],[0,14,16,2,4,12,113],[0,6,20,4,4,1,114],[0,10,20,3,4,1,114],[0,13,20,5,4,1,114],[0,7,20,10,4,1,114],[0,12,20,11,4,1,114],[1,2,6,2,10,12,112],[1,2,16,2,4,12,113],[1,4,20,4,4,1,114],[1,8,20,3,4,1,114],[1,11,20,5,4,1,114],[1,5,20,10,4,1,114],[1,10,20,11,4,1,114],[2,20,2,2,12,2,113],[2,20,2,4,2,4,113],[2,20,5,4,9,1,113],[2,20,5,5,5,6,113],[2,20,11,5,3,5,113],[2,20,4,6,1,8,113],[2,20,10,7,1,7,113],[2,20,2,8,1,6,113],[2,20,3,10,1,4,113],[2,20,12,10,2,4,113],[2,20,6,11,4,3,113],[2,20,11,12,1,2,113],[2,20,5,13,1,1,113],[2,24,4,4,1,2,114],[2,24,10,5,1,2,114],[2,24,3,8,1,2,114],[2,24,11,10,1,2,114],[2,24,5,11,1,2,114],[3,6,2,2,12,12,112],[4,14,2,6,12,10,112],[4,14,2,16,12,4,113],[4,5,4,20,2,4,114],[4,4,8,20,2,4,114],[4,6,11,20,2,4,114],[4,11,5,20,2,4,114],[4,12,10,20,2,4,114],[5,2,2,6,12,10,112],[5,2,2,16,12,4,113],[5,4,4,20,2,4,114],[5,3,8,20,2,4,114],[5,5,11,20,2,4,114],[5,10,5,20,2,4,114],[5,11,10,20,2,4,114]]};
+VOX_HALF.balde={tam:16,r:[[0,5,4,5,6,6,44],[0,12,4,4,6,8,44],[0,4,10,4,12,8,44],[0,13,10,3,12,10,44],[0,13,22,3,2,10,115],[0,13,24,7,6,1,116],[0,4,24,7,4,1,116],[1,4,4,4,6,8,44],[1,11,4,5,6,6,44],[1,3,10,3,12,10,44],[1,12,10,4,12,8,44],[1,3,22,3,2,10,115],[1,3,24,7,6,1,116],[1,12,24,7,4,1,116],[2,10,4,4,8,1,44],[2,10,4,5,1,7,44],[2,10,11,5,1,7,44],[2,10,5,11,6,1,44],[2,24,3,3,4,10,115],[2,24,8,3,5,10,115],[2,24,7,4,1,8,115],[2,30,7,3,1,10,116],[3,4,4,4,8,1,44],[3,4,4,5,1,7,44],[3,4,11,5,1,7,44],[3,4,5,11,6,1,44],[3,10,3,3,10,1,44],[3,10,3,4,1,9,44],[3,10,12,4,1,9,44],[3,10,4,12,8,1,44],[3,22,4,4,8,8,115],[3,28,7,4,1,8,116],[4,12,4,4,8,6,44],[4,5,5,4,6,6,44],[4,13,3,10,10,12,44],[4,4,4,10,8,12,44],[4,13,3,22,10,2,115],[4,8,3,24,1,6,116],[4,8,12,24,1,6,116],[4,8,4,28,8,2,116],[5,4,4,4,8,6,44],[5,11,5,4,6,6,44],[5,3,3,10,10,12,44],[5,12,4,10,8,12,44],[5,3,3,22,10,2,115],[5,7,3,24,1,6,116],[5,7,12,24,1,6,116],[5,7,4,28,8,2,116]]};
+VOX_HALF.baldeAgua={tam:16,r:[[0,5,4,5,6,6,44],[0,12,4,4,6,8,44],[0,4,10,4,12,8,44],[0,13,10,3,12,10,44],[0,13,22,3,2,10,115],[0,13,24,7,6,1,116],[0,4,24,7,4,1,116],[1,4,4,4,6,8,44],[1,11,4,5,6,6,44],[1,3,10,3,12,10,44],[1,12,10,4,12,8,44],[1,3,22,3,2,10,115],[1,3,24,7,6,1,116],[1,12,24,7,4,1,116],[2,10,4,4,8,1,44],[2,10,4,5,1,7,44],[2,10,11,5,1,7,44],[2,10,5,11,6,1,44],[2,24,3,3,4,1,115],[2,24,8,3,5,1,115],[2,24,3,4,1,9,115],[2,24,12,4,1,9,115],[2,24,4,12,3,1,115],[2,24,8,12,4,1,115],[2,24,4,4,8,8,117],[2,30,7,3,1,10,116],[3,4,4,4,8,1,44],[3,4,4,5,1,7,44],[3,4,11,5,1,7,44],[3,4,5,11,6,1,44],[3,10,3,3,10,1,44],[3,10,3,4,1,9,44],[3,10,12,4,1,9,44],[3,10,4,12,8,1,44],[3,22,4,4,8,8,117],[3,28,7,4,1,8,116],[4,12,4,4,8,6,44],[4,5,5,4,6,6,44],[4,13,3,10,10,12,44],[4,4,4,10,8,12,44],[4,13,3,22,10,2,115],[4,8,3,24,1,6,116],[4,8,12,24,1,6,116],[4,8,4,28,8,2,116],[5,4,4,4,8,6,44],[5,11,5,4,6,6,44],[5,3,3,10,10,12,44],[5,12,4,10,8,12,44],[5,3,3,22,10,2,115],[5,7,3,24,1,6,116],[5,7,12,24,1,6,116],[5,7,4,28,8,2,116]]};
+VOX_HALF.baldeLeite={tam:16,r:[[0,5,4,5,6,6,44],[0,12,4,4,6,8,44],[0,4,10,4,12,8,44],[0,13,10,3,12,10,44],[0,13,22,3,2,10,115],[0,13,24,7,6,1,116],[0,4,24,7,4,1,116],[1,4,4,4,6,8,44],[1,11,4,5,6,6,44],[1,3,10,3,12,10,44],[1,12,10,4,12,8,44],[1,3,22,3,2,10,115],[1,3,24,7,6,1,116],[1,12,24,7,4,1,116],[2,10,4,4,8,1,44],[2,10,4,5,1,7,44],[2,10,11,5,1,7,44],[2,10,5,11,6,1,44],[2,24,3,3,4,1,115],[2,24,8,3,5,1,115],[2,24,3,4,1,9,115],[2,24,12,4,1,9,115],[2,24,4,12,3,1,115],[2,24,8,12,4,1,115],[2,24,4,4,8,8,110],[2,30,7,3,1,10,116],[3,4,4,4,8,1,44],[3,4,4,5,1,7,44],[3,4,11,5,1,7,44],[3,4,5,11,6,1,44],[3,10,3,3,10,1,44],[3,10,3,4,1,9,44],[3,10,12,4,1,9,44],[3,10,4,12,8,1,44],[3,22,4,4,8,8,110],[3,28,7,4,1,8,116],[4,12,4,4,8,6,44],[4,5,5,4,6,6,44],[4,13,3,10,10,12,44],[4,4,4,10,8,12,44],[4,13,3,22,10,2,115],[4,8,3,24,1,6,116],[4,8,12,24,1,6,116],[4,8,4,28,8,2,116],[5,4,4,4,8,6,44],[5,11,5,4,6,6,44],[5,3,3,10,10,12,44],[5,12,4,10,8,12,44],[5,3,3,22,10,2,115],[5,7,3,24,1,6,116],[5,7,12,24,1,6,116],[5,7,4,28,8,2,116]]};
+VOX_HALF.baldeLava={tam:16,r:[[0,5,4,5,6,6,118],[0,12,4,4,6,8,118],[0,4,10,4,12,8,118],[0,13,10,3,12,10,118],[0,13,22,3,2,10,119],[0,13,24,7,6,1,116],[0,4,24,7,4,1,116],[1,4,4,4,6,8,118],[1,11,4,5,6,6,118],[1,3,10,3,12,10,118],[1,12,10,4,12,8,118],[1,3,22,3,2,10,119],[1,3,24,7,6,1,116],[1,12,24,7,4,1,116],[2,10,4,4,8,1,118],[2,10,4,5,1,7,118],[2,10,11,5,1,7,118],[2,10,5,11,6,1,118],[2,24,3,3,4,1,119],[2,24,8,3,5,1,119],[2,24,3,4,1,9,119],[2,24,12,4,1,9,119],[2,24,4,12,3,1,119],[2,24,8,12,4,1,119],[2,24,4,4,8,8,120],[2,30,7,3,1,10,116],[3,4,4,4,8,1,118],[3,4,4,5,1,7,118],[3,4,11,5,1,7,118],[3,4,5,11,6,1,118],[3,10,3,3,10,1,118],[3,10,3,4,1,9,118],[3,10,12,4,1,9,118],[3,10,4,12,8,1,118],[3,22,4,4,8,8,120],[3,28,7,4,1,8,116],[4,12,4,4,8,6,118],[4,5,5,4,6,6,118],[4,13,3,10,10,12,118],[4,4,4,10,8,12,118],[4,13,3,22,10,2,119],[4,8,3,24,1,6,116],[4,8,12,24,1,6,116],[4,8,4,28,8,2,116],[5,4,4,4,8,6,118],[5,11,5,4,6,6,118],[5,3,3,10,10,12,118],[5,12,4,10,8,12,118],[5,3,3,22,10,2,119],[5,7,3,24,1,6,116],[5,7,12,24,1,6,116],[5,7,4,28,8,2,116]]};
 function _modelosStatus(txt,fixo){
  let el=document.getElementById("modelosStatus");
  if(!el){el=document.createElement("div");el.id="modelosStatus";
@@ -1508,6 +1545,28 @@ function fraco(){return S.modo!=="criativo"&&(S.hunger<=0||S.thirst<=0);}
 function danoFinal(d,escudoTier){const f=[1,.8,.65,.5,.4][escudoTier||0]||1;return Math.round(d*f);}
 /* mundo redondo (loop toroidal) */
 const WORLD=960,CHUNK=48;
+/* v4.7.0 (Denis): VARIAS cavernas espalhadas pelo mundo (antes era 1).
+   Cada uma: morro + boca propria fora, interior proprio em Y=60 no
+   mesmo XZ, minerios/baus/mobs proprios. S.caveId diz em qual o
+   jogador esta (save antigo sem caveId = caverna1, a original). */
+const CAVES=[
+ {id:"caverna1",x:58,z:-42,nome:"Caverna da Montanha",seed:4242,ferro:5,carvao:3,baus:2,mobs:3},
+ {id:"caverna2",x:-186,z:-132,nome:"Caverna Fria",seed:5151,ferro:4,carvao:4,baus:1,mobs:3},
+ {id:"caverna3",x:196,z:128,nome:"Caverna do Leste",seed:6262,ferro:6,carvao:2,baus:2,mobs:4},
+ {id:"caverna4",x:-228,z:196,nome:"Caverna do Rio",seed:7373,ferro:4,carvao:5,baus:1,mobs:3},
+ {id:"caverna5",x:248,z:-208,nome:"Caverna Profunda",seed:8484,ferro:7,carvao:3,baus:2,mobs:4},
+ {id:"caverna6",x:-72,z:-284,nome:"Caverna do Norte",seed:9595,ferro:5,carvao:4,baus:2,mobs:3},
+ {id:"caverna7",x:128,z:318,nome:"Caverna do Sul",seed:10606,ferro:6,carvao:3,baus:2,mobs:4},
+ {id:"caverna8",x:-338,z:-28,nome:"Caverna do Oeste",seed:11717,ferro:5,carvao:5,baus:1,mobs:3}];
+const CAVE=CAVES[0];
+function caveById(id){return CAVES.find(c=>c.id===id)||null;}
+function caveAtual(){return caveById(S.caveId)||CAVE;}
+function caveIdAtual(){return S.inCave?(S.caveId||CAVE.id):null;}
+function caveIdOf(v){return v===true?CAVE.id:(v||null);}
+function pertoDeCaverna(x,z,r){return CAVES.some(c=>
+ Math.hypot(wrapDelta(x-c.x),wrapDelta(z-c.z))<r);}
+function caminhoDeCaverna(x,z){return CAVES.some(c=>
+ Math.abs(wrapDelta(x-c.x))<5.5&&wrapDelta(z-c.z)>0&&wrapDelta(z-c.z)<22);}
 function wrapCoord(v){return ((v+WORLD/2)%WORLD+WORLD)%WORLD-WORLD/2;}
 function wrapDelta(d){return wrapCoord(d);}
 let WORLD_SEED=0,WORLD_ID="principal",WORLDS=[];
@@ -1527,7 +1586,7 @@ const rnd=(a,b)=>a+Math.random()*(b-a);
 /* ===== estado ===== */
 const S={playing:false,cls:"lenhador",hp:100,hunger:100,day:1,time:0.32,inv:{semTrigo:3,semCenoura:2,pao:1},
  hot:["machadoMadeira","picaretaMadeira","espadaMadeira","paMadeira","escudoMadeira","pao","carneAssada"],
- sel:0,muted:false,dead:false,spawn:null,chests:{},flats:{},dur:{},durBag:{},thirst:100,cantilAgua:0,equip:{},markers:[],bagOrder:null,rep:{},quests:{},mobKills:0,treasure:null,ruinsFound:[],bossNextDay:1,modo:"normal",runes:{},efeitos:{},forja:{fila:[],prog:0},traps:{},onda4:{boat:null,horse:null,blocks:{}},drops:[],plotsState:{},deathSpot:null,equipV310:false,estacoes:{},terrain:{},unlock:{},cantilAguas:[],torches:[],inCave:false,bushesBroken:{}};
+ sel:0,muted:false,dead:false,spawn:null,chests:{},flats:{},dur:{},durBag:{},thirst:100,cantilAgua:0,equip:{},markers:[],bagOrder:null,rep:{},quests:{},mobKills:0,treasure:null,ruinsFound:[],bossNextDay:1,modo:"normal",runes:{},efeitos:{},forja:{fila:[],prog:0},traps:{},onda4:{boat:null,horse:null,blocks:{}},drops:[],plotsState:{},deathSpot:null,equipV310:false,estacoes:{},terrain:{},unlock:{},cantilAguas:[],torches:[],inCave:false,caveId:null,bushesBroken:{}};
 let savedBuilds=[];
 const MODO_NOME={normal:"Sobrevivência",pacifico:"Pacífico",criativo:"Criativo"};
 const MIGRA={machado:"machadoMadeira",picareta:"picaretaPedra",enxada:"enxadaPedra",
@@ -1603,7 +1662,8 @@ let sv=null;try{sv=JSON.parse(localStorage.getItem("vale-save-"+WORLD_ID)||"null
    if(sv.unlock&&typeof sv.unlock==="object")S.unlock=sv.unlock;
    if(Array.isArray(sv.cantilAguas))S.cantilAguas=sv.cantilAguas.filter(x=>isFinite(x));
    if(Array.isArray(sv.torches))S.torches=sv.torches.filter(t=>t&&isFinite(t.x)&&isFinite(t.z)&&isFinite(t.y));
-   if(sv.inCave)S.inCave=true;
+   if(Array.isArray(sv.lavaPools))S.lavaPools=sv.lavaPools.filter(p=>p&&isFinite(p.x)&&isFinite(p.z));
+   if(sv.inCave){S.inCave=true;S.caveId=caveById(sv.caveId)?sv.caveId:CAVE.id;}
    /* v4.4.0: bussola/mapa antigos viram funcao desbloqueada, item some */
    ["bussola","mapa"].forEach(id=>{if((S.inv[id]||0)>0){S.unlock[id]=true;
     delete S.inv[id];S.hot=S.hot.map(h=>h===id?null:h);}});
@@ -1627,7 +1687,7 @@ function save(show){if(WORLD_ID!==STATE_WORLD_ID)return;try{const chave="vale-sa
             :{x:P.x,y:P.y,z:P.z,yaw:P.yaw,pitch:P.pitch})
    :(S.pos||null),chests:S.chests,flats:S.flats,dur:S.dur,durBag:S.durBag,thirst:S.thirst,cantilAgua:S.cantilAgua,
  equip:S.equip,equipV310:!!S.equipV310,markers:S.markers,bagOrder:S.bagOrder,rep:S.rep,quests:S.quests,mobKills:S.mobKills,treasure:S.treasure,ruinsFound:S.ruinsFound,bossNextDay:S.bossNextDay,modo:S.modo,runes:S.runes,efeitos:S.efeitos,forja:S.forja,estacoes:S.estacoes,traps:S.traps,onda4:S.onda4,
- drops:S.drops,deathSpot:S.deathSpot,terrain:S.terrain,bushesBroken:S.bushesBroken,unlock:S.unlock,cantilAguas:(typeof cantilUnits==="function"?cantilUnits():S.cantilAguas),torches:S.torches,inCave:!!S.inCave,plotsState:(typeof collectPlotsState==="function"?collectPlotsState():S.plotsState),
+ drops:S.drops,deathSpot:S.deathSpot,terrain:S.terrain,bushesBroken:S.bushesBroken,unlock:S.unlock,cantilAguas:(typeof cantilUnits==="function"?cantilUnits():S.cantilAguas),torches:S.torches,lavaPools:S.lavaPools||[],inCave:!!S.inCave,caveId:S.caveId||null,plotsState:(typeof collectPlotsState==="function"?collectPlotsState():S.plotsState),
  builds:(typeof placed!=="undefined"?placed.map(p=>({t:p.t,x:p.x,z:p.z,rot:p.rot,lv:p.lv,y:p.y,g:2})):savedBuilds)});
   localStorage.setItem(chave,dados);
   if(WORLD_ID==="principal")localStorage.setItem("vale-selvagem-save",dados);
@@ -1685,6 +1745,10 @@ function animalVoice(kind,vol){if(S.muted||vol<=.004)return;
   setTimeout(()=>tone(rnd(140,175),.13,"sawtooth",vol*.8,-60),170);}
  else if(kind==="ovelha"){for(let i=0;i<5;i++)
    setTimeout(()=>tone(520+Math.sin(i*2.2)*90,.07,"triangle",vol),i*62);}
+ else if(kind==="galinha"){for(let i=0;i<3;i++)
+   setTimeout(()=>tone(rnd(750,950),.06,"square",vol*.45,-260),i*95);}
+ else if(kind==="vaca"){tone(165,.42,"sawtooth",vol*.8,55);
+  setTimeout(()=>tone(148,.3,"sawtooth",vol*.55,-30),190);}
  else tone(rnd(950,1250),.09,"sine",vol*.7,350);}
 
 /* ===== three setup ===== */
@@ -1783,7 +1847,7 @@ function surfaceBlockType(x,z,nat){
  const cx=Math.floor(x),cz=Math.floor(z);
  const pertoRuina=(typeof RUINAS!=="undefined")&&RUINAS.some(r=>
   Math.hypot(wrapDelta(x-r.x),wrapDelta(z-r.z))<11);
- const pertoCaverna=Math.hypot(wrapDelta(x-58),wrapDelta(z+42))<15;
+ const pertoCaverna=pertoDeCaverna(x,z,15);
  if(pertoRuina||pertoCaverna)
   return _hash3(Math.floor(cx/2),0,Math.floor(cz/2),41)<.7?"musgo":"pedra";
  /* pedra de colina em mancha larga (4x4), nunca coluna isolada no
@@ -1847,7 +1911,8 @@ function groundHSmooth(x,z){x=wrapCoord(x);z=wrapCoord(z);
  const _so=seedPhase();
  let h=(Math.sin(x*T*7+1.3+_so)*Math.cos(z*T*8+_so*1.7)*3.4+Math.sin(x*T*2+2+_so*2.3)*Math.cos(z*T*3+_so)*6.5
   +Math.sin((x+z)*T*14+_so)*1.1+Math.sin(x*T*23+_so)*Math.cos(z*T*19)*.7)*flat;
- const dc=Math.hypot(wrapDelta(x-58),wrapDelta(z+42));h+=clamp(1-dc/30,0,1)*7; /* morro da caverna */
+ for(const cv of CAVES){const dc=Math.hypot(wrapDelta(x-cv.x),wrapDelta(z-cv.z));
+  h+=clamp(1-dc/30,0,1)*7;} /* morro de cada caverna */
  const dl=Math.hypot(wrapDelta(x+62),wrapDelta(z-48)); /* lago: bacia funda */
  if(dl<36){let t=clamp((36-dl)/16,0,1);t=t*t*(3-2*t);h=h*(1-t)+(-1.7)*t;}
  if(typeof riverDist==="function"){const dr=riverDist(x,z); /* leito do rio */
@@ -2197,8 +2262,8 @@ function buildChunk(cx,cz){ /* cx,cz já envolvidos (0..19) */
  const put=(fn,kind,i)=>{const lx=3+rng()*(CHUNK-6),lz=3+rng()*(CHUNK-6);
    const wx=wrapCoord(ox+lx),wz=wrapCoord(oz+lz),id=cx+":"+cz+":"+kind+i;
    if(Math.hypot(wrapDelta(wx),wrapDelta(wz))<17)return; /* praça da vila livre */
-    if(Math.hypot(wrapDelta(wx-58),wrapDelta(wz+42))<13)return; /* montanha da caverna livre */
-   if(Math.abs(wrapDelta(wx-58))<5.5&&wrapDelta(wz+42)>0&&wrapDelta(wz+42)<22)return; /* caminho da boca */
+    if(pertoDeCaverna(wx,wz,13))return; /* montanha da caverna livre */
+   if(caminhoDeCaverna(wx,wz))return; /* caminho da boca */
    if(Math.hypot(wrapDelta(wx+62),wrapDelta(wz-48))<24)return; /* lago */
    if(groundH(wx,wz)<1)return; /* nada nasce dentro da água/margem submersa */
    if(typeof riverDist==="function"&&riverDist(wx,wz)<7)return; /* nem no rio */
@@ -2243,7 +2308,9 @@ function updateChunks(){const NC=WORLD/CHUNK;
     nascer longe/teleportar/trocar qualidade, as rochas e casas surgiam
     flutuando no ceu antes do chao chegar (1 chunk por frame). */
  const _ck=(x,z)=>chunkKey(Math.floor((x+WORLD/2)/CHUNK),Math.floor((z+WORLD/2)/CHUNK));
- caveGroup.visible=chunks.has(_ck(CAVE.x,CAVE.z))&&!S.inCave;
+ caveGroup.visible=!S.inCave;
+ for(const cv of CAVES)if(cv.extGroup)
+  cv.extGroup.visible=chunks.has(_ck(cv.x,cv.z));
  villageGroup.visible=chunks.has(_ck(0,0));
  water.position.x=-62+Math.round((P.x+62)/WORLD)*WORLD;
  water.position.z=48+Math.round((P.z-48)/WORLD)*WORLD;
@@ -2366,24 +2433,54 @@ const plots=[];for(let i=0;i<4;i++)for(let j=0;j<3;j++){const x=-7+i*2.1,z=9+j*2
  const soil=box(1.8,.22,1.8,NAT_MAT.arada,x,y+.11,z,villageGroup);soil.receiveShadow=true;
  plots.push({x,z,y:y+.22,state:"empty",crop:null,t:0,obj:null});}
 
-/* ===== caverna (gruta no morro) ===== */
-const CAVE={x:58,z:-42};
-{const cy=groundH(CAVE.x,CAVE.z);
+/* ===== cavernas (gruta no morro, uma por entrada) ===== */
+function buildCaveExterior(cv){
+ const g=new THREE.Group();caveGroup.add(g);cv.extGroup=g;
+ cv.entrada={x:cv.x,z:cv.z+9.5};
+ const cy=groundH(cv.x,cv.z),rng=mulberry(hashSeed(cv.seed,551));
  for(let i=0;i<11;i++){const a=(i/10)*Math.PI*1.25+Math.PI*.87;
-  const x=CAVE.x+Math.cos(a)*7.5,z=CAVE.z+Math.sin(a)*7.5;
+  const x=cv.x+Math.cos(a)*7.5,z=cv.z+Math.sin(a)*7.5;
   const m=new THREE.Mesh(new THREE.DodecahedronGeometry(2.6+((i*37)%10)/10,0),MAT.darkRock);
-  m.position.set(x,groundH(x,z)+1.6,z);m.rotation.set(i,i*2,0);m.castShadow=true;m.receiveShadow=true;caveGroup.add(m);
+  m.position.set(x,groundH(x,z)+1.6,z);m.rotation.set(i,i*2,0);
+  m.castShadow=true;m.receiveShadow=true;g.add(m);
   addCollider(x,z,2.4);}
  for(let i=0;i<7;i++){const a=i*2.4,d=(i*1.7)%5.5;
   const m=new THREE.Mesh(new THREE.DodecahedronGeometry(2.4+((i*29)%10)/10,0),MAT.darkRock);
-  m.position.set(CAVE.x+Math.cos(a)*d,cy+5.6,CAVE.z+Math.sin(a)*d);m.castShadow=true;caveGroup.add(m);}
- const dark=new THREE.Mesh(new THREE.CircleGeometry(7.6,20),new THREE.MeshBasicMaterial({color:0x0a0c0e}));
- dark.rotation.x=-Math.PI/2;dark.position.set(CAVE.x,cy+.06,CAVE.z);caveGroup.add(dark);
- const glow=new THREE.PointLight(0xffc9a0,.7,13);glow.position.set(CAVE.x,cy+2.4,CAVE.z-2);caveGroup.add(glow);}
-oreNode(CAVE.x-3.4,CAVE.z-2.5,"ferro",caveGroup,"cave1");oreNode(CAVE.x+3.2,CAVE.z-3,"ferro",caveGroup,"cave2");
-oreNode(CAVE.x,CAVE.z-4.6,"ferro",caveGroup,"cave3");oreNode(CAVE.x-4.4,CAVE.z+1.5,"carvao",caveGroup,"cave4");
-oreNode(CAVE.x+4.4,CAVE.z+1,"carvao",caveGroup,"cave5");
-nodes.slice(-5).forEach(n=>{n.obj.position.set(n.x,groundH(n.x,n.z),n.z);n.fixed=true;});
+  m.position.set(cv.x+Math.cos(a)*d,cy+5.6,cv.z+Math.sin(a)*d);
+  m.castShadow=true;g.add(m);}
+ const dark=new THREE.Mesh(new THREE.CircleGeometry(7.6,20),
+  new THREE.MeshBasicMaterial({color:0x0a0c0e}));
+ dark.rotation.x=-Math.PI/2;dark.position.set(cv.x,cy+.06,cv.z);g.add(dark);
+ const glow=new THREE.PointLight(0xffc9a0,.7,13);
+ glow.position.set(cv.x,cy+2.4,cv.z-2);g.add(glow);
+ /* minerios do lado de fora, no morro */
+ [[-3.4,-2.5,"ferro"],[3.2,-3,"ferro"],[0,-4.6,"ferro"],
+  [-4.4,1.5,"carvao"],[4.4,1,"carvao"]].forEach(([ox,oz,kind],i)=>{
+  const n=oreNode(cv.x+ox,cv.z+oz,kind,g,cv.id+"-fora"+i,rng);
+  n.obj.position.set(cv.x+ox,groundH(cv.x+ox,cv.z+oz),cv.z+oz);n.fixed=true;});
+ /* montanha mais imponente + boca escura na entrada */
+ for(let i=0;i<16;i++){const a=rng()*6.28,d=rnd(2,10.5);
+  const x=cv.x+Math.cos(a)*d,z=cv.z+Math.sin(a)*d;
+  if(z>cv.z+5&&Math.abs(x-cv.x)<3.4)continue; /* caminho da entrada */
+  const sc=2.4+rng()*2.6;
+  const m=new THREE.Mesh(new THREE.DodecahedronGeometry(sc,0),MAT.darkRock);
+  m.position.set(x,groundH(x,z)+sc*.3+(10.5-d)*.16,z);
+  m.rotation.set(rng()*3,rng()*3,0);m.castShadow=true;m.receiveShadow=true;
+  g.add(m);}
+ const cyE=groundH(cv.x,cv.z+8.2);
+ const boca=new THREE.Mesh(new THREE.CircleGeometry(2.3,20),
+  new THREE.MeshBasicMaterial({color:0x04060a}));
+ boca.position.set(cv.x,cyE+1.85,cv.z+8.2);g.add(boca);
+ const arco=new THREE.Mesh(new THREE.TorusGeometry(2.45,.42,8,18,Math.PI),
+  MAT.darkRock);
+ arco.position.set(cv.x,cyE+.15,cv.z+8.3);arco.scale.y=1.18;
+ arco.castShadow=true;g.add(arco);
+ [-3.4,3.4].forEach(dx=>{const m=new THREE.Mesh(
+   new THREE.DodecahedronGeometry(2.1,0),MAT.darkRock);
+  m.position.set(cv.x+dx,cyE+.8,cv.z+8);m.rotation.set(dx,dx*2,0);
+  m.castShadow=true;m.receiveShadow=true;g.add(m);});
+ makeSign(cv.nome.toUpperCase(),cv.x,cyE+4.6,cv.z+8.6,"#0d0a10cc",g);}
+CAVES.forEach(buildCaveExterior);
 
 /* ===== personagens low-poly ===== */
 function lpMat(color){return new THREE.MeshPhongMaterial({color,flatShading:true,shininess:0});}
@@ -2425,6 +2522,50 @@ const npcs=[];const npcCols=[[0x3a7bd5,0x33415c],[0xd54a7b,0x5c3350],[0x3fae6a,0
 for(let i=0;i<5;i++){const g=person(npcCols[i][0],npcCols[i][1]);scene.add(g);
  npcs.push({obj:g,x:rnd(-8,8),z:rnd(-8,10),tx:0,tz:0,wt:rnd(0,3),nome:NPC_FALAS[i][0],fala:NPC_FALAS[i][1],ph:rnd(0,9)});}
 function animal(kind){const g=new THREE.Group();
+ if(kind==="galinha"){
+  const m=lpMat(0xf4efe2),mDark=lpMat(0xd8cfb8);
+  const body=lp(new THREE.SphereGeometry(.34,10,8),m,0,.46,0,g);body.scale.set(1.15,.95,.9);
+  const head=lp(new THREE.SphereGeometry(.19,9,7),m,.4,.72,0,g);
+  const eyeM=new THREE.MeshBasicMaterial({color:0x222222});
+  lp(new THREE.SphereGeometry(.032,6,5),eyeM,.52,.78,-.11,g);
+  lp(new THREE.SphereGeometry(.032,6,5),eyeM,.52,.78,.11,g);
+  const bico=lp(new THREE.ConeGeometry(.07,.2,6),lpMat(0xe89a1c),.62,.68,0,g);
+  bico.rotation.z=-Math.PI/2;
+  lp(new THREE.SphereGeometry(.09,7,6),lpMat(0xc1272d),.38,.92,0,g);
+  lp(new THREE.SphereGeometry(.07,7,6),lpMat(0xc1272d),.5,.6,0,g);
+  [-.3,.3].forEach(z=>{const asa=lp(new THREE.SphereGeometry(.24,8,6),mDark,-.02,.5,z,g);
+   asa.scale.set(1.1,.8,.35);});
+  const rabo=lp(new THREE.ConeGeometry(.18,.42,7),mDark,-.42,.66,0,g);
+  rabo.rotation.z=.85;
+  [[.12,-.13],[.12,.13]].forEach(p=>{
+   lp(new THREE.CylinderGeometry(.028,.028,.3,6),lpMat(0xe89a1c),p[0],.15,p[1],g);});
+  g.traverse(o=>{o.castShadow=true;});return g;}
+ if(kind==="vaca"){
+  const m=lpMat(0x6b4a34),mClaro=lpMat(0xe8e0d2),mDark=lpMat(0x3a281a);
+  const body=lp(new THREE.SphereGeometry(.58,11,9),m,0,.92,0,g);body.scale.set(1.35,.95,.92);
+  [[-.35,.45,.3],[.28,.45,-.28],[.05,.5,.42]].forEach(p=>{
+   const mancha=lp(new THREE.SphereGeometry(rnd(.2,.3),8,6),mClaro,p[0],1.02,p[2]*.82,g);
+   mancha.scale.set(1,.8,.4);});
+  const head=lp(new THREE.SphereGeometry(.34,10,8),m,.88,1.08,0,g);head.scale.set(.95,.95,.9);
+  const focinho=lp(new THREE.SphereGeometry(.2,9,7),lpMat(0xd9a0a8),1.16,.94,0,g);
+  focinho.scale.set(.7,.75,1.05);
+  const eyeM=new THREE.MeshBasicMaterial({color:0x1c120a});
+  lp(new THREE.SphereGeometry(.045,6,5),eyeM,1.05,1.2,-.2,g);
+  lp(new THREE.SphereGeometry(.045,6,5),eyeM,1.05,1.2,.2,g);
+  [-.26,.26].forEach(z=>{
+   const chifre=lp(new THREE.ConeGeometry(.055,.3,6),mClaro,.78,1.44,z,g);
+   chifre.rotation.x=z>0?-.5:.5;
+   const orelha=lp(new THREE.SphereGeometry(.11,7,6),m,.72,1.3,z*1.35,g);
+   orelha.scale.set(.6,.5,1);});
+  const ubre=lp(new THREE.SphereGeometry(.22,9,7),lpMat(0xe0a8b4),-.42,.48,0,g);
+  ubre.scale.set(1,.8,.9);
+  const rabo=lp(new THREE.CylinderGeometry(.035,.05,.8,6),mDark,-.82,.86,0,g);
+  rabo.rotation.z=.35;
+  lp(new THREE.SphereGeometry(.09,7,6),mDark,-.96,.48,0,g);
+  [[-.5,-.3],[.5,-.3],[-.5,.3],[.5,.3]].forEach(p=>{
+   lp(new THREE.CylinderGeometry(.1,.085,.62,7),m,p[0],.31,p[1],g);
+   const casco=lp(new THREE.SphereGeometry(.1,7,6),mDark,p[0],.06,p[1],g);casco.scale.y=.6;});
+  g.traverse(o=>{o.castShadow=true;});return g;}
  const col=kind==="porco"?0xf0a8b8:kind==="ovelha"?0xf2f0e8:0xb8a898;
  const m=lpMat(col),mDark=lpMat(kind==="porco"?0xe07898:0x8a7a68);
  const body=lp(new THREE.SphereGeometry(.5,10,8),m,0,.62,0,g);body.scale.set(1.25,.95,.95);
@@ -2452,11 +2593,13 @@ function animal(kind){const g=new THREE.Group();
 const animals=[];
 function spawnAnimal(){const a=rnd(0,6.28),d=rnd(26,70),x=wrapCoord(P.x+Math.cos(a)*d),z=wrapCoord(P.z+Math.sin(a)*d);
  const bio=(typeof biomeAt==="function")?biomeAt(x,z):"campo";
- const kinds=bio==="campo"?["ovelha","ovelha","porco","coelho"]:
-  bio==="floresta"?["coelho","coelho","porco","ovelha"]:
-  bio==="pantano"?["porco","porco","coelho"]:["porco","ovelha","coelho"];
+ const kinds=bio==="campo"?["ovelha","ovelha","porco","coelho","galinha","galinha","vaca"]:
+  bio==="floresta"?["coelho","coelho","porco","ovelha","galinha"]:
+  bio==="pantano"?["porco","porco","coelho","galinha"]:["porco","ovelha","coelho","galinha","vaca"];
  const kind=kinds[Math.floor(Math.random()*kinds.length)],g=animal(kind);scene.add(g);
- animals.push({obj:g,kind,x,z,tx:x,tz:z,wt:rnd(0,4),hp:kind==="coelho"?2:4,ph:rnd(0,9),flee:0});}
+ animals.push({obj:g,kind,x,z,tx:x,tz:z,wt:rnd(0,4),
+  hp:kind==="coelho"||kind==="galinha"?2:kind==="vaca"?8:4,ph:rnd(0,9),flee:0,
+  eggT:kind==="galinha"?rnd(35,80):0});}
 const mobs=[];
 function spawnMob(){return spawnMobKind("sombra");}
 
@@ -2621,7 +2764,8 @@ function buildHeldItem(id){/* v3.9: modelo voxel do Denis */
   box(.58,.3,.5,M(0x8e1620),0,-.12,0,toolGrp);
   box(.34,.14,.34,M(0x54381a),0,.14,0,toolGrp);}
  else if(ITEMS[id]&&ITEMS[id].bloco){
-  box(.46,.46,.46,id==="blocoPedra"?MAT.rock:id==="blocoTabua"?
+  box(.46,.46,.46,id==="blocoVidro"?new THREE.MeshPhongMaterial({color:0xbfe3ea,
+    transparent:true,opacity:.35,shininess:160}):id==="blocoPedra"?MAT.rock:id==="blocoTabua"?
    new THREE.MeshLambertMaterial({map:woodTex,color:0xd8b078}):MAT.wood,0,.08,0,toolGrp)
    .rotation.set(.4,.6,.15);}
  else box(.34,.34,.34,M(0xc9a24b),0,.05,0,toolGrp).rotation.set(.5,.6,.2);
@@ -2913,7 +3057,7 @@ function supportTopAt(cx,cz,maxY){
    best=Math.max(best,p.y+SLAB_H);}
  return best;}
 function pieceBaseY(t,x,z,lv,rot){
- if(S.inCave&&Math.hypot(wrapDelta(x-58),wrapDelta(z+42))<21)
+ if(S.inCave&&Math.hypot(wrapDelta(x-caveAtual().x),wrapDelta(z-caveAtual().z))<21)
   return 60+lv*LV_H; /* CAVE_Y, definido mais abaixo no arquivo */
  const cells=pieceCells(t,x,z,0);
  const cx=Math.floor(wrapCoord(x)),cz=Math.floor(wrapCoord(z));
@@ -3241,8 +3385,8 @@ function ceilingYAt(x,z,py){
   if(under>py+.5&&(cap===null||under<cap))cap=under;}
  return cap;}
 function groundYAt(x,z,py){
- if(S.inCave&&Math.abs(wrapDelta(x-CAVE.x))<CAVE_R+2&&
-    Math.abs(wrapDelta(z-CAVE.z))<CAVE_R+2){
+ if(S.inCave&&Math.abs(wrapDelta(x-caveAtual().x))<CAVE_R+2&&
+    Math.abs(wrapDelta(z-caveAtual().z))<CAVE_R+2){
   let gy=CAVE_Y;
   for(const p of placed){
    const top=pieceSupportTop(p,x,z,py);
@@ -3701,7 +3845,7 @@ addEventListener("keydown",e=>{keys[e.code]=true;
  if(e.code==="KeyC"){if(invOpen&&invTab==="build")toggleInv(false);else openInvTab("build");}
  if(e.code==="KeyP")togglePause();
  if(e.code==="KeyF"&&!panelOpen())placeHeld();
- if(e.code==="KeyX"&&!panelOpen()){if(typeof blockState!=="undefined"&&blockState.on)removeBlock();else if(buildState.on)doRemove();}
+ if(e.code==="KeyX"&&!panelOpen()){if(typeof blockState!=="undefined"&&blockState.on)removeBlock(true);else if(buildState.on)doRemove();}
  if(e.code.startsWith("Digit")&&!panelOpen()){const n=+e.code.slice(5);
   if(n>=1&&n<=S.hot.length)selectSlot(n-1);}});
 addEventListener("keyup",e=>keys[e.code]=false);
@@ -3803,7 +3947,7 @@ bindBtn("bMenu",()=>setDrawer(!drawerOpen));
 document.addEventListener("pointerdown",e=>{if(drawerOpen&&!e.target.closest("#drawer")&&!e.target.closest("#bMenu")){
  setDrawer(false);if(S.playing&&!panelOpen())lockMouse();}});
 bindBtn("bbPlace",()=>{placeHeld();buildHeld=true;buildPlaceT=.36;},()=>{buildHeld=false;});
-bindBtn("bbRemove",()=>{if(typeof blockState!=="undefined"&&blockState.on)removeBlock();else doRemove();});
+bindBtn("bbRemove",()=>{if(typeof blockState!=="undefined"&&blockState.on)removeBlock(true);else doRemove();});
 bindBtn("bbRot",()=>{if(typeof blockState!=="undefined"&&blockState.on)cycleBlock(1);else{buildState.rotOff+=Math.PI/2;refreshGhost();}});
 bindBtn("bbUp",()=>adjustBuildLevel(1));
 bindBtn("bbDown",()=>adjustBuildLevel(-1));
@@ -4234,6 +4378,19 @@ function aimedBed(){
   if(hit!==null&&hit<bd){bd=hit;best={o:b.ref||b,hit};}}
  return best;}
 function promptTarget(){
+ /* v4.8.0: balde na mao tem prioridade (vaca/lava/agua/beber/despejar) */
+ if(typeof heldId==="function"&&["balde","baldeAgua","baldeLeite","baldeLava"].includes(heldId())){
+  const bid=heldId();
+  if(bid==="balde"){
+   if(typeof aimedCow==="function"&&aimedCow())
+    return{type:"balde",txt:"Ordenhar a vaca (balde de leite)"};
+   if(typeof lavaPoolPerto==="function"&&lavaPoolPerto(4.4))
+    return{type:"balde",txt:"Encher o balde de lava no poço"};
+   if(typeof nearWater==="function"&&nearWater())
+    return{type:"balde",txt:"Encher o balde de água"};}
+  else if(bid==="baldeLeite")return{type:"balde",txt:"Beber o leite (+22 fome, +32 sede)"};
+  else if(bid==="baldeAgua")return{type:"balde",txt:"Beber do balde (+42 sede) · mire num canteiro pra regar"};
+  else if(bid==="baldeLava")return{type:"balde",txt:"Despejar a lava (cria um poço onde você mira)"};}
  /* v4.5.8: cantil na mao perto da agua enche primeiro — antes o aviso
     do terreno/no/barco roubava o E/USAR na margem do lago */
  if(typeof heldId==="function"&&heldId()==="cantil"&&
@@ -4248,9 +4405,11 @@ function promptTarget(){
  const cand=[];
  const add=(hit,t)=>{if(hit!==null)cand.push({hit,t});};
  if(!S.inCave&&typeof cavePrompt==="function"){
-  add(aimBox(CAVE_ENTRANCE.x,CAVE_ENTRANCE.z,groundH(CAVE_ENTRANCE.x,CAVE_ENTRANCE.z),
-   4.8,4.4,2.5,0,AIM_MAX.caverna),
-   {type:"caveIn",txt:"Entrar na caverna (minérios, baús e mobs lá dentro)"});}
+  for(const cv of CAVES){
+   const ex=cv.x,ez=cv.z+9.5;
+   add(aimBox(ex,ez,groundH(ex,ez),4.8,4.4,2.5,0,AIM_MAX.caverna),
+    {type:"caveIn",o:cv,txt:"Entrar na "+cv.nome.toLowerCase()+
+     " (minérios, baús e mobs lá dentro)"});}}
  if(!S.inCave&&typeof onda4Prompt==="function"){
   if(typeof boatSt!=="undefined"&&boatSt.obj&&!boatSt.riding)
    add(aimBox(boatSt.x,boatSt.z,groundH(boatSt.x,boatSt.z)-.3,1.8,1.6,3.8,
@@ -4273,7 +4432,7 @@ function promptTarget(){
   add(aimBox(door.x,door.z,base,1.25,2.2,.6,door.rot||0,AIM_MAX.porta),
    {type:"door",o:door,txt:door.open?"Fechar a porta":"Abrir a porta"});}
  for(const chest of chests){
-  if(!!chest.cave!==!!S.inCave)continue;
+  if(caveIdOf(chest.cave)!==caveIdAtual())continue;
   const pr=chest.placedRef;
   const base=pr?pr.y:(chest.cave?CAVE_Y:groundH(chest.x,chest.z));
   add(aimBox(chest.x,chest.z,base,1.25,.95,.9,pr?pr.rot:0,AIM_MAX.bau),
@@ -4295,7 +4454,8 @@ function promptTarget(){
    {type:"erva",o:e,txt:"Colher "+ITEMS[e.id].n});}
  for(const q of placed){if(q.t!=="pocoP")continue;
   add(aimBox(q.x,q.z,q.y,1.1,1.5,1.15,q.rot,AIM_MAX.poco),
-   {type:"poco",o:q,txt:(has("cantil")&&cantilUnits().some(a=>a<3))?
+   {type:"poco",o:q,txt:heldId()==="balde"?"Encher o balde de água no poço":
+    (has("cantil")&&cantilUnits().some(a=>a<3))?
     "Encher o cantil no poço":"Beber do poço (+22 sede)"});}
  { /* estacoes: peca colocada ou bancada/fogueira da vila, so na mira */
   const sts=[["forja","forja","Usar a forja (fundir/assar com carvão)"],
@@ -4326,11 +4486,13 @@ function promptTarget(){
    {type:"plot",o:plot,txt:plot.state==="empty"?"Plantar semente":
     plot.state==="ready"?"Colher!":
     ((typeof heldId==="function"&&heldId()==="cantil"&&heldCantilAgua()>0)?
-     "Regar o canteiro com o cantil":"Crescendo…")});}
+     "Regar o canteiro com o cantil":
+     (typeof heldId==="function"&&heldId()==="baldeAgua")?
+     "Regar o canteiro com o balde de água":"Crescendo…")});}
  if(cand.length){cand.sort((a,b)=>a.hit-b.hit);return cand[0].t;}
  if(typeof onda4Prompt==="function"&&!S.inCave){const o4=onda4Prompt();
   if(o4&&(o4.type==="boatPlace"||o4.type==="swim"))return o4;}
- const node=nearest(nodes.filter(n=>!!n.cave===!!S.inCave),3.8);if(node)return{type:"node",o:node,
+ const node=nearest(nodes.filter(n=>caveIdOf(n.cave)===caveIdAtual()),3.8);if(node)return{type:"node",o:node,
   txt:node.nome+" — "+reqLabel(node)};
  const an=nearest(animals,3.6);if(an)return{type:"animal",o:an,
   txt:an.kind.charAt(0).toUpperCase()+an.kind.slice(1)};
@@ -4425,12 +4587,14 @@ function hlFollow(now){if(!hlOn)return;
   hlGrp.position.z+=p.z-_hlBase.z;
   _hlBase.copy(p);}}
 let talkT=null;
-const INTERACT_TYPES={npc:1,bed:1,door:1,chest:1,fire:1,bench:1,plot:1,cantil:1,lake:1,poco:1,forja:1,amolar:1,erva:1,trap:1,boatOn:1,boatOff:1,boatPlace:1,horseOn:1,horseOff:1,horseFeed:1,horseSaddle:1,caveIn:1,caveOut:1};
+const INTERACT_TYPES={npc:1,bed:1,door:1,chest:1,fire:1,bench:1,plot:1,cantil:1,lake:1,poco:1,forja:1,amolar:1,erva:1,trap:1,boatOn:1,boatOff:1,boatPlace:1,horseOn:1,horseOff:1,horseFeed:1,horseSaddle:1,caveIn:1,caveOut:1,balde:1};
 function interact(){if(!S.playing||S.dead)return;const t=promptTarget();
- if(t&&t.type==="caveIn"){enterCave();return;}
+ if(t&&t.type==="balde"&&typeof useBucket==="function"){useBucket();return;}
+ if(t&&t.type==="caveIn"){enterCave(t.o);return;}
  if(t&&t.type==="caveOut"){exitCave();return;}
  if(t&&typeof onda4Interact==="function"&&onda4Interact(t))return;
  if(!t||!INTERACT_TYPES[t.type]){
+  if(typeof useBucket==="function"&&["balde","baldeAgua","baldeLeite","baldeLava"].includes(heldId())){useBucket();return;}
   const pid=(typeof heldPotionId==="function")?heldPotionId():null;
   if(pid)usePotion(pid);else useHeldFood();return;}
  if(t.type==="forja"||t.type==="fire"||t.type==="bench"){openStation(t.kind||(t.type==="fire"?"fogueira":"bancada"),t.o);return;}
@@ -4478,6 +4642,10 @@ function usePlot(p){
    ". Ande por cima pra pegar.");sPick();
   if(p.obj){(p.own?scene:villageGroup).remove(p.obj);p.obj=null;}
   p.state="empty";p.crop=null;p.t=0;p.wet=0;save();}
+ else if((typeof heldId==="function")&&heldId()==="baldeAgua"){
+  bucketSwap("baldeAgua","balde");p.wet=120;sFill();
+  toast("Regou o canteiro com o balde: cresce bem mais rápido por um tempo. O balde voltou vazio.",3200);
+  refreshHot();save();}
  else if((typeof heldId==="function")&&heldId()==="cantil"&&heldCantilAgua()>0){
   setHeldCantilAgua(heldCantilAgua()-1);p.wet=90;sFill();
   toast("Regou o canteiro: cresce bem mais rápido por um tempo. Este cantil: "+heldCantilAgua()+"/3 goles.",3000);
@@ -4613,7 +4781,10 @@ function lavaTick(dt){
  if(!S.playing||S.dead||S.modo==="criativo")return;
  _lavaT-=dt;if(_lavaT>0)return;_lavaT=.5;
  const by=Math.floor(P.y-.2);
- if(blockTypeAt(P.x,by,P.z)==="lava"&&!terrainRemoved(P.x,by,P.z)){
+ const poolPerto=(typeof allLavaPools==="function")?allLavaPools().some(p=>
+  caveIdOf(p.cave)===caveIdAtual()&&dist2d(p.x,p.z)<2.05&&
+  Math.abs(P.y-(p.cave?CAVE_Y:groundH(p.x,p.z)))<1.6):false;
+ if(poolPerto||(blockTypeAt(P.x,by,P.z)==="lava"&&!terrainRemoved(P.x,by,P.z))){
   S.hp=Math.max(0,S.hp-9);P.vy=5.5;P.ground=false;
   burst(P.x,P.y+.4,P.z,0xff7a1a,22);sHit();
   toast("LAVA! Saia daí!",1800);refreshBars();
@@ -4633,7 +4804,8 @@ function doHit(){
  {const tc=(typeof nearestTorch==="function")?nearestTorch(3.4):null;
   if(tc){P.swing=1;breakTorch(tc);return;}}
  {const ap=(typeof aimedPiece==="function")?aimedPiece():null;
-  const foePerto=nearest(mobs,2.4)||nearest(animals,2.4);
+  const foePerto=nearest(mobs,2.4)||nearest(animals,2.4)||
+   (typeof horses!=="undefined"?nearest(horses.filter(h=>!h.riding),2.4):null);
   if(ap&&(!foePerto||ap.d<dist2d(foePerto.x,foePerto.z))){
    hitPiece(ap.p);return;}}
  {const rb=blockRay(); /* bloco seu na mira: BATER tira e devolve o material */
@@ -4667,7 +4839,8 @@ function doHit(){
   n.hp-=dmg;n.shake=1;burst(n.x,n.y,n.z,(n.kind==="tree"||n.kind==="bush")?0x6cab4a:0xb8bcc2,7);
   if(toolId&&(tool===needType))wearTool(toolId,1);
   if(n.hp<=0)breakNode(n);return;}
- const foe=nearest(mobs,3.8)||nearest(animals,3.8);
+ const foe=nearest(mobs,3.8)||nearest(animals,3.8)||
+  (typeof horses!=="undefined"?nearest(horses.filter(h=>!h.riding),3.8):null);
  if(foe){sHit();let dmg=(tool==="sword"?toolPower()*2.2:tool?1.5:1.1)*(cls.dmg||1);
   dmg*=1+.3*((typeof runeCount==="function")?runeCount(toolId,"dano"):0);
   if(S.efeitos&&S.efeitos.forca>0)dmg*=1.6;
@@ -4676,6 +4849,8 @@ function doHit(){
   const dx=wrapDelta(foe.x-P.x),dz=wrapDelta(foe.z-P.z),d=Math.hypot(dx,dz)||1;
   foe.x=wrapCoord(foe.x+dx/d*.7);foe.z=wrapCoord(foe.z+dz/d*.7);burst(foe.x,groundH(foe.x,foe.z)+1,foe.z,0xc1272d,10);
   if(foe.flee!==undefined)foe.flee=2.2;
+  if(typeof horses!=="undefined"&&horses.includes(foe)){foe.flee=2.6;sNeigh();
+   if(foe.tamed&&foe.hp>0)toast("Você bateu no seu cavalo! ("+Math.ceil(foe.hp)+"/30 de vida)",2400);}
   if(toolId&&tool!=="shield")wearTool(toolId,1);
   if(foe.hp<=0)killFoe(foe);return;}
  {const r=terrainRay();if(r){digTerrainBlock(r);return;}}
@@ -4711,11 +4886,32 @@ function breakNode(n){sBreak();burst(n.x,n.y,n.z,(n.kind==="tree"||n.kind==="bus
   toast("Caiu "+q+"× "+ITEMS[n.ore].n.toLowerCase()+". Ande por cima pra pegar.");}
  save();
 }
-function killFoe(f){if(f.kind&&animals.includes(f)){
+function killFoe(f){
+ if(typeof horses!=="undefined"&&horses.includes(f)){ /* v4.8.0: da pra matar o cavalo */
+  const loot=[["couro",2],["carneCrua",2]];
+  if(f.saddle)loot.push(["sela",1]);
+  dropLoot(loot,f.x,f.z);
+  toast((f.tamed?"Seu cavalo caiu! ":"Cavalo abatido! ")+
+   "Caiu 2× couro, 2× carne crua"+(f.saddle?", 1× sela":"")+
+   ". Ande por cima pra pegar.",3600);
+  if(f.riding){f.riding=false;P.y=groundH(P.x,P.z);P.vy=0;}
+  scene.remove(f.obj);horses.splice(horses.indexOf(f),1);
+  if(myHorse===f){myHorse=null;if(S.onda4)S.onda4.horse=null;}
+  setTimeout(()=>spawnWildHorses(1),20000);
+  sBreak();save();return;}
+ if(f.kind&&animals.includes(f)){
   const q=2+(CLASSES[S.cls].meatBonus||0);
-  const couroQ=f.kind==="coelho"?1:2;
-  dropLoot([["carneCrua",q],["couro",couroQ]],f.x,f.z);
-  toast("Caiu "+q+"× carne crua, "+couroQ+"× couro. Ande por cima pra pegar.");
+  if(f.kind==="galinha"){
+   const penaQ=1+(Math.random()<.6?1:0);
+   dropLoot([["frangoCru",1],["pena",penaQ]],f.x,f.z);
+   toast("Caiu 1× frango cru, "+penaQ+"× pena. Ande por cima pra pegar.");}
+  else if(f.kind==="vaca"){
+   dropLoot([["carneCrua",q+1],["couro",2]],f.x,f.z);
+   toast("Caiu "+(q+1)+"× carne crua, 2× couro. Ande por cima pra pegar.");}
+  else{
+   const couroQ=f.kind==="coelho"?1:2;
+   dropLoot([["carneCrua",q],["couro",couroQ]],f.x,f.z);
+   toast("Caiu "+q+"× carne crua, "+couroQ+"× couro. Ande por cima pra pegar.");}
   scene.remove(f.obj);animals.splice(animals.indexOf(f),1);
   setTimeout(spawnAnimal,15000);}
  else{const kind=f.kind||"sombra";S.mobKills=(S.mobKills||0)+1;
@@ -4794,7 +4990,7 @@ function die(){if(S.dead)return;S.dead=true;morteT=null;document.body.classList.
   (S.spawn?" Seu ponto de renascimento é a cama onde dormiu por último.":"");
  save();}
 $("respawnBtn").onclick=()=>{
- S.hp=100;S.hunger=70;S.thirst=70;S.dead=false;S.inCave=false;
+ S.hp=100;S.hunger=70;S.thirst=70;S.dead=false;S.inCave=false;S.caveId=null;
  if(S.spawn){P.x=wrapCoord(S.spawn.x+(S.spawn.beside?0:1.5));P.z=wrapCoord(S.spawn.z);}
  else{P.x=0;P.z=8;}
  P.y=(S.spawn&&isFinite(S.spawn.y))?S.spawn.y:groundH(P.x,P.z);P.vy=0;/* v4.4.1: renasce no mesmo horario da morte */
@@ -4809,7 +5005,7 @@ function sleep(bed){if(bed){
   else S.spawn={x:bed.x,z:bed.z};
   save();}
  $("fade").style.opacity=1;sSleep();
-  setTimeout(()=>{S.day++;S.time=.3;S.inCave=false;S.hunger=clamp(S.hunger-14/1.6,0,100);S.thirst=clamp(S.thirst-18/1.6,0,100);S.hp=clamp(S.hp+25,0,100);
+  setTimeout(()=>{S.day++;S.time=.3;S.inCave=false;S.caveId=null;S.hunger=clamp(S.hunger-14/1.6,0,100);S.thirst=clamp(S.thirst-18/1.6,0,100);S.hp=clamp(S.hp+25,0,100);
   mobs.forEach(m=>scene.remove(m.obj));mobs.length=0;
   $("fade").style.opacity=0;refreshBars();save();
   toast("Dia "+S.day+"! Você dormiu bem. Ponto de renascimento definido nesta cama.",3400);},900);}
@@ -4874,7 +5070,9 @@ function canCraft(r){const near=stationAllows(r.onde);
  return {near,jaTem,semEspaco,ok:near&&!jaTem&&!semEspaco&&Object.entries(r.custo).every(([k,v])=>has(k,v))};}
 function doCraft(r){const c=canCraft(r);if(!c.ok)return;
  if(S.modo!=="criativo")Object.entries(r.custo).forEach(([k,v])=>S.inv[k]-=v);
- give(r.id,r.qtd||1);sCraft();
+ give(r.id,r.qtd||1);
+ if(r.devolve)Object.entries(r.devolve).forEach(([k,v])=>give(k,v)); /* bolo devolve os baldes vazios */
+ sCraft();
   if(r.id!=="bussola"&&r.id!=="mapa")
    toast("Craftou "+recipeName(r)+((r.qtd||1)>1?" ×"+r.qtd:"")+"!");
  save();renderInv();if(recipesOpen)renderRecipes();}
@@ -4976,6 +5174,13 @@ function itemDesc(id){const it=ITEMS[id];
  if(id==="lingoteOuro")return "Lingote de ouro: a Marta compra bem. Sai do minério de ouro na forja.";
  if(id==="diamante")return "Diamante raríssimo das veias bem fundas, perto da rocha matriz. A Marta paga 160 moedas.";
  if(id==="frasco")return "Frasco pra poções na mesa de alquimia.";
+ if(id==="ovo")return "Ovo de galinha: frite na fogueira ou na forja (ovo frito) ou use no bolo, na bancada.";
+ if(id==="pena")return "Pena de galinha: material leve que cai da galinha.";
+ if(id==="balde")return "Balde vazio: mire numa vaca (leite), no lago/rio/poço (água) ou num poço de lava da caverna (lava) e aperte E/USAR.";
+ if(id==="baldeAgua")return "Balde de água: beba com E/USAR (+42 sede, o balde volta vazio) ou regue um canteiro mirando nele.";
+ if(id==="baldeLeite")return "Balde de leite: beba com E/USAR (+22 fome, +32 sede, o balde volta vazio) ou use 3 deles no bolo, na bancada.";
+ if(id==="baldeLava")return "Balde de lava: E/USAR despeja um poço de lava onde você mirar. Cuidado pra não encostar.";
+ if(id==="bolo")return "Bolo de trigo, ovo e leite: sustenta muito (+62 fome). Os baldes voltam vazios no craft.";
  if(it.bloco)return "Bloco de 1m: selecione na hotbar e coloque com "+(isPC()?"o botão direito":"o botão COLOCAR")+" mirando no chão/parede (empilha; BATER tira e devolve).";
  if(id==="barco")return "Barco: ponha na hotbar, chegue na margem do lago/rio e aperte E/USAR pra colocar na água.";
  if(id==="sela")return "Sela: perto do seu cavalo domado, aperte E/USAR pra pôr. Galopa mais rápido.";
@@ -5188,7 +5393,7 @@ document.addEventListener("visibilitychange",()=>{if(document.hidden&&S.playing)
 $("startBtn").onclick=()=>{audio();
  const _novoMundo=typeof worldMeta==="function"&&worldMeta()&&worldMeta().novo&&!S.pos;
  if(!restorePos()&&_novoMundo&&typeof randomSpawnFar==="function")randomSpawnFar();
- if(S.inCave&&P.y<CAVE_Y-5){P.x=CAVE.x;P.z=CAVE.z+CAVE_R-3;P.y=CAVE_Y;}
+ if(S.inCave&&P.y<CAVE_Y-5){const cv=caveAtual();P.x=cv.x;P.z=cv.z+CAVE_R-3;P.y=CAVE_Y;}
  if(typeof rebuildTorches==="function")rebuildTorches();$("menu").style.display="none";S.playing=true;document.body.classList.add("playing");
  $("clsTx").textContent=CLASSES[S.cls].nome;
  refreshHot();refreshBars();save();updateChunks();lockMouse();
@@ -5434,6 +5639,11 @@ function animate(now){requestAnimationFrame(animate);
    else{if(a.wt<=0){a.tx=a.x+rnd(-14,14);a.tz=a.z+rnd(-14,14);a.wt=rnd(3,8);}
     const dx=wrapDelta(a.tx-a.x),dz=wrapDelta(a.tz-a.z),d=Math.hypot(dx,dz);
     if(d>.5){a.x+=dx/d*1.1*adt;a.z+=dz/d*1.1*adt;a.obj.rotation.y=Math.atan2(dx,dz)-Math.PI/2;sp=.5;}}
+   if(a.kind==="galinha"&&!S.inCave){a.eggT=(a.eggT==null?rnd(35,80):a.eggT)-adt;
+    if(a.eggT<=0){a.eggT=rnd(50,95);
+     if(typeof dropLoot==="function")dropLoot([["ovo",1]],a.x,a.z);
+     if(dist2d(a.x,a.z)<13){animalVoice("galinha",.12);
+      toast("Uma galinha botou um ovo ali perto — caiu no chão, ande por cima pra pegar.",2600);}}}
    a.x=wrapCoord(a.x);a.z=wrapCoord(a.z);resolveWalls(a,.4,groundH(a.x,a.z));
    {const gyA=groundH(a.x,a.z);
     a._sy=a._sy==null?gyA:a._sy+(gyA-a._sy)*Math.min(1,adt*10);
@@ -5661,6 +5871,8 @@ function useCantil(){if(heldId()!=="cantil")return false;
  toast(nearWater()?"Este cantil já está cheio.":"Este cantil está vazio! Encha no lago ou no poço.",2600);
  if(!nearWater())sDeny();return true;}
 function usePoco(){ /* v3.10: poco enche o cantil; sem cantil (ou cheio) bebe direto, rende menos */
+ if(heldId()==="balde"){bucketSwap("balde","baldeAgua");sFill();
+  toast("Balde de água cheio no poço!",2400);refreshHot();save();return true;}
  if(has("cantil")&&cantilUnits().some(a=>a<3)){
   const arr=cantilUnits(),i=arr.findIndex(a=>a<3);arr[i]=3;setCantilUnits(arr);sFill();
   toast("Cantil cheio no poço (3 goles).",2400);refreshHot();save();return true;}
@@ -5741,6 +5953,7 @@ function hitFoeRanged(f,dmg,kind){f.hp-=dmg;
  if(f.kind==="arbusto")f.awake=true;
  burst(f.x,groundH(f.x,f.z)+1,f.z,0xc1272d,12);sHit();
  if(f.flee!==undefined)f.flee=2.4;
+ if(typeof horses!=="undefined"&&horses.includes(f)){f.flee=2.6;sNeigh();}
  toast((kind==="lanca"?"Lança":"Flecha")+" acertou! ("+Math.round(dmg)+" de dano)",1500);
  if(f.hp<=0)killFoe(f);}
 function updateProjectiles(dt){
@@ -5751,8 +5964,8 @@ function updateProjectiles(dt){
   p.x=wrapCoord(p.x+p.vx*sdt);p.z=wrapCoord(p.z+p.vz*sdt);p.y+=p.vy*sdt;
   p.obj.position.set(P.x+wrapDelta(p.x-P.x),p.y,P.z+wrapDelta(p.z-P.z));
   p.obj.lookAt(p.obj.position.x+p.vx,p.y+p.vy,p.obj.position.z+p.vz);
-  for(const f of[...mobs,...animals]){
-   if(Math.abs(wrapDelta(f.x-p.x))<.75&&Math.abs(wrapDelta(f.z-p.z))<.75&&
+  for(const f of[...mobs,...animals,...(typeof horses!=="undefined"?horses.filter(h=>!h.riding):[])]){
+   if(Math.abs(wrapDelta(f.x-p.x))<.85&&Math.abs(wrapDelta(f.z-p.z))<.85&&
     Math.abs(groundH(f.x,f.z)+.9-p.y)<1.25){
     hitFoeRanged(f,p.dmg,p.kind);
     if(p.kind==="lanca")dropPickup("lanca",f.x,f.z);
@@ -5844,7 +6057,7 @@ function drawMap(){const c=$("mapCanvas");if(!c)return;
  const lp2=mapXY(-62,48,w,h);
  if(lp2){g.fillStyle="#5a86a8";g.beginPath();g.ellipse(lp2[0],lp2[1],34,24,.4,0,7);g.fill();
   g.strokeStyle="#3a5a72";g.stroke();}
- label(-62,48,"Lago");dot(58,-42,"#4a4038",8);label(58,-42,"Caverna");
+ label(-62,48,"Lago");for(const cv of CAVES){dot(cv.x,cv.z,"#4a4038",8);label(cv.x,cv.z,"Caverna");}
  dot(0,0,"#8e1620",7);label(0,0,"Vila");
  (S.markers||[]).forEach(m=>{const mp=mapXY(m.x,m.z,w,h);if(!mp)return;const[mx,my]=mp;
   g.fillStyle="#c1272d";g.beginPath();
@@ -6028,12 +6241,15 @@ function mobModel(kind){
    ja nasceu tambem nao e afastado — tocha so espanta lobo/javali). */
 const LUZ_SEM_SPAWN_TOCHA=12,LUZ_SEM_SPAWN_FOGO=14;
 function luzBloqueiaSpawn(x,z,cave){
+ /* cave: id da caverna (ou true = atual, ou falsy = fora). Tocha posta
+    numa caverna so bloqueia nascimento NAQUELA caverna. */
+ const alvo=cave===true?caveIdAtual():(cave||null);
  for(const t of (S.torches||[])){
-  const daCaverna=t.cave!==undefined?!!t.cave:t.y>40;
-  if(daCaverna!==!!cave)continue;
+  const daCaverna=t.cave!==undefined?caveIdOf(t.cave):(t.y>40?CAVE.id:null);
+  if(daCaverna!==alvo)continue;
   if(!daCaverna&&!tochaAcesa())continue; /* de dia a tocha posta apaga */
   if(Math.hypot(wrapDelta(x-t.x),wrapDelta(z-t.z))<LUZ_SEM_SPAWN_TOCHA)return true;}
- if(cave)return false;
+ if(alvo)return false;
  for(const p of placed){
   if(p.t!=="fogueiraP"&&p.t!=="forjaP")continue;
   if(Math.hypot(wrapDelta(x-p.x),wrapDelta(z-p.z))<LUZ_SEM_SPAWN_FOGO)return true;}
@@ -6044,7 +6260,7 @@ function spawnMobKind(kind,x,z,opts){opts=opts||{};
  if(x==null){ /* nascimento natural ao redor do jogador: fora da luz posta */
   for(let t=0;t<12;t++){const a=rnd(0,6.28),d=rnd(26,38);
    x=wrapCoord(P.x+Math.cos(a)*d);z=wrapCoord(P.z+Math.sin(a)*d);
-   if(!luzBloqueiaSpawn(x,z,!!S.inCave))break;
+   if(!luzBloqueiaSpawn(x,z,caveIdAtual()))break;
    if(t===11)return null;}}
  const g=mobModel(kind);scene.add(g);
  const mult=(opts.mult||1)*(luaDeSangueAtiva()?1.4:1);
@@ -6175,7 +6391,7 @@ function updateMobs(dt,now){
   m.atkCd-=dt;if(m.stun>0)m.stun-=dt;
   const kind=m.kind||"sombra";
   if(kind==="arbusto"){if(m.stun<=0)bushMobUpdate(m,dt,now);continue;}
-  if(!!m.cave!==!!S.inCave){m.obj.visible=false;continue;}
+  if(caveIdOf(m.cave)!==caveIdAtual()){m.obj.visible=false;continue;}
   m.obj.visible=true;
   const diaNeutro=(kind==="lobo"||kind==="javali")&&!isNight()&&
    !(typeof eclipseAtivo==="function"&&eclipseAtivo())&&!m.cave;
@@ -6193,8 +6409,9 @@ function updateMobs(dt,now){
     m.x=wrapCoord(m.x+fx*velF*dt);m.z=wrapCoord(m.z+fz*velF*dt);
     m.chargeT=0;m.irrita=Math.max(0,(m.irrita||0)-dt*2);
     if(m.irrita<1)m._avisou=false;
-    if(m.cave){m.x=clamp(m.x,CAVE.x-CAVE_R+.7,CAVE.x+CAVE_R-.7);
-     m.z=clamp(m.z,CAVE.z-CAVE_R+.7,CAVE.z+CAVE_R-.7);}
+    if(m.cave){const _cv=caveById(m.cave)||CAVE;
+     m.x=clamp(m.x,_cv.x-CAVE_R+.7,_cv.x+CAVE_R-.7);
+     m.z=clamp(m.z,_cv.z-CAVE_R+.7,_cv.z+CAVE_R-.7);}
     else resolveWalls(m,.45,groundH(m.x,m.z));
     const gyF=m.cave?CAVE_Y:groundH(m.x,m.z);
     m._sy=m._sy==null?gyF:m._sy+(gyF-m._sy)*Math.min(1,dt*10);
@@ -6264,7 +6481,9 @@ function updateMobs(dt,now){
     else toast("O javali te acertou!",1400);}
    if(m.boss){const frac=m.hp/m.hpMax;
     [0.66,0.33].forEach(lim=>{if(frac<lim&&!m.summoned[lim]){m.summoned[lim]=1;
-     spawnMobKind("lobo",m.x+3,m.z);spawnMobKind("aranha",m.x-3,m.z);
+     const _r1=spawnMobKind("lobo",m.x+3,m.z),_r2=spawnMobKind("aranha",m.x-3,m.z);
+     if(m.cave){if(_r1){_r1.cave=m.cave;_r1._sy=CAVE_Y;}
+      if(_r2){_r2.cave=m.cave;_r2._sy=CAVE_Y;}}
      toast("O Guardião chamou reforços!",2600);mobKindVoice("chefe",.15);}});}}
   else{ /* sombra e lobo: perseguem e mordem */
    if(d>1.5){m.x+=dx/d*m.vel*dt;m.z+=dz/d*m.vel*dt;moveu=kind==="lobo"?1.9:1.4;}
@@ -6274,8 +6493,9 @@ function updateMobs(dt,now){
      kind==="chefe"?"O Guardião te acertou!":
      "O mob te acertou!"+(shieldEquipped().id?" O escudo amorteceu.":""),1500);}}
   m.x=wrapCoord(m.x);m.z=wrapCoord(m.z);
-  if(m.cave){m.x=clamp(m.x,CAVE.x-CAVE_R+.7,CAVE.x+CAVE_R-.7);
-   m.z=clamp(m.z,CAVE.z-CAVE_R+.7,CAVE.z+CAVE_R-.7);}
+  if(m.cave){const _cv=caveById(m.cave)||CAVE;
+   m.x=clamp(m.x,_cv.x-CAVE_R+.7,_cv.x+CAVE_R-.7);
+   m.z=clamp(m.z,_cv.z-CAVE_R+.7,_cv.z+CAVE_R-.7);}
   else resolveWalls(m,m.boss?.8:.45,m.cave?CAVE_Y:groundH(m.x,m.z));
   const quad=kind==="lobo"||kind==="javali"||kind==="aranha";
   m.obj.rotation.y=Math.atan2(dx,dz)-(quad?Math.PI/2:0);
@@ -6296,7 +6516,7 @@ if(WORLD_SEED){const _rr=mulberry(hashSeed(777,31337));
    const nz=Math.round(wrapCoord(r.z+(_rr()-.5)*360));
    if(Math.hypot(wrapDelta(nx),wrapDelta(nz))<70)continue;
    if(Math.hypot(wrapDelta(nx+62),wrapDelta(nz-48))<55)continue;
-   if(Math.hypot(wrapDelta(nx-58),wrapDelta(nz+42))<55)continue;
+   if(pertoDeCaverna(nx,nz,55))continue;
    r.x=nx;r.z=nz;break;}});}
 const ruinaGroups=[];
 function chestMeshAt(parent,x,y,z,rot){const g=new THREE.Group();
@@ -6411,7 +6631,7 @@ const LOJA_COMPRA=[["pao",14],["carneAssada",20],["semTrigo",6],["semCenoura",6]
  ["tocha",9],["flecha",4],["cantil",38]];
 const LOJA_VENDE=[["madeira",2],["pedra",2],["tabua",4],["couro",9],["osso",7],
  ["fio",8],["trigo",5],["cenoura",5],["carneCrua",7],["gema",85],["lingote",26],
- ["minerioOuro",30],["lingoteOuro",70],["diamante",160]];
+ ["minerioOuro",30],["lingoteOuro",70],["diamante",160],["ovo",6],["pena",5],["bolo",55]];
 function precoCompra(base,nome){const desc=Math.min(.25,repDe(nome)*.03);
  return Math.max(1,Math.round(base*(1-desc)));}
 function precoVenda(base,nome){const bonus=Math.min(.25,repDe(nome)*.03);
@@ -6523,7 +6743,7 @@ function updateNPCs(dt,now){
 /* --- ambiente e musica dinamica --- */
 let amb2T=2,ventoT=5,aguaT=3,dayMobTimer=4;
 function modoMusica(){if(mobs.some(m=>dist2d(m.x,m.z)<16&&
-  (m.cave===!!S.inCave)&&(m.kind==="arbusto"?m.awake:
+  (caveIdOf(m.cave)===caveIdAtual())&&(m.kind==="arbusto"?m.awake:
    (m.kind==="lobo"||m.kind==="javali")?(m.aggro||isNight()):true)))return"combate";
  if(eclipseAtivo()||luaDeSangueAtiva())return"tensa";
  if(dist2d(0,0)<20&&!isNight())return"vila";
@@ -6668,9 +6888,10 @@ function heldPotionId(){const id=S.hot[S.sel];
    em S.estacoes (salvo no mundo); fechar a janela nao para. */
 let forjaOpen=false;
 const COOK={
- fogueira:{carneCrua:{out:"carneAssada",t:10},madeira:{out:"carvaoVegetal",t:12}},
+ fogueira:{carneCrua:{out:"carneAssada",t:10},madeira:{out:"carvaoVegetal",t:12},ovo:{out:"ovoFrito",t:6},frangoCru:{out:"frangoAssado",t:10}},
  forja:{carneCrua:{out:"carneAssada",t:5},ferro:{out:"lingote",t:6},minerioOuro:{out:"lingoteOuro",t:7},
-  lingote:{out:"aco",t:8},pedra:{out:"frasco",t:6,n:2},trigo:{out:"pao",t:5}}};
+  lingote:{out:"aco",t:8},pedra:{out:"frasco",t:6,n:2},trigo:{out:"pao",t:5},
+  blocoAreia:{out:"blocoVidro",t:6},ovo:{out:"ovoFrito",t:4},frangoCru:{out:"frangoAssado",t:5}}}; /* v4.7.0: areia na forja vira vidro, igual Minecraft */
 const FUEL_T=30; /* 1 carvao queima 30s na forja */
 function estState(key){
  if(!S.estacoes)S.estacoes={};
@@ -6680,7 +6901,7 @@ function cookRecipe(kind,id){return id?(COOK[kind]||{})[id]||null:null;}
 function stationStatus(kind,st){
  const rec=st.inn?cookRecipe(kind,st.inn.id):null;
  if(!st.inn)return kind==="fogueira"
-  ?"Ponha carne crua ou tronco de árvore (madeira) no quadrado de cima. A fogueira assa a carne e seca o tronco virando carvão vegetal, sem combustível."
+  ?"Ponha carne crua, frango cru, ovo ou tronco de árvore (madeira) no quadrado de cima. A fogueira assa a carne e o frango, frita o ovo e seca o tronco virando carvão vegetal, sem combustível."
   :"Ponha o item no quadrado de cima e carvão (mineral ou vegetal) no de baixo.";
  if(!rec)return ITEMS[st.inn.id].n+" não vai aqui.";
  if(st.out&&(st.out.id!==rec.out||st.out.n+(rec.n||1)>64))
@@ -6733,7 +6954,7 @@ function stationPut(id,n,slot){
   if(id!=="carvao"&&id!=="carvaoVegetal"){toast("Combustível da forja é carvão, mineral ou vegetal.",2800);sDeny();return false;}}
  if(slot==="inn"&&!cookRecipe(kind,id)){
   toast(kind==="fogueira"
-   ?"Na fogueira só carne crua (assa) e tronco de árvore (seca e vira carvão vegetal). Minério e o resto é na forja, com carvão."
+   ?"Na fogueira: carne crua e frango cru (assam), ovo (frita) e tronco de árvore (seca e vira carvão vegetal). Minério e o resto é na forja, com carvão."
    :(id==="madeira"?"Tronco não vai na forja — seca na fogueira e vira carvão vegetal."
      :ITEMS[id].n+" não funde nem assa na forja."),3600);sDeny();return false;}
  const cur=st[slot];
@@ -6770,8 +6991,8 @@ function renderForja(){if(!forjaOpen||!stationCtx)return;
  const pct=rec?Math.min(100,st.prog/rec.t*100):0;
  const ids=backpackIds();
  let h='<p class="hintLine">'+(kind==="fogueira"
-  ?"Põe a <b>carne crua</b> em cima e a <b>carne assada</b> aparece do outro lado (10s por peça); ou põe o <b>tronco de árvore (madeira)</b> que ele seca e vira <b>carvão vegetal</b> (12s por tronco) — só na fogueira. Sem combustível: minério é na forja."
-  :"Entrada em cima, <b>carvão mineral ou vegetal</b> embaixo, saída do outro lado. Funde minério de ferro, faz aço, frasco e pão e assa carne em <b>5s</b> — mais rápido que a fogueira. Cada carvão queima 30s.")
+  ?"Põe a <b>carne crua</b> ou o <b>frango cru</b> em cima e assa do outro lado (10s por peça); <b>ovo</b> vira <b>ovo frito</b> (6s); ou põe o <b>tronco de árvore (madeira)</b> que ele seca e vira <b>carvão vegetal</b> (12s por tronco) — só na fogueira. Sem combustível: minério é na forja."
+  :"Entrada em cima, <b>carvão mineral ou vegetal</b> embaixo, saída do outro lado. Funde minério de ferro, faz aço, frasco, vidro e pão, assa carne e frango em <b>5s</b> e frita ovo em <b>4s</b> — mais rápido que a fogueira. Cada carvão queima 30s.")
   +' Arraste a pilha e solte no quadrado pra pôr tudo de uma vez; toque põe 1 (Shift põe a pilha), toque no quadrado pra pegar de volta. Fechar não para o processo.</p>';
  h+='<div class="stWrap"><div class="stCol">'+stSlotHtml("inn",st,kind);
  if(kind==="forja")h+='<div class="stFlame">'+(st.burn>0?"QUEIMANDO":"")+'</div>'+
@@ -7120,13 +7341,15 @@ function rebuildBlocks(onlyType){
    if(blockMeshes[t].dispose)blockMeshes[t].dispose();}
   const cells=Object.entries(S.onda4.blocks).filter(([,v])=>v===t);
   const geo=voxGeo(t)||new THREE.BoxGeometry(1,1,1);
-  const im=new THREE.InstancedMesh(geo,voxMat(),Math.max(1,cells.length));
+  const mat=t==="blocoVidro"?new THREE.MeshPhongMaterial({color:0xbfe3ea,
+   transparent:true,opacity:.32,shininess:160,depthWrite:false}):voxMat();
+  const im=new THREE.InstancedMesh(geo,mat,Math.max(1,cells.length));
   const m4=new THREE.Matrix4();
   cells.forEach(([k],i)=>{const [x,y,z]=k.split(",").map(Number);
    m4.makeTranslation(P.x+wrapDelta(x+.5-P.x),y+.5,P.z+wrapDelta(z+.5-P.z));
    im.setMatrixAt(i,m4);});
   im.count=cells.length;im.instanceMatrix.needsUpdate=true;
-  im.castShadow=true;im.receiveShadow=true;im.frustumCulled=false;
+  im.castShadow=t!=="blocoVidro";im.receiveShadow=true;im.frustumCulled=false;
   scene.add(im);blockMeshes[t]=im;}
  blockMeshes._px=P.x;blockMeshes._pz=P.z;}
 function blockTopAt(x,z,py){
@@ -7261,10 +7484,28 @@ function placeBlock(typeOpt){
   console.error("placeBlock",err);
   toast("Não deu pra pôr o bloco aí. Mire em outro lugar.",2200);
   return false;}}
-function removeBlock(){
+let _blocoHit={key:null,hp:0};
+function removeBlock(forcar){
  const r=blockRay();
  if(!r.hit||!r.hitBlock)return false;
  const [x,y,z]=r.hit,t=blockAt(x,y,z);
+ /* v4.7.0 (Denis): bloco de madeira colocado e DURO — nao quebra com
+    um golpe so. Mao/outra ferramenta: 1 de dano; machado (certa)
+    acelera pelo nivel. X/botao TIRAR no modo bloco e criativo tiram
+    direto (forcar). */
+ if(t==="blocoMadeira"&&!forcar&&S.modo!=="criativo"){
+  const key=blockKey(x,y,z);
+  if(_blocoHit.key!==key)_blocoHit={key,hp:8};
+  const tool=curToolType(),tier=curToolTier();
+  const dmg=tool==="axe"?[0,2,3,4,6][tier]||2:1;
+  _blocoHit.hp-=dmg;
+  if(tool==="axe")wearTool(curToolId(),1);
+  sHitTree();burst(x+.5,y+.8,z+.5,0x8a6238,8);
+  if(_blocoHit.hp>0){
+   toast("Bloco de madeira rachando… "+Math.ceil(_blocoHit.hp/dmg)+
+    " golpe(s)"+(tool!=="axe"?" — o machado quebra bem mais rápido":""),1100);
+   return false;}
+  _blocoHit={key:null,hp:0};}
  delete S.onda4.blocks[blockKey(x,y,z)];
  rebuildBlocks(t);dropLoot([[t,1]],x+.5,z+.5);sBreak();refreshHot();save();
  toast(ITEMS[t].n+" caiu no chão. Ande por cima pra pegar.",1500);return true;}
@@ -7402,6 +7643,10 @@ function placePieceHand(id){
   return false;}}
 function placeHeld(){
  if(!S.playing||S.dead||panelOpen())return false;
+ if(["balde","baldeAgua","baldeLeite","baldeLava"].includes(heldId())){
+  const tb=promptTarget();
+  if(tb&&tb.type==="plot"&&heldId()==="baldeAgua"){interact();return true;}
+  return useBucket();}
  if(heldTorch()){const t0=promptTarget();
   if(t0&&interactAimed(t0)){interact();return true;}
   return placeTorch();}
@@ -7559,7 +7804,14 @@ function updateOnda4(dt,now){
    const gy=groundYAt(h.x,h.z,P.y);
    if(P.ground)h.y=gy;
    h.sp=clamp(Math.hypot(move.x,move.y)+(keys.KeyW||keys.KeyS||keys.KeyA||keys.KeyD?1:0),0,1.6);
-  }else{
+  }else if(h.flee>0){h.flee-=dt;
+   const dx=wrapDelta(h.x-P.x),dz=wrapDelta(h.z-P.z),d=Math.hypot(dx,dz)||1;
+   if(!inDeepWater(h.x+dx/d*2,h.z+dz/d*2)){
+    h.x=wrapCoord(h.x+dx/d*4.6*dt);h.z=wrapCoord(h.z+dz/d*4.6*dt);}
+   h.rot=Math.atan2(dx,dz);h.sp=1.3;h.tx=h.x;h.tz=h.z;h.wt=rnd(3,7);
+   resolveWalls(h,.55,h.y);blockCollide(h,.55,groundH(h.x,h.z));
+   {const gyH=groundH(h.x,h.z);h.y+=(gyH-h.y)*Math.min(1,dt*10);}}
+  else{
    h.wt-=dt;h.sp=0;
    if(h.tamed&&dist2d(h.x,h.z)>55){
     /* cavalo domado longe demais: trota de volta pra perto */
@@ -7612,6 +7864,7 @@ if(S.onda4.horse&&isFinite(S.onda4.horse.x))
  spawnHorse(S.onda4.horse.x,S.onda4.horse.z,true,S.onda4.horse);
 spawnWildHorses(4);
 rebuildBlocks();
+if(typeof rebuildLavaPools==="function")rebuildLavaPools();
 
 /* --- coordenadas estilo Minecraft + marcadores na faixa da bussola --- */
 var coordLastTxt="";
@@ -7639,7 +7892,7 @@ function compassPoints(){
  if(S.deathSpot&&(S.drops||[]).some(d=>d.morte))
   pts.push({x:S.deathSpot.x,z:S.deathSpot.z,ic:"morte",nome:"Você caiu aqui"});
  pts.push({x:0,z:0,ic:"vila",nome:"Vila"});
- pts.push({x:58,z:-42,ic:"caverna",nome:"Caverna"});
+ for(const cv of CAVES)pts.push({x:cv.x,z:cv.z,ic:"caverna",nome:cv.nome});
  (S.ruinsFound||[]).forEach(id=>{
   const r=(typeof RUINAS!=="undefined")?RUINAS.find(x=>x.id===id):null;
   if(r)pts.push({x:r.x,z:r.z,ic:"ruina",nome:r.nome});});
@@ -8051,6 +8304,7 @@ function doCraftGrid(r,times){
   if(S.modo!=="criativo")Object.entries(r.custo).forEach(([k,v])=>{
    const durs=removeBagUnits(k,v);void durs;});
   give(r.id,r.qtd||1);feitos++;
+  if(r.devolve)Object.entries(r.devolve).forEach(([k,v])=>give(k,v));
   if(!gridMatch(gridCells,size,gridStations())||gridMatch(gridCells,size,gridStations()).id!==r.id)break;}
  if(feitos){sCraft();
   if(r.id!=="bussola"&&r.id!=="mapa")
@@ -8137,9 +8391,10 @@ function doCraftGridMass(r){
    caverna exploravel, tocha colocavel, spawn longe, slots por unidade,
    bussola/mapa desbloqueaveis e quebrar construcao batendo ===== */
 const CAVE_Y=60,CAVE_R=17;
-const CAVE_ENTRANCE={x:CAVE.x,z:CAVE.z+9.5};
+const CAVE_ENTRANCE={x:CAVE.x,z:CAVE.z+9.5}; /* entrada da original (legado) */
 function isStackable(id){const it=ITEMS[id];if(!it)return true;
  if(id==="cantil"||id==="barco"||id==="sela")return false;
+ if(id==="balde"||id==="baldeAgua"||id==="baldeLeite"||id==="baldeLava")return false; /* balde: 1 por slot, cheio ou vazio */
  if(it.armor)return false;
  if(id==="mochilaCouro"||id==="mochilaGrande")return false;
  if(it.tool&&it.tool!=="torch")return false;
@@ -8245,8 +8500,8 @@ function addNaturezaChunk(g,ox,oz,rng,bio){
   if(Math.hypot(wrapDelta(wx),wrapDelta(wz))<15)continue;
   if(groundH(wx,wz)<1)continue;
   if(typeof riverDist==="function"&&riverDist(wx,wz)<6)continue;
-  if(Math.hypot(wrapDelta(wx-58),wrapDelta(wz+42))<10)continue;
-  if(Math.abs(wrapDelta(wx-58))<4&&wrapDelta(wz+42)>0&&wrapDelta(wz+42)<20)continue; /* caminho da boca */
+  if(pertoDeCaverna(wx,wz,10))continue;
+  if(caminhoDeCaverna(wx,wz))continue; /* caminho da boca */
   const bid=_bcx+":"+_bcz+":b"+i;
   const esc=.85+rng()*.55,rot=rng()*6.28;
   if(S.bushesBroken&&S.bushesBroken[bid])continue; /* v4.5.0: quebrado fica quebrado (salvo) */
@@ -8307,7 +8562,7 @@ function bushTick(dt){
     if(groundH(x,z)<1)continue;
     if(typeof riverDist==="function"&&riverDist(x,z)<7)continue;
     if(Math.hypot(wrapDelta(x+62),wrapDelta(z-48))<26)continue;
-    if(Math.hypot(wrapDelta(x-58),wrapDelta(z+42))<14)continue;
+    if(pertoDeCaverna(x,z,14))continue;
     if(luzBloqueiaSpawn(x,z,false))continue; /* nao nasce na luz posta */
     spawnBushMob(x,z);break;}}}}
 function bushMobUpdate(m,dt,now){
@@ -8331,123 +8586,228 @@ function bushMobUpdate(m,dt,now){
  const tremor=moveu?Math.sin(now*.03+m.ph)*.02:0;
  m.obj.position.set(P.x+wrapDelta(m.x-P.x),m._sy+tremor,
   P.z+wrapDelta(m.z-P.z));}
-/* --- caverna exploravel --- */
-const caveInGroup=new THREE.Group();
-caveInGroup.position.set(CAVE.x,CAVE_Y,CAVE.z);caveInGroup.visible=false;scene.add(caveInGroup);
-function buildCaveInterior(){
+/* --- v4.8.0: pocos de lava (nas cavernas + despejados do balde) e balde --- */
+const lavaPoolObjs=[];
+function lavaPoolMesh(){
+ const grp=new THREE.Group();
+ const lava=new THREE.Mesh(new THREE.CircleGeometry(2.15,22),
+  new THREE.MeshBasicMaterial({color:0xff6a12}));
+ lava.rotation.x=-Math.PI/2;lava.position.y=.06;grp.add(lava);
+ const centro=new THREE.Mesh(new THREE.CircleGeometry(1.35,18),
+  new THREE.MeshBasicMaterial({color:0xffb52e}));
+ centro.rotation.x=-Math.PI/2;centro.position.y=.09;grp.add(centro);
+ const pedraM=new THREE.MeshLambertMaterial({map:stoneTex,color:0x4c4640});
+ for(let i=0;i<9;i++){const a=i/9*6.28+.3;
+  const r=new THREE.Mesh(new THREE.IcosahedronGeometry(.34+((i*37)%10)/38,0),pedraM);
+  r.position.set(Math.cos(a)*2.3,.16,Math.sin(a)*2.3);
+  r.scale.y=.62;r.castShadow=true;r.receiveShadow=true;grp.add(r);}
+ const luz=new THREE.PointLight(0xff7a1a,1.5,15,1.5);
+ luz.position.y=1.1;grp.add(luz);grp.userData.lava=lava;grp.userData.centro=centro;
+ return grp;}
+function allLavaPools(){
+ const out=[];
+ for(const cv of CAVES)for(const p of (cv.lavaPools||[]))out.push(p);
+ for(const p of (S.lavaPools||[]))out.push(p);
+ return out;}
+function lavaPoolPerto(maxD){
+ let best=null,bd=maxD||4.4;
+ for(const p of allLavaPools()){
+  if(caveIdOf(p.cave)!==caveIdAtual())continue;
+  const d=dist2d(p.x,p.z);
+  if(d<bd&&(d<2.9||facing(p.x,p.z)>.05)){bd=d;best=p;}}
+ return best;}
+function rebuildLavaPools(){
+ lavaPoolObjs.forEach(o=>scene.remove(o.obj));lavaPoolObjs.length=0;
+ for(const p of (S.lavaPools||[])){
+  const obj=lavaPoolMesh();
+  const y=p.cave?CAVE_Y:groundH(p.x,p.z);
+  obj.position.set(P.x+wrapDelta(p.x-P.x),y+.02,P.z+wrapDelta(p.z-P.z));
+  obj.visible=caveIdOf(p.cave)===caveIdAtual();
+  scene.add(obj);lavaPoolObjs.push({p,obj});}}
+function lavaPoolsTick(now){
+ for(const o of lavaPoolObjs){
+  o.obj.visible=caveIdOf(o.p.cave)===caveIdAtual();
+  if(o.obj.visible)o.obj.position.set(P.x+wrapDelta(o.p.x-P.x),
+   (o.p.cave?CAVE_Y:groundH(o.p.x,o.p.z))+.02,P.z+wrapDelta(o.p.z-P.z));}
+ for(const cv of CAVES)for(const p of (cv.lavaPools||[]))
+  if(p.obj){const s=1+Math.sin(now*.004+p.x)*.025;
+   p.obj.userData.lava.scale.set(s,s,1);}}
+function bucketSwap(from,to){
+ if(!has(from))return false;
+ S.inv[from]--;addBagUnits(to,1);
+ if(S.hot[S.sel]===from||!has(from))S.hot[S.sel]=to;
+ refreshHot();save();return true;}
+function useBucket(){
+ const id=heldId();
+ if(id==="balde"){
+  const vaca=typeof aimedCow==="function"?aimedCow():null;
+  if(vaca){bucketSwap("balde","baldeLeite");sFill();animalVoice("vaca",.14);
+   burst(vaca.x,groundH(vaca.x,vaca.z)+1,vaca.z,0xf6f0dd,12);
+   toast("Ordenhou a vaca: balde de leite! Beba com E/USAR ou use no bolo (bancada).",3400);
+   return true;}
+  const pool=lavaPoolPerto(4.4);
+  const r=(typeof terrainRay==="function")?terrainRay():null;
+  if(pool||(r&&r.tipo==="lava")){
+   bucketSwap("balde","baldeLava");sFill();
+   if(pool&&!pool.natural&&Array.isArray(S.lavaPools)){
+    const i=S.lavaPools.indexOf(pool);
+    if(i>=0){S.lavaPools.splice(i,1);rebuildLavaPools();}}
+   toast("Balde de lava cheio! Cuidado: E/USAR despeja um poço de lava onde você mirar.",3600);
+   return true;}
+  if(nearWater()){bucketSwap("balde","baldeAgua");sFill();
+   toast("Balde de água cheio! Beba com E/USAR ou regue um canteiro mirando nele.",3200);
+   return true;}
+  toast("Balde vazio: mire numa vaca (leite), no lago/rio (água) ou num poço de lava da caverna (lava) e aperte E/USAR.",4200);
+  return true;}
+ if(id==="baldeLeite"){
+  if(S.hunger>=100&&S.thirst>=100){toast("Barriga cheia! Guarde o leite pra depois (ou pro bolo).",2400);return true;}
+  bucketSwap("baldeLeite","balde");
+  S.hunger=clamp(S.hunger+22,0,100);S.thirst=clamp(S.thirst+32,0,100);
+  P.eatT=1;sDrink();refreshBars();
+  toast("Bebeu o leite (+22 fome, +32 sede). O balde voltou vazio.");return true;}
+ if(id==="baldeAgua"){
+  if(S.thirst>=100){toast("Você não está com sede. Mire num canteiro pra regar com o balde.",2800);return true;}
+  bucketSwap("baldeAgua","balde");
+  S.thirst=clamp(S.thirst+42,0,100);P.eatT=1;sDrink();refreshBars();
+  toast("Bebeu do balde (+42 sede). O balde voltou vazio.");return true;}
+ if(id==="baldeLava"){
+  const fx=-Math.sin(P.yaw),fz=-Math.cos(P.yaw);
+  const x=wrapCoord(P.x+fx*3),z=wrapCoord(P.z+fz*3);
+  if(allLavaPools().some(p=>caveIdOf(p.cave)===caveIdAtual()&&
+     Math.hypot(wrapDelta(p.x-x),wrapDelta(p.z-z))<3.4)){
+   toast("Já tem um poço de lava aí — despeje em outro lugar.",2800);sDeny();return true;}
+  if(!S.inCave&&typeof waterDepthAt==="function"&&waterDepthAt(x,z)>.2){
+   toast("Lava na água vira pedra — despeje em terra firme.",2800);sDeny();return true;}
+  if(!Array.isArray(S.lavaPools))S.lavaPools=[];
+  S.lavaPools.push({x,z,cave:caveIdAtual()});
+  bucketSwap("baldeLava","balde");rebuildLavaPools();sFill();
+  burst(x,(S.inCave?CAVE_Y:groundH(x,z))+.5,z,0xff7a1a,26);
+  toast("Despejou a lava: nasceu um poço de lava aí. Encostar queima — e dá pra pegar de volta com o balde.",4000);
+  save();return true;}
+ return false;}
+function aimedCow(){
+ let best=null,bd=1e9;
+ for(const a of animals){if(a.kind!=="vaca")continue;
+  const hit=aimBox(a.x,a.z,groundH(a.x,a.z),1.9,1.7,1.5,0,3.4);
+  if(hit!==null&&hit<bd){bd=hit;best=a;}}
+ return best;}
+/* --- cavernas exploraveis (interior de cada uma) --- */
+function buildCaveInterior(cv){
  const R=CAVE_R,H=7.5;
+ const grp=new THREE.Group();
+ grp.position.set(cv.x,CAVE_Y,cv.z);grp.visible=false;scene.add(grp);
+ cv.inGroup=grp;
  const pedra=new THREE.MeshLambertMaterial({map:stoneTex,color:0x8d939d});
  const pedraEscura=new THREE.MeshLambertMaterial({map:stoneTex,color:0x60666f});
- const chao=box(R*2+4,1,R*2+4,pedraEscura,0,-.5,0,caveInGroup);
+ const chao=box(R*2+4,1,R*2+4,pedraEscura,0,-.5,0,grp);
  chao.receiveShadow=true;
- box(R*2+4,1.2,R*2+4,pedraEscura,0,H+.6,0,caveInGroup);
- box(R*2+4,H,2,pedra,0,H/2,-R-1,caveInGroup);
- box(R*2+4,H,2,pedra,0,H/2,R+1,caveInGroup);
- box(2,H,R*2+4,pedra,-R-1,H/2,0,caveInGroup);
- box(2,H,R*2+4,pedra,R+1,H/2,0,caveInGroup);
+ box(R*2+4,1.2,R*2+4,pedraEscura,0,H+.6,0,grp);
+ box(R*2+4,H,2,pedra,0,H/2,-R-1,grp);
+ box(R*2+4,H,2,pedra,0,H/2,R+1,grp);
+ box(2,H,R*2+4,pedra,-R-1,H/2,0,grp);
+ box(2,H,R*2+4,pedra,R+1,H/2,0,grp);
  /* abertura de saida na parede sul (visual) */
  const boca=new THREE.Mesh(new THREE.CircleGeometry(2.1,18),
   new THREE.MeshBasicMaterial({color:0x05070a}));
- boca.position.set(0,2.1,R-.02);boca.rotation.y=Math.PI;caveInGroup.add(boca);
- const rng=mulberry(hashSeed(4242,777));
+ boca.position.set(0,2.1,R-.02);boca.rotation.y=Math.PI;grp.add(boca);
+ const rng=mulberry(hashSeed(cv.seed,777));
  for(let i=0;i<26;i++){const a=rng()*6.28,d=4+rng()*(R-5);
   const x=Math.cos(a)*d,z=Math.sin(a)*d;
   if(Math.abs(x)<3&&z>R-7)continue;
   const h=1+rng()*2.6;
   const st=new THREE.Mesh(new THREE.ConeGeometry(.5+rng()*.7,h,7),pedra);
   st.position.set(x,h/2,z);st.castShadow=true;st.receiveShadow=true;
-  caveInGroup.add(st);
+  grp.add(st);
   if(i%3===0){const teto=new THREE.Mesh(
     new THREE.ConeGeometry(.4+rng()*.5,1.4+rng()*1.8,7),pedraEscura);
    teto.rotation.x=Math.PI;teto.position.set(x*.8,H-.8,z*.8);
-   caveInGroup.add(teto);}}
+   grp.add(teto);}}
  for(let i=0;i<14;i++){const a=rng()*6.28,d=6+rng()*(R-7);
   const cr=new THREE.Mesh(new THREE.OctahedronGeometry(.13+rng()*.12),
    new THREE.MeshBasicMaterial({color:i%3?0x7fe8d8:0xc9a24b}));
-  cr.position.set(Math.cos(a)*d,.22,Math.sin(a)*d);caveInGroup.add(cr);}
+  cr.position.set(Math.cos(a)*d,.22,Math.sin(a)*d);grp.add(cr);}
  const luz=new THREE.PointLight(0xffc9a0,.85,26);
- luz.position.set(0,4.5,R-4);caveInGroup.add(luz);
- /* minerios nas paredes e no chao da caverna */
- const veios=[["ferro",-R+2.2,-8],["ferro",-R+2.2,4],["ferro",R-2.2,-4],
-  ["carvao",R-2.2,8],["carvao",-8,-R+2.2],["ferro",6,-R+2.2],
-  ["carvao",-12,10],["ferro",12,12]];
- veios.forEach(([kind,ox,oz],i)=>{
-  const n=oreNode(CAVE.x+ox,CAVE.z+oz,kind,caveInGroup,"caveIn"+i,rng);
-  n.obj.position.set(ox,0,oz);n.y=CAVE_Y+.8;n.cave=true;n.fixed=true;
+ luz.position.set(0,4.5,R-4);grp.add(luz);
+ /* v4.8.0: 2 pocos de lava por caverna (balde pega lava neles) */
+ cv.lavaPools=[];
+ const _lp=[[cv.seed%2?-9.5:9.5,-9],[cv.seed%3?-11:11,-2.5]];
+ for(const [ox,oz] of _lp){
+  const obj=lavaPoolMesh();obj.position.set(ox,.02,oz);grp.add(obj);
+  cv.lavaPools.push({x:wrapCoord(cv.x+ox),z:wrapCoord(cv.z+oz),
+   cave:cv.id,natural:true,obj});}
+ /* minerios nas paredes e no chao (quantidade varia por caverna) */
+ const posicoes=[[-R+2.2,-8],[-R+2.2,4],[R-2.2,-4],[R-2.2,8],[-8,-R+2.2],
+  [6,-R+2.2],[-12,10],[12,12],[-R+2.2,-13],[R-2.2,-12],[0,-R+2.2],[-13,-2]];
+ const tipos=[];
+ for(let i=0;i<cv.ferro;i++)tipos.push("ferro");
+ for(let i=0;i<cv.carvao;i++)tipos.push("carvao");
+ tipos.forEach((kind,i)=>{
+  const [ox,oz]=posicoes[i%posicoes.length];
+  const n=oreNode(cv.x+ox,cv.z+oz,kind,grp,cv.id+"-dentro"+i,rng);
+  n.obj.position.set(ox,0,oz);n.y=CAVE_Y+.8;n.cave=cv.id;n.fixed=true;
   if(n.col){const ci=colliders.indexOf(n.col);
    if(ci>=0)colliders.splice(ci,1);n.col=null;}});
  /* baus com itens mais valiosos */
- [[-R+3,-R+3,"caverna1"],[R-3,-R+4,"caverna2"]].forEach(([ox,oz,id])=>{
-  const g=chestMeshAt(caveInGroup,ox,0,oz,rng()*3);
-  chests.push({x:wrapCoord(CAVE.x+ox),z:wrapCoord(CAVE.z+oz),
-   lid:g.children[1],id,loot:"caverna",nome:"Baú da caverna",cave:true});});
+ [[-R+3,-R+3],[R-3,-R+4]].slice(0,cv.baus).forEach(([ox,oz],i)=>{
+  const g=chestMeshAt(grp,ox,0,oz,rng()*3);
+  chests.push({x:wrapCoord(cv.x+ox),z:wrapCoord(cv.z+oz),
+   lid:g.children[1],id:cv.id+"-bau"+(i+1),loot:"caverna",
+   nome:"Baú da caverna",cave:cv.id});});
 }
-buildCaveInterior();
-/* montanha mais imponente + boca escura na entrada */
-{const cy=groundH(CAVE.x,CAVE.z),rng=mulberry(hashSeed(991,551));
- for(let i=0;i<16;i++){const a=rng()*6.28,d=rng(2,10.5);
-  const x=CAVE.x+Math.cos(a)*d,z=CAVE.z+Math.sin(a)*d;
-  if(z>CAVE.z+5&&Math.abs(x-CAVE.x)<3.4)continue; /* caminho da entrada */
-  const s=2.4+rng()*2.6;
-  const m=new THREE.Mesh(new THREE.DodecahedronGeometry(s,0),MAT.darkRock);
-  m.position.set(x,groundH(x,z)+s*.3+(10.5-d)*.16,z);
-  m.rotation.set(rng()*3,rng()*3,0);m.castShadow=true;m.receiveShadow=true;
-  caveGroup.add(m);}
- const cyE=groundH(CAVE.x,CAVE.z+8.2);
- const boca=new THREE.Mesh(new THREE.CircleGeometry(2.3,20),
-  new THREE.MeshBasicMaterial({color:0x04060a}));
- boca.position.set(CAVE.x,cyE+1.85,CAVE.z+8.2);caveGroup.add(boca);
- const arco=new THREE.Mesh(new THREE.TorusGeometry(2.45,.42,8,18,Math.PI),
-  MAT.darkRock);
- arco.position.set(CAVE.x,cyE+.15,CAVE.z+8.3);arco.scale.y=1.18;arco.castShadow=true;
- caveGroup.add(arco);
- [-3.4,3.4].forEach(dx=>{const m=new THREE.Mesh(
-   new THREE.DodecahedronGeometry(2.1,0),MAT.darkRock);
-  m.position.set(CAVE.x+dx,cyE+.8,CAVE.z+8);m.rotation.set(dx,dx*2,0);
-  m.castShadow=true;m.receiveShadow=true;caveGroup.add(m);});
- makeSign("CAVERNA",CAVE.x,cyE+4.6,CAVE.z+8.6,"#0d0a10cc",caveGroup);}
+CAVES.forEach(buildCaveInterior);
+const caveInGroup=CAVE.inGroup; /* legado: interior da original */
 function cavePrompt(){
+ const cv=caveAtual();
  if(S.inCave){
-  if(Math.abs(wrapDelta(P.x-CAVE.x))<3.4&&wrapDelta(P.z-CAVE.z)>CAVE_R-4.5)
+  if(Math.abs(wrapDelta(P.x-cv.x))<3.4&&wrapDelta(P.z-cv.z)>CAVE_R-4.5)
    return{type:"caveOut",txt:"Sair da caverna"};
   return null;}
- if(dist2d(CAVE_ENTRANCE.x,CAVE_ENTRANCE.z)<4.2&&facing(CAVE.x,CAVE.z)>-.2)
-  return{type:"caveIn",txt:"Entrar na caverna (minérios, baús e mobs lá dentro)"};
+ for(const c of CAVES){
+  if(dist2d(c.x,c.z+9.5)<4.2&&facing(c.x,c.z)>-.2)
+   return{type:"caveIn",o:c,txt:"Entrar na "+c.nome.toLowerCase()+
+    " (minérios, baús e mobs lá dentro)"};}
  return null;}
-function enterCave(){S.inCave=true;
- P.x=CAVE.x;P.z=wrapCoord(CAVE.z+CAVE_R-3);P.y=CAVE_Y;P.vy=0;P.ground=true;
+function enterCave(cv){
+ cv=cv&&cv.x!==undefined?cv:CAVE;
+ S.inCave=true;S.caveId=cv.id;
+ P.x=cv.x;P.z=wrapCoord(cv.z+CAVE_R-3);P.y=CAVE_Y;P.vy=0;P.ground=true;
  P.yaw=0;P.camYaw=0;
  spawnCaveMobs();
- toast("Você entrou na caverna. Escuro aqui dentro — tocha ou lanterna ajudam. A saída fica atrás de você, na parede sul.",4600);
+ toast("Você entrou na "+cv.nome.toLowerCase()+". Escuro aqui dentro — tocha ou lanterna ajudam. A saída fica atrás de você, na parede sul.",4600);
  tone(90,.8,"sine",.12,-40);save();}
-function exitCave(){S.inCave=false;
- P.x=CAVE_ENTRANCE.x;P.z=wrapCoord(CAVE_ENTRANCE.z+2.5);
+function exitCave(){
+ const cv=caveAtual();
+ S.inCave=false;S.caveId=null;
+ P.x=cv.x;P.z=wrapCoord(cv.z+9.5+2.5);
  P.y=groundH(P.x,P.z);P.vy=0;P.ground=true;P.yaw=Math.PI;P.camYaw=Math.PI;
  toast("Você saiu da caverna.",2200);save();}
 let caveMobTimer=0;
 function spawnCaveMobs(){
- if(S.modo==="pacifico"||S.modo==="criativo")return;
- const dentro=mobs.filter(m=>m.cave).length;
- const quer=3-dentro;
+ if(S.modo==="pacifico"||S.modo==="criativo"||!S.inCave)return;
+ const cv=caveAtual();
+ const dentro=mobs.filter(m=>caveIdOf(m.cave)===cv.id).length;
+ const quer=cv.mobs-dentro;
  const kinds=["sombra","aranha","esqueleto","chefe"];
  for(let i=0;i<quer;i++){
   for(let t=0;t<10;t++){const a=rnd(0,6.28),d=rnd(9,14);
-   const cx=CAVE.x+Math.cos(a)*d,cz=CAVE.z+Math.sin(a)*d;
-   if(luzBloqueiaSpawn(cx,cz,true))continue; /* tocha posta na caverna */
+   const cx=cv.x+Math.cos(a)*d,cz=cv.z+Math.sin(a)*d;
+   if(luzBloqueiaSpawn(cx,cz,cv.id))continue; /* tocha posta nesta caverna */
    const m=spawnMobKind(kinds[Math.floor(Math.random()*kinds.length)],cx,cz);
-   m.cave=true;m._sy=CAVE_Y;break;}}}
+   if(m){m.cave=cv.id;m._sy=CAVE_Y;}
+   break;}}}
 function caveTick(dt){
- /* v4.4.4: interior (em Y=60) so existe visualmente pra quem esta dentro;
-    de fora ele era um bloco gigante flutuando no ceu sobre a montanha.
-    Sincroniza aqui pra cobrir entrar, sair, morrer e retomar o save la dentro. */
- if(caveInGroup.visible!==!!S.inCave)caveInGroup.visible=!!S.inCave;
+ /* interior (em Y=60) so aparece pra quem esta dentro DESTA caverna;
+    de fora ele seria um bloco gigante flutuando no ceu sobre o morro. */
+ for(const cv of CAVES)if(cv.inGroup)
+  cv.inGroup.visible=!!S.inCave&&caveIdAtual()===cv.id;
  if(_grassShader)_grassShader.uniforms.uTempo.value=performance.now()/1000;
  bushTick(dt);
- if(S.inCave){caveMobTimer-=dt;
+ if(S.inCave){const cv=caveAtual();caveMobTimer-=dt;
   if(caveMobTimer<=0){caveMobTimer=25;spawnCaveMobs();}
   /* paredes da caverna seguram o jogador */
-  P.x=clamp(P.x,CAVE.x-CAVE_R+.6,CAVE.x+CAVE_R-.6);
-  P.z=clamp(P.z,CAVE.z-CAVE_R+.6,CAVE.z+CAVE_R-.6);}
+  P.x=clamp(P.x,cv.x-CAVE_R+.6,cv.x+CAVE_R-.6);
+  P.z=clamp(P.z,cv.z-CAVE_R+.6,cv.z+CAVE_R-.6);}
+ if(typeof lavaPoolsTick==="function")lavaPoolsTick(performance.now());
  torchTick(dt);}
 /* --- tocha colocavel --- */
 const torchObjs=[];
@@ -8492,14 +8852,14 @@ function placeTorch(){
    const c2=Math.cos(parede.rot),s2=Math.sin(parede.rot);
    t={x:parede.x+lx*c2-lz*s2,y:parede.y+1.15,z:parede.z+lx*s2+lz*c2,wall:true,
     rot:Math.atan2(lz*c2,lz*s2)||parede.rot};}
-  else if(S.inCave&&(Math.abs(wrapDelta(P.x-CAVE.x))>CAVE_R-3||
-    Math.abs(wrapDelta(P.z-CAVE.z))>CAVE_R-3)&&P.pitch>-.25){
+  else if(S.inCave&&(Math.abs(wrapDelta(P.x-caveAtual().x))>CAVE_R-3||
+    Math.abs(wrapDelta(P.z-caveAtual().z))>CAVE_R-3)&&P.pitch>-.25){
    const fx=-Math.sin(P.yaw),fz=-Math.cos(P.yaw);
    t={x:P.x+fx*1.1,y:P.y+1.15,z:P.z+fz*1.1,wall:true,rot:P.yaw+Math.PI};}}
  if(!t){const fx=-Math.sin(P.yaw),fz=-Math.cos(P.yaw);
   const x=wrapCoord(P.x+fx*1.7),z=wrapCoord(P.z+fz*1.7);
   t={x,y:S.inCave?CAVE_Y:groundYAt(x,z,P.y+1),z,wall:false};}
- t.x=wrapCoord(t.x);t.z=wrapCoord(t.z);t.cave=!!S.inCave;
+ t.x=wrapCoord(t.x);t.z=wrapCoord(t.z);t.cave=caveIdAtual();
  if((S.torches||[]).some(o=>Math.hypot(wrapDelta(o.x-t.x),
    wrapDelta(o.z-t.z))<.7&&Math.abs(o.y-t.y)<1)){
   toast("Já tem uma tocha aí.",1800);return false;}
@@ -8526,8 +8886,8 @@ function torchTick(dt){const now=performance.now();
   dist2d(a.t.x,a.t.z)-dist2d(b.t.x,b.t.z));
  ordenadas.forEach((o,i)=>{
   /* v4.4.4: tocha posta dentro da caverna (Y~60) some vista de fora */
-  const daCaverna=o.t.cave!==undefined?!!o.t.cave:o.t.y>40;
-  o.obj.visible=daCaverna===!!S.inCave;
+  const daCaverna=o.t.cave!==undefined?caveIdOf(o.t.cave):(o.t.y>40?CAVE.id:null);
+  o.obj.visible=daCaverna===caveIdAtual();
   o.obj.position.x=P.x+wrapDelta(o.t.x-P.x);
   o.obj.position.z=P.z+wrapDelta(o.t.z-P.z);
   o.obj.position.y=o.t.y;
@@ -8548,8 +8908,8 @@ function nearestLitTorch(m){
  if(!tochaAcesa()&&!m.cave)return null;
  let best=null;
  for(const o of torchObjs){
-  const daCaverna=o.t.cave!==undefined?!!o.t.cave:o.t.y>40;
-  if(daCaverna!==!!m.cave)continue;
+  const daCaverna=o.t.cave!==undefined?caveIdOf(o.t.cave):(o.t.y>40?CAVE.id:null);
+  if(daCaverna!==caveIdOf(m.cave))continue;
   const dx=wrapDelta(m.x-o.t.x),dz=wrapDelta(m.z-o.t.z),d=Math.hypot(dx,dz);
   if(d<9&&(!best||d<best.d))best={dx,dz,d};}
  return best;}
@@ -8618,7 +8978,7 @@ function randomSpawnFar(){
   if(groundH(x,z)<1)continue;
   if(Math.hypot(wrapDelta(x+62),wrapDelta(z-48))<34)continue;
   if(typeof riverDist==="function"&&riverDist(x,z)<12)continue;
-  if(Math.hypot(wrapDelta(x-58),wrapDelta(z+42))<30)continue;
+  if(pertoDeCaverna(x,z,30))continue;
   if(typeof RUINAS!=="undefined"&&RUINAS.some(r=>
    Math.hypot(wrapDelta(x-r.x),wrapDelta(z-r.z))<24))continue;
   P.x=x;P.z=z;P.y=groundH(x,z);P.vy=0;P.ground=true;
